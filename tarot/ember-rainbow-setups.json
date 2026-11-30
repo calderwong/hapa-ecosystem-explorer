@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "kind": "hapa-verseus-ember-setups",
+  "author": {
+    "id": "hapa:ember",
+    "kind": "author_mark",
+    "label": "EMBER 🔥"
+  },
+  "engineCommit": "7af6147ab9a854134006d23875070c021bf1b6d6",
+  "profile": "hapa_open_10x9_v3_07",
+  "usage": "Suggested nine-column Minor bindings and four Major standards per seat; not installed as game defaults.",
+  "setups": [
+    {
+      "id": "rainbow-1",
+      "name": "Prismatic Accord",
+      "deck": "rainbow",
+      "bindings": {
+        "1": "ember.rainbow.wands-01",
+        "2": "ember.rainbow.pentacles-02",
+        "3": "ember.rainbow.cups-04",
+        "4": "ember.rainbow.swords-06",
+        "5": "ember.rainbow.cups-03",
+        "6": "ember.rainbow.swords-01",
+        "7": "ember.rainbow.cups-01",
+        "8": "ember.rainbow.pentacles-01",
+        "9": "ember.rainbow.wands-10"
+      },
+      "majors": {
+        "2": "ember.rainbow.major-02",
+        "3": "ember.rainbow.major-07",
+        "5": "ember.rainbow.major-11",
+        "8": "ember.rainbow.major-21"
+      }
+    },
+    {
+      "id": "rainbow-2",
+      "name": "Eight Doors",
+      "deck": "rainbow",
+      "bindings": {
+        "1": "ember.rainbow.wands-03",
+        "2": "ember.rainbow.pentacles-03",
+        "3": "ember.rainbow.cups-07",
+        "4": "ember.rainbow.swords-03",
+        "5": "ember.rainbow.pentacles-08",
+        "6": "ember.rainbow.swords-13",
+        "7": "ember.rainbow.cups-02",
+        "8": "ember.rainbow.pentacles-06",
+        "9": "ember.rainbow.wands-05"
+      },
+      "majors": {
+        "1": "ember.rainbow.major-05",
+        "4": "ember.rainbow.major-08",
+        "6": "ember.rainbow.major-14",
+        "9": "ember.rainbow.major-19"
+      }
+    },
+    {
+      "id": "ember-1",
+      "name": "First Spark",
+      "deck": "ember",
+      "bindings": {
+        "1": "ember.ember.wands-05",
+        "2": "ember.ember.pentacles-06",
+        "3": "ember.ember.cups-05",
+        "4": "ember.ember.swords-08",
+        "5": "ember.ember.pentacles-02",
+        "6": "ember.ember.swords-04",
+        "7": "ember.ember.cups-01",
+        "8": "ember.ember.pentacles-10",
+        "9": "ember.ember.wands-04"
+      },
+      "majors": {
+        "2": "ember.ember.major-00",
+        "3": "ember.ember.major-07",
+        "5": "ember.ember.major-17",
+        "8": "ember.ember.major-19"
+      }
+    },
+    {
+      "id": "ember-2",
+      "name": "Banked Flame",
+      "deck": "ember",
+      "bindings": {
+        "1": "ember.ember.wands-01",
+        "2": "ember.ember.pentacles-08",
+        "3": "ember.ember.cups-07",
+        "4": "ember.ember.swords-13",
+        "5": "ember.ember.cups-03",
+        "6": "ember.ember.swords-06",
+        "7": "ember.ember.cups-02",
+        "8": "ember.ember.pentacles-04",
+        "9": "ember.ember.wands-02"
+      },
+      "majors": {
+        "1": "ember.ember.major-04",
+        "4": "ember.ember.major-09",
+        "6": "ember.ember.major-14",
+        "9": "ember.ember.major-21"
+      }
+    }
+  ]
+}
