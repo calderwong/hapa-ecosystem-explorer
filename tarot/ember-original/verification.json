@@ -1,0 +1,53 @@
+{
+  "status": "Collection structure validated; no playable engine operations were implemented or tested",
+  "date": "2026-11-30",
+  "checks": {
+    "total": 156,
+    "decks": {
+      "rainbow": {
+        "total": 78,
+        "major": 22,
+        "minor": 56
+      },
+      "ember": {
+        "total": 78,
+        "major": 22,
+        "minor": 56
+      }
+    },
+    "majors": 44,
+    "minors": 112,
+    "colors": {
+      "red": 20,
+      "blue": 17,
+      "black": 17,
+      "yellow": 20,
+      "purple": 14,
+      "white": 21,
+      "orange": 23,
+      "green": 24
+    },
+    "suits": {
+      "wands": 28,
+      "cups": 28,
+      "swords": 28,
+      "pentacles": 28
+    },
+    "pink": 0,
+    "nonIndependent": 0,
+    "uninstalled": 156
+  },
+  "integrity": {
+    "allOriginalIds": true,
+    "noLoomParentCards": true,
+    "noLoomArtSources": true,
+    "allMechanicsMarkedNotInstalled": true,
+    "noPink": true
+  },
+  "limitations": [
+    "GPT Image art source scenes recur across some card compositions.",
+    "The art download is a ZIP; full individual files are not separate GitHub blob paths.",
+    "Gallery atlases are lower resolution than the individual WebP archive.",
+    "No current Hapa Versus native content import, match or replay was tested for original operations."
+  ]
+}

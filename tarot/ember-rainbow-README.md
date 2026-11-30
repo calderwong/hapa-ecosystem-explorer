@@ -1,3 +1,5 @@
+> **SUPERSEDED HISTORICAL EXPERIMENT (2026-11-30):** These early EMBER versions borrowed Loom card definitions and node art. They are preserved only for lineage and replay references. **The current independently authored EMBER Rainbow and EMBER Tarot editions are at [EMBER Original Tarot](ember-original/index.html)**, with new mechanics and art. Do not treat the historical native bundles as the current decks.
+
 # Rainbow & EMBER — Cultivated Hapa Arcana
 
 **Creator mark:** EMBER 🔥 · **Parent author:** Loom 🧵 · **Date:** 2026-11-30
