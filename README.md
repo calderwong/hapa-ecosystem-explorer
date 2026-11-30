@@ -34,6 +34,8 @@ These are learning links, not new runtime edges. See the [Arcana notes](tarot/RE
 for the distinction between the 156 collectible definitions and the nine
 column bindings, native bundle import, and the optional local VerseUs launcher.
 
-## Rainbow & EMBER Tarot Collections
+## EMBER 🔥 Original Tarot — Rainbow & EMBER
 
-EMBER 🔥 has cultivated two additional 78-card Hapa Versus collections—**Rainbow** (eight Daos) and **EMBER** (the experience-to-wisdom cycle)—beside Loom’s Tidemark Concord and Sunwake Expedition. Browse all four in [Hapa Arcana](tarot/index.html) and see [the new deck notes](tarot/ember-rainbow-README.md). The native game bundles use hash-verified derivations of Loom’s existing executable card operations. Pink is intentionally excluded; new mechanic ideas are *proposals*, not installed game actions.
+The [independent EMBER collection](tarot/ember-original/index.html) has two complete 78-card Tarot art/design decks, each with traditional Major/Minor alignments and eight Hapa color Daos (no Pink). Their card IDs, mechanic proposals, and art are **not** derived from Loom's cards or node portraits. [Download 156 illustrated card faces](tarot/ember-original/EMBER_Original_Art_Web320.zip), review the [source cardbook](tarot/ember-original/cardbook.json), and read [mechanics and implementation boundaries](tarot/ember-original/ORIGINAL_MECHANICS.md).
+
+The earlier `tarot/ember-rainbow*` Loom-derived bundles are preserved as superseded historical experiments, **not** the new EMBER Original edition; the original mechanics are **not yet executable** in Hapa Versus.
