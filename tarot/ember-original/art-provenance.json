@@ -1,0 +1,797 @@
+{
+  "creator": "EMBER 🔥",
+  "date": "2026-11-30",
+  "source": "New GPT Image EMBER concept art (not Loom Node Deck)",
+  "technique": "156 individually composed Tarot card faces using GPT Image painted source scenes, Tarot sigil overlays and unique edition labeling; not 156 individually GPT-generated scenes",
+  "baseArt": {
+    "method": "16 scene studies plus two hero art studies",
+    "independentlyGeneratedAll156": false
+  },
+  "webImageArchive": "EMBER_Original_Art_Web320.zip",
+  "atlases": [
+    "art/rainbow-thumb-sheet.webp",
+    "art/ember-thumb-sheet.webp"
+  ],
+  "cards": [
+    {
+      "id": "ember-original.rainbow.major-00",
+      "file": "art/ember-original.rainbow.major-00.webp",
+      "sha256": "22241eb6a802fc0e81af5ba30802a7e05cc19e7066f0ca371e1a5ca262872521"
+    },
+    {
+      "id": "ember-original.rainbow.major-01",
+      "file": "art/ember-original.rainbow.major-01.webp",
+      "sha256": "c5f21cb1cd4c90908931c6db02795728e93f15175c040c1197963aad8cfb2b02"
+    },
+    {
+      "id": "ember-original.rainbow.major-02",
+      "file": "art/ember-original.rainbow.major-02.webp",
+      "sha256": "1925d9f45ba64e351ac32576dd3345fd32127df6a220e8ce542cb6eeba39ebc4"
+    },
+    {
+      "id": "ember-original.rainbow.major-03",
+      "file": "art/ember-original.rainbow.major-03.webp",
+      "sha256": "6ff8cd897fe64821fae910819f3fc362e41c6956b307ba1d08894c46d68ace50"
+    },
+    {
+      "id": "ember-original.rainbow.major-04",
+      "file": "art/ember-original.rainbow.major-04.webp",
+      "sha256": "b24d1ab1cde12a8d2b86bba9acd16111fc0d3742063cb91cd7ee88dc81c0f0f7"
+    },
+    {
+      "id": "ember-original.rainbow.major-05",
+      "file": "art/ember-original.rainbow.major-05.webp",
+      "sha256": "18403c65849d918105900b3e0aa6966708f281d505fca9bba1a2cdd9c8f1d848"
+    },
+    {
+      "id": "ember-original.rainbow.major-06",
+      "file": "art/ember-original.rainbow.major-06.webp",
+      "sha256": "b3f6a507661f2241c59b33d7a696322d31d762b61d897647764d9bef4463765b"
+    },
+    {
+      "id": "ember-original.rainbow.major-07",
+      "file": "art/ember-original.rainbow.major-07.webp",
+      "sha256": "c693ab77830ae9c7524931224c72f2ad46d49256c0c0c579f0db4f59f7decbf9"
+    },
+    {
+      "id": "ember-original.rainbow.major-08",
+      "file": "art/ember-original.rainbow.major-08.webp",
+      "sha256": "82d0f63471a9da01aa895187991593f71a4194679914bf31a1b7ceba89688abe"
+    },
+    {
+      "id": "ember-original.rainbow.major-09",
+      "file": "art/ember-original.rainbow.major-09.webp",
+      "sha256": "d3568d5cc34e48216625a84c3763d247881264a889776f9d6022864c71ca45d2"
+    },
+    {
+      "id": "ember-original.rainbow.major-10",
+      "file": "art/ember-original.rainbow.major-10.webp",
+      "sha256": "e0cb64ab87c1ec58eb2c71c3898a79c543e51c13a957b4d85359609a1270cc77"
+    },
+    {
+      "id": "ember-original.rainbow.major-11",
+      "file": "art/ember-original.rainbow.major-11.webp",
+      "sha256": "feb709d7b482ddceae5e39a7b14b784238e8c11b6aa142d116e4e9cd45f1a2df"
+    },
+    {
+      "id": "ember-original.rainbow.major-12",
+      "file": "art/ember-original.rainbow.major-12.webp",
+      "sha256": "244fe259ebb5b73fa43d955a715ce8f4b79a37976a5293a6e7e585e22b5a4093"
+    },
+    {
+      "id": "ember-original.rainbow.major-13",
+      "file": "art/ember-original.rainbow.major-13.webp",
+      "sha256": "c0bfb19b7dbca83a5b034ffad9091e946ec0d7850b5dcc05012cb8e192093065"
+    },
+    {
+      "id": "ember-original.rainbow.major-14",
+      "file": "art/ember-original.rainbow.major-14.webp",
+      "sha256": "e977ec528eb046814c98d98bbe562dd3cb4f3d93569801c6672da671dd55ddcb"
+    },
+    {
+      "id": "ember-original.rainbow.major-15",
+      "file": "art/ember-original.rainbow.major-15.webp",
+      "sha256": "4f2bfa19a6605ebde4e5db47ab2ace9561d52f4c50423fba6c94b21b4fc52088"
+    },
+    {
+      "id": "ember-original.rainbow.major-16",
+      "file": "art/ember-original.rainbow.major-16.webp",
+      "sha256": "cd40b20bb1da38a48ee2c56dad15156d5cce582c872b588f8994df35f63a8845"
+    },
+    {
+      "id": "ember-original.rainbow.major-17",
+      "file": "art/ember-original.rainbow.major-17.webp",
+      "sha256": "a1fd13daf423a73095909f632b938dd699051efe6d22dbf97eb2795091acdb8b"
+    },
+    {
+      "id": "ember-original.rainbow.major-18",
+      "file": "art/ember-original.rainbow.major-18.webp",
+      "sha256": "15fb03296201ea3eeb9a6d1f9c397652689a14a362bc634b7e9a3d59e445a048"
+    },
+    {
+      "id": "ember-original.rainbow.major-19",
+      "file": "art/ember-original.rainbow.major-19.webp",
+      "sha256": "6de5173ff001bb25e53b18619894fe5c02aaec2f297435dd1608d17560bf19a2"
+    },
+    {
+      "id": "ember-original.rainbow.major-20",
+      "file": "art/ember-original.rainbow.major-20.webp",
+      "sha256": "a587681c8ec9478a44711950a93002faa1b00e762b2f2307180a8374658dd427"
+    },
+    {
+      "id": "ember-original.rainbow.major-21",
+      "file": "art/ember-original.rainbow.major-21.webp",
+      "sha256": "378118480140ac12a695f6c02c4993a41932d307a8dfe8c1d6fc44dc4ffda8e9"
+    },
+    {
+      "id": "ember-original.rainbow.wands-01",
+      "file": "art/ember-original.rainbow.wands-01.webp",
+      "sha256": "7279edf58f641a0883de2b406e1eed381cd176ced11db05c472ecb2703c61ade"
+    },
+    {
+      "id": "ember-original.rainbow.wands-02",
+      "file": "art/ember-original.rainbow.wands-02.webp",
+      "sha256": "0c1d0e443b00f5dade8fc636566e7be230ecf1146959a29d8b3c6033023e4865"
+    },
+    {
+      "id": "ember-original.rainbow.wands-03",
+      "file": "art/ember-original.rainbow.wands-03.webp",
+      "sha256": "b5f774d617c5b7c5e09f500b51bbef5ccb7d66d71d18c59ac6f60745916eb266"
+    },
+    {
+      "id": "ember-original.rainbow.wands-04",
+      "file": "art/ember-original.rainbow.wands-04.webp",
+      "sha256": "f628cf0d3d6b0a16d1ff0cdda0df6dd87547d890e4d5e6cfd6a9b3770797d17c"
+    },
+    {
+      "id": "ember-original.rainbow.wands-05",
+      "file": "art/ember-original.rainbow.wands-05.webp",
+      "sha256": "3a83598534e17ac553390d6c8118501236fd99cf48dc3e40ae1bfb92de296fed"
+    },
+    {
+      "id": "ember-original.rainbow.wands-06",
+      "file": "art/ember-original.rainbow.wands-06.webp",
+      "sha256": "868fb3f8cea3df34d3d8c6684e41c59fd1608007adfbd769afbba80da6082269"
+    },
+    {
+      "id": "ember-original.rainbow.wands-07",
+      "file": "art/ember-original.rainbow.wands-07.webp",
+      "sha256": "2f142430226403331c2a95c0ac884fc35cf9068ddb8a95e24d4b0c5f78e3e015"
+    },
+    {
+      "id": "ember-original.rainbow.wands-08",
+      "file": "art/ember-original.rainbow.wands-08.webp",
+      "sha256": "ce34bfc64efdffe6e50eff184983e1aea2d4ad6f7db59412a5f8d75e2ea864ac"
+    },
+    {
+      "id": "ember-original.rainbow.wands-09",
+      "file": "art/ember-original.rainbow.wands-09.webp",
+      "sha256": "a816e4da026e1022d40d77a529a853fc0b38a78a003d4de9598af731af83f23e"
+    },
+    {
+      "id": "ember-original.rainbow.wands-10",
+      "file": "art/ember-original.rainbow.wands-10.webp",
+      "sha256": "cdea89e528f30bdb9984aa2d12e7cfaadca75282ab7432a4a00d86a02682f96d"
+    },
+    {
+      "id": "ember-original.rainbow.wands-11",
+      "file": "art/ember-original.rainbow.wands-11.webp",
+      "sha256": "9ed91b53f5100551190d0761769a5300383c6b0c34249f7d8d93c6da95422263"
+    },
+    {
+      "id": "ember-original.rainbow.wands-12",
+      "file": "art/ember-original.rainbow.wands-12.webp",
+      "sha256": "77870c3bbdf0e631d522521902a8e21b44c22155dd205d79a3dd7a0858a810f7"
+    },
+    {
+      "id": "ember-original.rainbow.wands-13",
+      "file": "art/ember-original.rainbow.wands-13.webp",
+      "sha256": "fa903f07c7ce16099bddf5ee2ac5e3981f7bbd2a2ef4a0f58ffadf8ba4537952"
+    },
+    {
+      "id": "ember-original.rainbow.wands-14",
+      "file": "art/ember-original.rainbow.wands-14.webp",
+      "sha256": "0d48cc9965a275f56cd8629048bea0c073261aec32ac571f91cb97342be01ca5"
+    },
+    {
+      "id": "ember-original.rainbow.cups-01",
+      "file": "art/ember-original.rainbow.cups-01.webp",
+      "sha256": "e54bbcc42d432378616352daabafd6418610d41e71a000d76444b5ef628e7b3b"
+    },
+    {
+      "id": "ember-original.rainbow.cups-02",
+      "file": "art/ember-original.rainbow.cups-02.webp",
+      "sha256": "4fbc12a82fd95ad54c2deda0c251edd1fc1e439b32f0b97bc874100312fa180a"
+    },
+    {
+      "id": "ember-original.rainbow.cups-03",
+      "file": "art/ember-original.rainbow.cups-03.webp",
+      "sha256": "07219d4fbedf26c2fc2fbaeaa72faf170707b4ff5f93e67800fcffefba080370"
+    },
+    {
+      "id": "ember-original.rainbow.cups-04",
+      "file": "art/ember-original.rainbow.cups-04.webp",
+      "sha256": "e2dad1a41dbfd3faed160f21a281437022973b89bc7130673177aa41113168b7"
+    },
+    {
+      "id": "ember-original.rainbow.cups-05",
+      "file": "art/ember-original.rainbow.cups-05.webp",
+      "sha256": "304d0ae6f2f1d0209d6242627292ba73004fe43ab479e17154b225c2c7433d2f"
+    },
+    {
+      "id": "ember-original.rainbow.cups-06",
+      "file": "art/ember-original.rainbow.cups-06.webp",
+      "sha256": "8ae661ac07b81f0f149686676adeecb94c50c8f8bc2d41a4fbba02b8879938b6"
+    },
+    {
+      "id": "ember-original.rainbow.cups-07",
+      "file": "art/ember-original.rainbow.cups-07.webp",
+      "sha256": "9b35710df508bee6d43e36960e786fdd0dd90992868370aa2563109ee3aef01b"
+    },
+    {
+      "id": "ember-original.rainbow.cups-08",
+      "file": "art/ember-original.rainbow.cups-08.webp",
+      "sha256": "597671346ec75d1ed85a06204302555250d12bdc46ba17247d6b082369452b38"
+    },
+    {
+      "id": "ember-original.rainbow.cups-09",
+      "file": "art/ember-original.rainbow.cups-09.webp",
+      "sha256": "ba3bff27a9ec7b1ae12ce592127ad663543f22e73af2b65fb0fabc2cda6f93fc"
+    },
+    {
+      "id": "ember-original.rainbow.cups-10",
+      "file": "art/ember-original.rainbow.cups-10.webp",
+      "sha256": "6f911317492335f1020764a640c0c2e53aaaecbfe797ab0ae5c3aa4554586582"
+    },
+    {
+      "id": "ember-original.rainbow.cups-11",
+      "file": "art/ember-original.rainbow.cups-11.webp",
+      "sha256": "29d6b306e88c1ab8fc5c85577a7ac7c496f3ee07a414c1837e41eff8454346c2"
+    },
+    {
+      "id": "ember-original.rainbow.cups-12",
+      "file": "art/ember-original.rainbow.cups-12.webp",
+      "sha256": "5ed63c5dc4648a0ce0e18bad80a6dd9d02ff403ff2511df6383c6c048d08b618"
+    },
+    {
+      "id": "ember-original.rainbow.cups-13",
+      "file": "art/ember-original.rainbow.cups-13.webp",
+      "sha256": "5ba0b63b3dab69ddf0da8c8bfc4a5ec853e9103450aa275650373aacc46283c2"
+    },
+    {
+      "id": "ember-original.rainbow.cups-14",
+      "file": "art/ember-original.rainbow.cups-14.webp",
+      "sha256": "dcba3f0b6b9d64240d1dc4bdbbf664eda242573ea0fae8fd72c1c14322231f6b"
+    },
+    {
+      "id": "ember-original.rainbow.swords-01",
+      "file": "art/ember-original.rainbow.swords-01.webp",
+      "sha256": "3d32324e6051cef5b9271587579ccd9f8a87d0c76d1a06c1b5702c9ff710e952"
+    },
+    {
+      "id": "ember-original.rainbow.swords-02",
+      "file": "art/ember-original.rainbow.swords-02.webp",
+      "sha256": "ecb7da8f3c7ce8d4c6102f50156567456443fdb948640f902771836f73c18e66"
+    },
+    {
+      "id": "ember-original.rainbow.swords-03",
+      "file": "art/ember-original.rainbow.swords-03.webp",
+      "sha256": "eebad27e021a0ae1020b5dbfaae2ab50e974f11ec3c630870ba623164004ac3a"
+    },
+    {
+      "id": "ember-original.rainbow.swords-04",
+      "file": "art/ember-original.rainbow.swords-04.webp",
+      "sha256": "950fa21c828ae2ece6fb1a801d10d06efdf1011f4ebd8e0f87bb95511296eb71"
+    },
+    {
+      "id": "ember-original.rainbow.swords-05",
+      "file": "art/ember-original.rainbow.swords-05.webp",
+      "sha256": "7e5f06afd58eddc2007200f3c36018db0f741a3fa1402e92b4b6dfa7c1101345"
+    },
+    {
+      "id": "ember-original.rainbow.swords-06",
+      "file": "art/ember-original.rainbow.swords-06.webp",
+      "sha256": "91e3eae497628c48a048a844445c1b640e8cbe233134d154db8700b837258107"
+    },
+    {
+      "id": "ember-original.rainbow.swords-07",
+      "file": "art/ember-original.rainbow.swords-07.webp",
+      "sha256": "8df918a159ab6b48352b06515e7335fd5ad956331d41ed7d53c5305b31fc6146"
+    },
+    {
+      "id": "ember-original.rainbow.swords-08",
+      "file": "art/ember-original.rainbow.swords-08.webp",
+      "sha256": "1346bbad8e969851ff08acd24ab18e31bf161ae8ec5c37d4004cf3b57134f443"
+    },
+    {
+      "id": "ember-original.rainbow.swords-09",
+      "file": "art/ember-original.rainbow.swords-09.webp",
+      "sha256": "a3e69530b88e086c81e40847c3c9d39bbb0426d61f013fe6afc101d2804e5b07"
+    },
+    {
+      "id": "ember-original.rainbow.swords-10",
+      "file": "art/ember-original.rainbow.swords-10.webp",
+      "sha256": "2826945af412981c744538a8c6b6a55f33894ca74e2babe73c492f59aba966a7"
+    },
+    {
+      "id": "ember-original.rainbow.swords-11",
+      "file": "art/ember-original.rainbow.swords-11.webp",
+      "sha256": "cdf1f60cd5ae27bbfcef249d5337e3927d5991e3d14232c92edd30a7d6c41e50"
+    },
+    {
+      "id": "ember-original.rainbow.swords-12",
+      "file": "art/ember-original.rainbow.swords-12.webp",
+      "sha256": "b4340114c093997f995b357edf012dfdd0d0c13952a28dda232a23c72b5bbe62"
+    },
+    {
+      "id": "ember-original.rainbow.swords-13",
+      "file": "art/ember-original.rainbow.swords-13.webp",
+      "sha256": "95b4f8053311ae91a883414dbceef3073ab4f1b12b54ff40f66a942dd782c2b7"
+    },
+    {
+      "id": "ember-original.rainbow.swords-14",
+      "file": "art/ember-original.rainbow.swords-14.webp",
+      "sha256": "e80bb936d744a39f682b8f9ad761c441bb606c6cbb39e56748738119b3d0fc34"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-01",
+      "file": "art/ember-original.rainbow.pentacles-01.webp",
+      "sha256": "f625d8a31e7c1d1977cb7a4a415b0e829aec31bb4c2b0f78e040b954e8545d0d"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-02",
+      "file": "art/ember-original.rainbow.pentacles-02.webp",
+      "sha256": "8b29e301761ba1bc4258ae444e027408196103e3e3f4b2c097d32a92cda6e23b"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-03",
+      "file": "art/ember-original.rainbow.pentacles-03.webp",
+      "sha256": "f0b5bca36023b0b5d5a9240d48f1b8b7c18b2018e29c957f945433c23123c45f"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-04",
+      "file": "art/ember-original.rainbow.pentacles-04.webp",
+      "sha256": "042eef91b73608440f9c84866a977c4b3132fb6324259a9faf266cdf523a463d"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-05",
+      "file": "art/ember-original.rainbow.pentacles-05.webp",
+      "sha256": "5cd7a5732a83208c0e1b24938c633402e617bfe049843f47200e0fbc22ffa9c7"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-06",
+      "file": "art/ember-original.rainbow.pentacles-06.webp",
+      "sha256": "5ee6ff8451d374dfad3567fb4abb794958c6b9a880d00455456dea4a2033d430"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-07",
+      "file": "art/ember-original.rainbow.pentacles-07.webp",
+      "sha256": "c9a0b4ace2f6da857886e301a687197a63a6bf95d683de485733610cc43d1d0c"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-08",
+      "file": "art/ember-original.rainbow.pentacles-08.webp",
+      "sha256": "3f046107d0db5a99e0a612d98937a90655be8a431a7b88fa2f5f2f723c82bd53"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-09",
+      "file": "art/ember-original.rainbow.pentacles-09.webp",
+      "sha256": "2b3fbf29d0edf47ad7816cf7fe5c4e1535a4fd036aa94cc49c65de48680c2557"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-10",
+      "file": "art/ember-original.rainbow.pentacles-10.webp",
+      "sha256": "db1a4fb526fd25adee6b95647347db41cdfe6bf24272aad21ba9cbaf4f07a5e2"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-11",
+      "file": "art/ember-original.rainbow.pentacles-11.webp",
+      "sha256": "8133034dc4674a5d8691199f578196af06d7564d80b84fa54d7409952392f4fc"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-12",
+      "file": "art/ember-original.rainbow.pentacles-12.webp",
+      "sha256": "e99aeff4d9e557d01e21c7df984f96b2ff326075a8ab49c66596cf9e47c3bd1e"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-13",
+      "file": "art/ember-original.rainbow.pentacles-13.webp",
+      "sha256": "1b13a480e17845a5c17ff7bc56e5370894328e3302bfc0055cabdca11bd05f61"
+    },
+    {
+      "id": "ember-original.rainbow.pentacles-14",
+      "file": "art/ember-original.rainbow.pentacles-14.webp",
+      "sha256": "06491506ee9f88bf1b756a7ecbb8e02a7411d39960833c6b1dfc7e3fc33deef4"
+    },
+    {
+      "id": "ember-original.ember.major-00",
+      "file": "art/ember-original.ember.major-00.webp",
+      "sha256": "3da088ad30b6395f12df06b9a984dbf8c746f92febf551b9b64638e5bc23f275"
+    },
+    {
+      "id": "ember-original.ember.major-01",
+      "file": "art/ember-original.ember.major-01.webp",
+      "sha256": "4b25306e6f51c843b7e5c1efbba8ff9e53860f37d96f8d68511c66c2916e3cd2"
+    },
+    {
+      "id": "ember-original.ember.major-02",
+      "file": "art/ember-original.ember.major-02.webp",
+      "sha256": "acc0864f69a348e67cad9eef79e70b09f64ba1d8bfd59e3c4527fa3184dc8c27"
+    },
+    {
+      "id": "ember-original.ember.major-03",
+      "file": "art/ember-original.ember.major-03.webp",
+      "sha256": "d45546c52be329a30feddbebbb3344d180f4d00c89ffc78f1b41bd6b6119d89a"
+    },
+    {
+      "id": "ember-original.ember.major-04",
+      "file": "art/ember-original.ember.major-04.webp",
+      "sha256": "62409a50e782c92b0db2ce390d9030670602d2dd7e839311c94a0838e6db238b"
+    },
+    {
+      "id": "ember-original.ember.major-05",
+      "file": "art/ember-original.ember.major-05.webp",
+      "sha256": "0d5dcbb9a2c1d4ed02938752580b5984c5d4922ded35703411fbb3374775e531"
+    },
+    {
+      "id": "ember-original.ember.major-06",
+      "file": "art/ember-original.ember.major-06.webp",
+      "sha256": "71d792d9718cf4e1e46ff8493f5612673a9adb6be46c1ff0381eeeae5008fe57"
+    },
+    {
+      "id": "ember-original.ember.major-07",
+      "file": "art/ember-original.ember.major-07.webp",
+      "sha256": "0af18225f855cfc3e5ba61136f30adcda308ed1d781fb2614bd36b75b5fdce6e"
+    },
+    {
+      "id": "ember-original.ember.major-08",
+      "file": "art/ember-original.ember.major-08.webp",
+      "sha256": "f281f93bbfed20b0b7e5c6c1e37b1dfbd9a2831629724709a5677f571d06cb41"
+    },
+    {
+      "id": "ember-original.ember.major-09",
+      "file": "art/ember-original.ember.major-09.webp",
+      "sha256": "f1bcc22e7cb06f9f15394a0b00c0b19f0690046c9de268e1956d83360c2a0ae6"
+    },
+    {
+      "id": "ember-original.ember.major-10",
+      "file": "art/ember-original.ember.major-10.webp",
+      "sha256": "b97ddc98a99dcaa42fa70c59d35b5543291b9522aeb272ebb94014f50da4c2a4"
+    },
+    {
+      "id": "ember-original.ember.major-11",
+      "file": "art/ember-original.ember.major-11.webp",
+      "sha256": "36f41b10af09a94ffb30843e0c806014527313429b88c8db59950f90210e5861"
+    },
+    {
+      "id": "ember-original.ember.major-12",
+      "file": "art/ember-original.ember.major-12.webp",
+      "sha256": "4cf81bdb99ef262a9f7073e93efafa5a11052d2ef3a5b2989fc06eae9bc6c050"
+    },
+    {
+      "id": "ember-original.ember.major-13",
+      "file": "art/ember-original.ember.major-13.webp",
+      "sha256": "b9242b09997e605608005ee95b8f1549297e47cf0e8f248b1f4aa51761d29cef"
+    },
+    {
+      "id": "ember-original.ember.major-14",
+      "file": "art/ember-original.ember.major-14.webp",
+      "sha256": "033dc784560951673fe7d15f4cb56c639cccde25cb8329e7074e7087f1ad1b91"
+    },
+    {
+      "id": "ember-original.ember.major-15",
+      "file": "art/ember-original.ember.major-15.webp",
+      "sha256": "d4ff26dc6c12f9c647912baf6b31fdcfec5586c5ffc813cffd7d8e00d2dafc86"
+    },
+    {
+      "id": "ember-original.ember.major-16",
+      "file": "art/ember-original.ember.major-16.webp",
+      "sha256": "5263174ca5184e076c12b81840fe48538a282e5aa7c8eb2368d069055264f7c3"
+    },
+    {
+      "id": "ember-original.ember.major-17",
+      "file": "art/ember-original.ember.major-17.webp",
+      "sha256": "9d3dad9ce421d658add70596fb101f2edeadb158c722d9c1f88012ed02a8a06a"
+    },
+    {
+      "id": "ember-original.ember.major-18",
+      "file": "art/ember-original.ember.major-18.webp",
+      "sha256": "cdd3b0b0706a24d133ea36fa07ca34181b4288fbaf287d0f10d40f942f383655"
+    },
+    {
+      "id": "ember-original.ember.major-19",
+      "file": "art/ember-original.ember.major-19.webp",
+      "sha256": "054d34b298f5d56e8abadfe6b12b6dc56f5d1fdbf4e906cc225b9d04668c6e1a"
+    },
+    {
+      "id": "ember-original.ember.major-20",
+      "file": "art/ember-original.ember.major-20.webp",
+      "sha256": "be65d6ad8b6d15da97813812faf78340a74198e71410b9c8b02cfa50a0cdbe79"
+    },
+    {
+      "id": "ember-original.ember.major-21",
+      "file": "art/ember-original.ember.major-21.webp",
+      "sha256": "01b944e7a2ca81c8bc3e94c8cf024199612ade93ed5c767c1b71541eb8b5a9ba"
+    },
+    {
+      "id": "ember-original.ember.wands-01",
+      "file": "art/ember-original.ember.wands-01.webp",
+      "sha256": "b7565e17c734475c7a1a712ca3671e52c284485ebae8b3863cc548979ef20908"
+    },
+    {
+      "id": "ember-original.ember.wands-02",
+      "file": "art/ember-original.ember.wands-02.webp",
+      "sha256": "cf1e1f126497a93924ae267619c44f78cf0380537ad4c889ef3c4d37a3a09365"
+    },
+    {
+      "id": "ember-original.ember.wands-03",
+      "file": "art/ember-original.ember.wands-03.webp",
+      "sha256": "e5b849a1dd4036ea46a2867c347d6551176d2d4ed86a97cf4880ba78911e87cb"
+    },
+    {
+      "id": "ember-original.ember.wands-04",
+      "file": "art/ember-original.ember.wands-04.webp",
+      "sha256": "8e63fd5903b41ebd9f9b04a103f40ec2f3685b3cf9edd4be7b6c05f122818920"
+    },
+    {
+      "id": "ember-original.ember.wands-05",
+      "file": "art/ember-original.ember.wands-05.webp",
+      "sha256": "4dab5ad40c2cca61b488b3008299086b7ce78c7f7a61dba6f606c8387459be38"
+    },
+    {
+      "id": "ember-original.ember.wands-06",
+      "file": "art/ember-original.ember.wands-06.webp",
+      "sha256": "fb1e2a6986fdb18a41dd631ce57267db7f2e3d8aa55facc81da1444511a1a102"
+    },
+    {
+      "id": "ember-original.ember.wands-07",
+      "file": "art/ember-original.ember.wands-07.webp",
+      "sha256": "d67743169d974c28641137fed27e1a8def4993d728c9a30b07afec7b983fba43"
+    },
+    {
+      "id": "ember-original.ember.wands-08",
+      "file": "art/ember-original.ember.wands-08.webp",
+      "sha256": "2897861abcdfd96588ccf0c2e7e733d2b84127391518f2a817606e477fb3a032"
+    },
+    {
+      "id": "ember-original.ember.wands-09",
+      "file": "art/ember-original.ember.wands-09.webp",
+      "sha256": "d104ffd9035fd4bf8e5b30c1a824f8952674ebc3ba7cd1ed2da486b0e9ee6611"
+    },
+    {
+      "id": "ember-original.ember.wands-10",
+      "file": "art/ember-original.ember.wands-10.webp",
+      "sha256": "0ce4d862c979079677c67fef8cb1082a3b773d751faf8d24d6535529d2769750"
+    },
+    {
+      "id": "ember-original.ember.wands-11",
+      "file": "art/ember-original.ember.wands-11.webp",
+      "sha256": "a09606c422824088ab44241e53c170983df727850fd10def9ff58713c65ab467"
+    },
+    {
+      "id": "ember-original.ember.wands-12",
+      "file": "art/ember-original.ember.wands-12.webp",
+      "sha256": "2c8c3ffdbaf2b2019a19ae6bca01dcdcc8b6efc1639015e70dc568db426c000e"
+    },
+    {
+      "id": "ember-original.ember.wands-13",
+      "file": "art/ember-original.ember.wands-13.webp",
+      "sha256": "3b4261e806e9d5e9d65de2ee10215c8ae691ab4b7288e86ad03f00ad06bd43c1"
+    },
+    {
+      "id": "ember-original.ember.wands-14",
+      "file": "art/ember-original.ember.wands-14.webp",
+      "sha256": "bb60f1e46a6537273aafd82b39798ae6c23d41f655f1e024b56e5fe76776f896"
+    },
+    {
+      "id": "ember-original.ember.cups-01",
+      "file": "art/ember-original.ember.cups-01.webp",
+      "sha256": "0a777038b8b98704fa69d9ba274384344047247bb1f402a50aa55292d953df17"
+    },
+    {
+      "id": "ember-original.ember.cups-02",
+      "file": "art/ember-original.ember.cups-02.webp",
+      "sha256": "fd58d06d27eb05b040ec94e22ea7368f2e593f0449d062ff4ab3296b211ddffc"
+    },
+    {
+      "id": "ember-original.ember.cups-03",
+      "file": "art/ember-original.ember.cups-03.webp",
+      "sha256": "a68b3d002f024928225e08f9d856569650ade783499effc222695cceb6ae3e5f"
+    },
+    {
+      "id": "ember-original.ember.cups-04",
+      "file": "art/ember-original.ember.cups-04.webp",
+      "sha256": "0c050dca256ebc553953a2291bedc3607d00c5266fa5984400a18135809643f0"
+    },
+    {
+      "id": "ember-original.ember.cups-05",
+      "file": "art/ember-original.ember.cups-05.webp",
+      "sha256": "db38821fe3ed6228c4cf12ed788a04354d6a3b3ea03b14e46d99241e3aa07430"
+    },
+    {
+      "id": "ember-original.ember.cups-06",
+      "file": "art/ember-original.ember.cups-06.webp",
+      "sha256": "d4f53b2e6dead45985f722c018ffa381a5a697906edce42316164b6995ba7086"
+    },
+    {
+      "id": "ember-original.ember.cups-07",
+      "file": "art/ember-original.ember.cups-07.webp",
+      "sha256": "57d68cacb8a67b6423dfdb4150fda22f3fec4fccf72945df605e2f173bef3cd1"
+    },
+    {
+      "id": "ember-original.ember.cups-08",
+      "file": "art/ember-original.ember.cups-08.webp",
+      "sha256": "11dc98f890f23b5ec1b9da597879a5fcebf961847842d43452fd7d5439acde65"
+    },
+    {
+      "id": "ember-original.ember.cups-09",
+      "file": "art/ember-original.ember.cups-09.webp",
+      "sha256": "fd123ee367e27407b699e660df2b03aad50e7957de3a58211cd5e1eddaed91bb"
+    },
+    {
+      "id": "ember-original.ember.cups-10",
+      "file": "art/ember-original.ember.cups-10.webp",
+      "sha256": "cf1e77b6ae4b6b333b83512b181f38458b8347848f15a4a5882e54c6ca35e180"
+    },
+    {
+      "id": "ember-original.ember.cups-11",
+      "file": "art/ember-original.ember.cups-11.webp",
+      "sha256": "0555ccd9aa9de17066d48eda0c9c60ecd88dafba440a6addd8f2902a0c3484b1"
+    },
+    {
+      "id": "ember-original.ember.cups-12",
+      "file": "art/ember-original.ember.cups-12.webp",
+      "sha256": "b449504170b4f27765a24d473198b3868eaa5698f8c79bcac6140457875f8d18"
+    },
+    {
+      "id": "ember-original.ember.cups-13",
+      "file": "art/ember-original.ember.cups-13.webp",
+      "sha256": "9f68e5c7dac050f7740fae31ddd6f51d561ac4d1ddeb0aa6e19c9e10e4e035a3"
+    },
+    {
+      "id": "ember-original.ember.cups-14",
+      "file": "art/ember-original.ember.cups-14.webp",
+      "sha256": "2973898e4de1aa5d476c6b3a9227750822e99381c06ad04850b2f2aefe516b19"
+    },
+    {
+      "id": "ember-original.ember.swords-01",
+      "file": "art/ember-original.ember.swords-01.webp",
+      "sha256": "7f470f926d6bd99eeb700c4bfa8d10c87eef9ffba02c6725f63cf5026b8f097b"
+    },
+    {
+      "id": "ember-original.ember.swords-02",
+      "file": "art/ember-original.ember.swords-02.webp",
+      "sha256": "2917ab6a9efde248c6d3fa396f995c80acad0c0819d82deecfbb282534efcd4f"
+    },
+    {
+      "id": "ember-original.ember.swords-03",
+      "file": "art/ember-original.ember.swords-03.webp",
+      "sha256": "41e94107bbf5cc5d323e32a2032a45718586e4205bf36c03477a50ffc163b26a"
+    },
+    {
+      "id": "ember-original.ember.swords-04",
+      "file": "art/ember-original.ember.swords-04.webp",
+      "sha256": "3806cc6b897c8efb7790b5845f943fe9e15add4677091e7f6334c520aa4b69b9"
+    },
+    {
+      "id": "ember-original.ember.swords-05",
+      "file": "art/ember-original.ember.swords-05.webp",
+      "sha256": "fcf69777dbfdee0f53962c69b3d9d560dd6fdc54b1c5e959a0e24bd9160f9f53"
+    },
+    {
+      "id": "ember-original.ember.swords-06",
+      "file": "art/ember-original.ember.swords-06.webp",
+      "sha256": "d57420b0eb8528376da9c53d457401d731618268218cb334ef455b6937fad4c7"
+    },
+    {
+      "id": "ember-original.ember.swords-07",
+      "file": "art/ember-original.ember.swords-07.webp",
+      "sha256": "ddd94ae665771219826b3109c9d7a8ea731fb406386163b4c788b5b5f2dc6ff0"
+    },
+    {
+      "id": "ember-original.ember.swords-08",
+      "file": "art/ember-original.ember.swords-08.webp",
+      "sha256": "cec6978401057652843d5a8f3b7e2301e15da51487d8bb1e168eb38a6b336371"
+    },
+    {
+      "id": "ember-original.ember.swords-09",
+      "file": "art/ember-original.ember.swords-09.webp",
+      "sha256": "c12bac442ae736ebd40f6754e05845878fa9ddb0baac218193ccb95bdb8b4cde"
+    },
+    {
+      "id": "ember-original.ember.swords-10",
+      "file": "art/ember-original.ember.swords-10.webp",
+      "sha256": "81e6e436220c85b82bc5f455861e54a9d57cc7b6cae148ba0ea4b1dbec1eeca8"
+    },
+    {
+      "id": "ember-original.ember.swords-11",
+      "file": "art/ember-original.ember.swords-11.webp",
+      "sha256": "5702b145241f5880550a5c1b6f05a9d0b38d44a565ffad28319209915d4866b0"
+    },
+    {
+      "id": "ember-original.ember.swords-12",
+      "file": "art/ember-original.ember.swords-12.webp",
+      "sha256": "f7fe3c8db22409d96d3c7755c268fddca61e29a0f13bc61b6ac97734db95c6e6"
+    },
+    {
+      "id": "ember-original.ember.swords-13",
+      "file": "art/ember-original.ember.swords-13.webp",
+      "sha256": "c53fab4fa28e3242bb23a53d5e3e49752f3f1750d3dbe857d156d0e4dc39cb56"
+    },
+    {
+      "id": "ember-original.ember.swords-14",
+      "file": "art/ember-original.ember.swords-14.webp",
+      "sha256": "d3650f5d391797fb153275bfe56f1a71864c5f001c6c66ea47119183f40ebb47"
+    },
+    {
+      "id": "ember-original.ember.pentacles-01",
+      "file": "art/ember-original.ember.pentacles-01.webp",
+      "sha256": "cb5dc847ce0b448e9ca3488ce299d4d66e79fee0c7c305e523f0f05d6dc179d6"
+    },
+    {
+      "id": "ember-original.ember.pentacles-02",
+      "file": "art/ember-original.ember.pentacles-02.webp",
+      "sha256": "093c117188d7c8f03cc7a0842b4a367f551b0506d64e0930126631dccfead626"
+    },
+    {
+      "id": "ember-original.ember.pentacles-03",
+      "file": "art/ember-original.ember.pentacles-03.webp",
+      "sha256": "5763b399d3e439c913bb4e59ccf465a8e3658a1244e8a84ac71de40403fb38ea"
+    },
+    {
+      "id": "ember-original.ember.pentacles-04",
+      "file": "art/ember-original.ember.pentacles-04.webp",
+      "sha256": "b42440db218c11e560a05d25eb46076db70ddff1f26e226f1f2711156ab54e1f"
+    },
+    {
+      "id": "ember-original.ember.pentacles-05",
+      "file": "art/ember-original.ember.pentacles-05.webp",
+      "sha256": "1cd2e11683b8dd7d59d789e068b0199313e074925c763a218224e4b0b23946b7"
+    },
+    {
+      "id": "ember-original.ember.pentacles-06",
+      "file": "art/ember-original.ember.pentacles-06.webp",
+      "sha256": "38c323775cf282abe025a75a03a4622b42a7e50020961100cac65f72a19e4e97"
+    },
+    {
+      "id": "ember-original.ember.pentacles-07",
+      "file": "art/ember-original.ember.pentacles-07.webp",
+      "sha256": "9d2f811d7c9cc13d5b66228dcdd16f0a781926f4200ab74dcf4106e1ad3d9a90"
+    },
+    {
+      "id": "ember-original.ember.pentacles-08",
+      "file": "art/ember-original.ember.pentacles-08.webp",
+      "sha256": "bd3fe959505adcb82e9b80cac0759508f394ac447fc5cceb5df1f230cb090146"
+    },
+    {
+      "id": "ember-original.ember.pentacles-09",
+      "file": "art/ember-original.ember.pentacles-09.webp",
+      "sha256": "377cf407017abb43b3f7e6c66088284873db3a43187e5ccf56c00603c8868f5f"
+    },
+    {
+      "id": "ember-original.ember.pentacles-10",
+      "file": "art/ember-original.ember.pentacles-10.webp",
+      "sha256": "94ca7678f25bae9404dd99293ccf753a8bde5ae69556b387258d3bdab9526f7a"
+    },
+    {
+      "id": "ember-original.ember.pentacles-11",
+      "file": "art/ember-original.ember.pentacles-11.webp",
+      "sha256": "2aacaf01ba3cf180460d1e49a109a16d15daefa317a7a47171750694e3c39f75"
+    },
+    {
+      "id": "ember-original.ember.pentacles-12",
+      "file": "art/ember-original.ember.pentacles-12.webp",
+      "sha256": "09e4364ca34ee5a3aba84e6dc55b84f9f3c0fec85b183a4dc5f993a3c63ca18c"
+    },
+    {
+      "id": "ember-original.ember.pentacles-13",
+      "file": "art/ember-original.ember.pentacles-13.webp",
+      "sha256": "e79401cf20c80b8dcd3b9d40424354d047d62cfc231a3f81a917824e0cb9741c"
+    },
+    {
+      "id": "ember-original.ember.pentacles-14",
+      "file": "art/ember-original.ember.pentacles-14.webp",
+      "sha256": "5ba143f000f076475acb3e0fce4c0db15ff189596cf2841fc1e54d8dd2400c1f"
+    }
+  ]
+}
