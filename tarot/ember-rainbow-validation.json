@@ -1,0 +1,54 @@
+{
+  "status": "Static checks and pinned native loadBundle import PASSED (156 definitions). Match resolution, playtesting, balancing and replay verification NOT run.",
+  "engineCommit": "7af6147ab9a854134006d23875070c021bf1b6d6",
+  "profile": "hapa_open_10x9_v3_07",
+  "creator": {
+    "id": "hapa:ember",
+    "kind": "author_mark",
+    "label": "EMBER 🔥"
+  },
+  "checks": {
+    "newDefinitions": 156,
+    "majors": 44,
+    "minors": 112,
+    "nodesRepresented": 100,
+    "colors": {
+      "red": 21,
+      "blue": 20,
+      "black": 21,
+      "yellow": 20,
+      "purple": 17,
+      "white": 18,
+      "orange": 20,
+      "green": 19
+    },
+    "operationCounts": {
+      "protection_modifier": 44,
+      "damage": 18,
+      "formation_immediate": 38,
+      "counter": 18,
+      "place_row_enchantment": 7,
+      "mint_row_multiplier": 7
+    },
+    "unsupportedOperations": 0,
+    "pinkCount": 0,
+    "lineageParentsVerified": 156,
+    "allDefinitionHashesVerified": true,
+    "allBundleHashesVerified": true,
+    "engineValidateContentPassed": true,
+    "nativeLoadBundlePassed": true,
+    "nativeLoadBundleReceived": 156,
+    "galleryJavaScriptSyntaxPassed": true
+  },
+  "bundleHashes": {
+    "rainbow": "sha256:fcf3f8065a592ec974ac52b6eae5be69020421a082d8c178c5367be6ca7842d3",
+    "ember": "sha256:bf0bcfd6fd2448e0a42a1d78fd1029edcb28f0cd44b6983ec5a19618a35eb44e",
+    "both": "sha256:7b835e56c7daef4475657dbf40280ff6298fd25243863ae8e56d19274095ef26"
+  },
+  "limits": [
+    "The pinned Hapa Versus content adapter accepted the complete bundle without errors; this does not prove strategic fairness or ability availability during a live game.",
+    "Color names teach Daos; board-generated Mana and payment costs remain separate.",
+    "Future mechanic proposals are not in the native bundles.",
+    "No completed real-game replay or balance experiments were run in this session."
+  ]
+}

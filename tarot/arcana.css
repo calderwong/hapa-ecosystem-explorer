@@ -11,3 +11,7 @@
 #arcana-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}#arcana-detail>img{width:100%;height:auto;max-height:73dvh;object-fit:contain;background:#060c16;border-radius:8px}.arcana-copy h2,.arcana-copy h3{font-family:Georgia,serif;margin:.35em 0}.arcana-copy h3{color:#f6cf88}.arcana-copy p{line-height:1.45}.teaches-links{display:grid;gap:5px;margin:12px 0}
 @media(max-width:700px){#deck-select,.rules-bay{grid-template-columns:1fr}#arcana-detail{grid-template-columns:1fr}#arcana-detail>img{max-height:57dvh}#tarot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tile-ink{padding:8px}.tile-ink .flavor{font-size:.83rem}}
 .setup-description{margin-top:10px}.setup-description summary{cursor:pointer;color:#edd09a}.plan-list{padding-left:1.25em;line-height:1.4}.plan-list li+li{margin-top:5px}
+
+/* EMBER 🔥: eight-Dao collections (Pink reserved) */
+.tarot-cover.rainbow-spectrum{background:linear-gradient(125deg,#30223e 0%,#163e45 54%,#283719 100%)}
+.tarot-cover.ember-fire{background:linear-gradient(135deg,#3b211c 0%,#281725 58%,#182837 100%)}
