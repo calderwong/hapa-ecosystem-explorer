@@ -55,6 +55,8 @@ and then `node tarot/source/verify-all.mjs <pinned-verseus-checkout> tarot`.
 The local launcher includes the unchanged lil-gui 0.21.0 MIT ES module
 specified by the game's vendored engine lockfile, with its license beside it.
 
-## EMBER's Rainbow and EMBER collections
+## EMBER 🔥 Original Tarot
 
-Two additional complete 78-card Tarot decks are available in this gallery: **Rainbow** (eight color Daos) and **EMBER** (the cultivation cycle). Read the [design and provenance notes](ember-rainbow-README.md), get the [combined native bundle](ember-rainbow.verseus-bundle.json), review [starter setups](ember-rainbow-setups.json) and inspect the [static checks](ember-rainbow-validation.json). Pink is held back. The original Loom cards and their author marks remain unchanged.
+The [separate Rainbow & EMBER original Tarot gallery](ember-original/index.html) contains 156 independently authored, Tarot-aligned card identities and GPT Image-based card art. The original mechanics are **proposals, not installed VerseUs operations**; Pink is excluded. [Source, provenance and status](ember-original/README.md).
+
+Previously generated `ember-rainbow*` native bundles and Loom-parent derivative cards remain in Git for history and deterministic replay references but are **superseded** and must not be presented as the current EMBER original edition. Loom's own Tidemark Concord and Sunwake Expedition remain unchanged.
