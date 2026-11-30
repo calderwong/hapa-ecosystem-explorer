@@ -16,7 +16,7 @@ function detail(c){
  const idx=cards.filter(x=>x.deck===c.deck).findIndex(x=>x.id===c.id);
  shell.append(sprite(c,idx,280,420));const t=make('div','','longtext');
  t.append(make('p',c.tarot+' · '+c.dao.toUpperCase(),'status'),make('h2',c.title),make('p',c.flavor));
- const fields=[['Tarot meaning',c.tarot_alignment],['Shadow / reversal',c.reversed_shadow],['Lesson',c.teaching],['Original proposed mechanic',c.mechanic.rule],['Operation family',c.mechanic.engine_op],['Mechanic status','DESIGN ONLY — not installed in the VerseUs engine.']];
+ const fields=[['Tarot meaning',c.tarot_alignment],['Shadow / reversal',c.reversed_shadow],['Lesson',c.teaching],['Original proposed mechanic',c.mechanic.rule],['Operation family',c.mechanic.engine_op],['Mechanic status','Original design proposal. A separately versioned V1 playable effect is available through the complete 156-card EMBER Original Hapa Versus bundle; the exact live rule may differ from this source proposal.']];
  for(const [label,value] of fields){t.append(make('h3',label),make('p',value||''));}
  shell.append(t);$('card-dialog').showModal();
 }
