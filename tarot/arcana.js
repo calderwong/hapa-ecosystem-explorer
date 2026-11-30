@@ -13,7 +13,7 @@ let active=data.decks.find(d=>d.id===url.get('deck'))?.id??data.decks.find(d=>d.
 const deckBox=$('deck-select'), dialog=$('arcana-dialog');
 for(const d of data.decks){
  const e=div('article','','tarot-cover '+d.palette);
- const im=div('img');im.src='art/'+d.id+'-cover.webp';im.alt='';im.width=640;im.height=960;im.decoding='async';
+ const im=div('img');im.src=d.coverArt||(d.coverNode&&nodeArt[d.coverNode]?'../'+nodeArt[d.coverNode].art:'art/'+d.id+'-cover.webp');im.alt='';im.width=640;im.height=960;im.decoding='async';
  const inner=div('div','','cover-ink');
  inner.append(div('p','22 MAJORS · 56 MINORS','eyebrow'),div('h2',d.title),div('p',d.theme));
  const select=div('button','Browse '+d.title);select.type='button';select.dataset.deck=d.id;select.onclick=()=>{active=d.id;render();$('cards').scrollIntoView({block:'start'});};
@@ -39,7 +39,7 @@ function open(c){
  const nodes=div('div','','teaches-links');nodes.append(anchor('Open teaching node in flowchart ↗','../index.html?node='+encodeURIComponent(c.node)));
  for(const id of c.secondary)nodes.append(anchor('Related node: '+id+' ↗','../index.html?node='+encodeURIComponent(id)));
  const hash=anchor('Link to this card','?deck='+encodeURIComponent(active)+'&card='+encodeURIComponent(c.id));
- copy.append(nodes,hash,div('p',c.mark,'loom-signature'));
+ if(c.proposal){copy.append(div('h3','Future mechanic lab — not active'),div('p',c.proposal),div('h3','Research prompt'),div('p',c.research));}copy.append(nodes,hash,div('p',c.mark,'loom-signature'));
  block.replaceChildren(pic(c,true),copy);
  dialog.showModal();
 }
@@ -53,10 +53,10 @@ function render(){
  for(const c of list){
   const tile=div('button','','arcana-tile hue-'+c.color);tile.type='button';
   const text=div('div','','tile-ink');
-  text.append(div('p',c.arcana==='major'?'MAJOR · '+String(c.rank).padStart(2,'0'):upper(c.suit)+' · '+c.rank,'eyebrow'),div('h3',c.title),div('p',c.flavor,'flavor'),div('p','🧵 Loom','loom-signature'));
+  text.append(div('p',c.arcana==='major'?'MAJOR · '+String(c.rank).padStart(2,'0'):upper(c.suit)+' · '+c.rank,'eyebrow'),div('h3',c.title),div('p',c.flavor,'flavor'),div('p',c.mark==='EMBER 🔥'?'🔥 EMBER':'🧵 Loom','loom-signature'));
   tile.append(pic(c),text);tile.addEventListener('click',()=>open(c));frag.append(tile);
  }
- $('card-count').textContent=d.title+' · '+list.length+' of 78 cards';
+ $('card-count').textContent=d.title+' · '+list.length+' of '+d.cards.length+' cards';
  $('tarot-grid').replaceChildren(frag);
 }
 $('card-search').addEventListener('input',render);$('arcana-filter').addEventListener('change',render);
