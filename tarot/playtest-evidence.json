@@ -1,0 +1,69 @@
+{
+  "engineCommit": "7af6147ab9a854134006d23875070c021bf1b6d6",
+  "profile": "hapa_open_10x9_v3_07",
+  "method": "Four bounded heuristic checks with seats swapped. Every placed Major was checked against real protection; all deck bytes imported through the stock engine adapter. Not balance or full human acceptance.",
+  "summaries": [
+    {
+      "A": "Evidence Line",
+      "B": "Dawn Run",
+      "seed": 7,
+      "ticks": 14,
+      "result": "unfinished",
+      "verified": true,
+      "minted": 41,
+      "resolvedOrCountered": 0
+    },
+    {
+      "A": "Dawn Run",
+      "B": "Evidence Line",
+      "seed": 7,
+      "ticks": 14,
+      "result": "unfinished",
+      "verified": true,
+      "minted": 40,
+      "resolvedOrCountered": 0
+    },
+    {
+      "A": "Common Lantern",
+      "B": "Banked Ember",
+      "seed": 11,
+      "ticks": 14,
+      "result": "unfinished",
+      "verified": true,
+      "minted": 45,
+      "resolvedOrCountered": 0
+    },
+    {
+      "A": "Banked Ember",
+      "B": "Common Lantern",
+      "seed": 11,
+      "ticks": 14,
+      "result": "unfinished",
+      "verified": true,
+      "minted": 45,
+      "resolvedOrCountered": 0
+    }
+  ],
+  "definitionProbes": {
+    "guard": 44,
+    "formation": 28,
+    "damage": 11,
+    "resource": 47,
+    "tide": 10,
+    "counter": 16
+  },
+  "probeBoundary": "Prepared states, not naturally reached openings: every Major positive and off-channel case, each damage resolution, response counter, wheel turn, row mint multiplier, and resource-only card through both the load and burn actions.",
+  "localBrowser": {
+    "profile": "hapa_open_10x9_v3_07",
+    "setupA": "Evidence Line",
+    "setupB": "Banked Ember",
+    "boundary": "One isolated Chrome client on loopback, human seat vs heuristic bot; not peer verification or a human acceptance playtest.",
+    "assertions": [
+      "Distinct native setup banks with four Majors each",
+      "Banked Ember in Seat B Major lineup",
+      "A minted Minor carries the selected Arcana definition",
+      "Card inspector shows signed lesson and loaded artwork",
+      "Load Supply from an actual board-minted Minor; Ready resolves the order"
+    ]
+  }
+}

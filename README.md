@@ -24,3 +24,12 @@ still do not upload graph contents and do not resolve artwork from imported data
 `python3 build-node-visuals.py <reviewed-source-directory>` rebuilds the public
 derivatives with Pillow from the reviewed source PNGs and receipts; the normal
 build rejects incomplete coverage. Preview output is not a deployable deck.
+
+## VerseUs Tarot
+
+The [Loom’s Hapa Arcana gallery](tarot/index.html) teaches all 100 inventory
+entries through two 78-card collections. Node details link to the Tarot cards
+that teach that node, while each Tarot card links back to the flowchart.
+These are learning links, not new runtime edges. See the [Arcana notes](tarot/README.md)
+for the distinction between the 156 collectible definitions and the nine
+column bindings, native bundle import, and the optional local VerseUs launcher.

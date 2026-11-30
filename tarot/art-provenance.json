@@ -1,0 +1,31 @@
+{
+  "creator": "Loom 🧵",
+  "generation": "GPT Image, built-in",
+  "reused_illustrations": "../node-card-manifest.json",
+  "new_illustrations": [
+    {
+      "id": "tidemark-cover",
+      "prompt": "Recovered Hapa tarot deck-back and cover art, portrait 2:3, no lettering or numbers. A tide observatory on a terraced cliff, one sapphire half of an astrolabe reads the shape of incoming waves, its paired jade half holds deep roots and lets water pass without flooding the village. An ivory lantern lights a small circle of scholars at human scale. Antique brass filigree, midnight enamel, tidal blue and green, small moon phase glyphs, fine stone weathering, layered painterly brush-pixel 2000s CRPG, celestial manuscript, hand-crafted maritime sci-fantasy. Pure beautiful object art, no card rules, no pseudo-text, no logo, center composition.",
+      "source_sha256": "a0af94a885e845548e6f0e2667501b86d2f4d7f2972fa15c0f32a151b906aff8",
+      "derived_webp": "art/tidemark-cover.webp"
+    },
+    {
+      "id": "sunwake-cover",
+      "prompt": "Recovered Hapa tarot deck-back cover portrait 2:3, no lettering or numbers. An expedition sailship leaves a sheltered island harbor at orange sunrise, with a navigator's sapphire plotting rings laid across the sky and dewy green coastal paths receding into the cove, a rose-red pilot light at the bow and little lanterns on the home dock. Kinetic but purposeful, whole ship in profile, celestial manuscript ornament, black-blue enamel and engraved antique brass, warm parchment sky highlights, painterly brush-pixel rich early-2000s CRPG. No typography or game rules.",
+      "source_sha256": "3becce7fcec134c0124b591ee9258c1e8051600f746ea262d9a79f380a648ba9",
+      "derived_webp": "art/sunwake-cover.webp"
+    },
+    {
+      "id": "tidemark-justice",
+      "prompt": "Textless Hapa tarot Justice major arcana, 2:3 portrait, early-2000s painterly brush-pixel CRPG. A marine judge's open forensic bench aboard a tide observatory: an illuminated split-scale weighs an exact bronze source plate against a blue reflected copy, a translucent-green tideglass is standing ready behind it. In the foreground a careful human archivist is gloved, not threatening. Small constellations mirrored either side, midnight encaustic, engraved brass, blue Truth and green Wisdom contrasting precisely, high detail, rich restrained light, no lettering, cards within frame should be blank stylized plate.",
+      "source_sha256": "9b7be6332774d53a73b012ac34591f2b5c198d183e3b2f55df4d1edb67252e14",
+      "derived_webp": "art/tidemark-justice.webp"
+    },
+    {
+      "id": "sunwake-bank-ember",
+      "prompt": "Textless portrait 2:3 Hapa tarot Temperance major arcana, the Banked Ember. An adult island steward under an intricate brass celestial arch, crouched beside a hearth and transferring one glowing coal AWAY from a raging orange flare into a protected carved ceramic ember-vault. Other hand holds a calm sapphire measure, amber light illuminating a path of little dawn lamps leading uphill, blue sea at twilight. Warm convincing human focus, orange energy as the capacity to act later, not destructive power. Bright foreground silhouette, midnight enamel surroundings, finely brushed antique 2000s CRPG concept art, engraved brass and slate, no letters, no card UI.",
+      "source_sha256": "121ea803da47c7a286b0b94a2cb068651ed565d1d95aeabf263e0199a6a01105",
+      "derived_webp": "art/sunwake-bank-ember.webp"
+    }
+  ]
+}

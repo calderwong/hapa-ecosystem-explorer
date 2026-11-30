@@ -20,3 +20,5 @@
 .full-card-text p,.full-card-text li{font-size:.91rem;color:#b8ccde}.full-card-text li+li{margin-top:6px}
 .full-card-text h2{margin:.15em 0}.full-card-text h3{font-size:1rem}.full-card-text ul{padding-left:1.25rem}
 @media(max-width:560px){#full-card{grid-template-columns:1fr;gap:7px}#full-card>img{max-height:60dvh;margin:auto;width:auto;max-width:100%}.full-card-text{padding:6px}}
+.arcana-entry{display:inline-block;border:1px solid #8b7040;border-radius:8px;padding:8px 11px;background:#282135;color:#f2d092;font-size:.85rem;line-height:1.25;text-underline-offset:.2em;white-space:normal}
+.tarot-teaches{padding:9px 10px;border:1px solid #795e45;border-radius:8px;background:#241e2c}.tarot-teaches .detail-link{color:#f4d39c}

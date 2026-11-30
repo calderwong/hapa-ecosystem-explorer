@@ -171,6 +171,7 @@ function openCard(n){
  const details=el('div','','full-card-text'),t=el('h2',nodeTitle(n));t.id='full-card-title';
  details.append(el('p','HAPA · NODE CARD','eyebrow'),t,section('What it does',n.info?.description||n.notes),section('Read the image',art.cue));
  if(n.info?.context)details.append(section('How it fits',n.info.context));
+ const arcana=index===0?tarotLinks(n.id):null;if(arcana)details.append(arcana);
  const connections=current.edges.filter(e=>e.from===n.id||e.to===n.id);
  if(connections.length){
   const l=el('ul');
@@ -182,6 +183,24 @@ function openCard(n){
  details.append(link('Open card artwork ↗',art.art));
  $('full-card').replaceChildren(img,details);
  dialog.showModal();
+}
+const teaches=new Map();
+for(const d of window.LOOM_TAROT?.decks??[]){
+ for(const c of d.cards){
+  for(const id of new Set([c.node,...c.secondary])){
+   if(!teaches.has(id))teaches.set(id,[]);
+   teaches.get(id).push({card:c,deck:d});
+  }
+ }
+}
+function tarotLinks(id){
+ const matches=teaches.get(id);if(!matches?.length)return null;
+ const e=el('section','','node-detail tarot-teaches');
+ e.append(el('h4','Play this node · VerseUs Tarot'));
+ for(const {card,deck} of matches){
+  e.append(link(card.title+' · '+deck.title,'tarot/index.html?deck='+encodeURIComponent(deck.id)+'&card='+encodeURIComponent(card.id)));
+ }
+ return e;
 }
 function show(){
  const p=$('selection');p.replaceChildren();
@@ -211,6 +230,7 @@ function show(){
  if(info?.source)sources.append(link('Read published source ↗',info.source));
  if(info?.origin==='atlas-summary')sources.append(el('p','Hapa atlas summary.'));
  p.append(sources);
+ const arcana=index===0?tarotLinks(n.id):null;if(arcana)p.append(arcana);
  for(const [label,matching,to] of [
   ['Outgoing',current.edges.filter(e=>e.from===selected),'to'],
   ['Incoming',current.edges.filter(e=>e.to===selected),'from']]){
@@ -275,4 +295,6 @@ for(const event of ['pointerup','pointercancel'])window.addEventListener(event,e
 });
 new ResizeObserver(()=>{if(camera)view()}).observe(svg);
 draw(maps[0],0);
+const requested=new URLSearchParams(location.search).get('node');
+if(requested&&byId.has(requested)){ pick(requested); locate(requested); }
 
