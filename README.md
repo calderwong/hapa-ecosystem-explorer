@@ -4,5 +4,5 @@ A static viewer of four already-public [Hapa flowcharts](https://github.com/cald
 
 The browser can also open Flowcraft v6 JSON files you select. These files are parsed in memory on your device. They are not uploaded, cached, stored, or included in the deployment. The site has no backend, analytics, third-party assets, or network calls from its application. Reloading clears an imported chart.
 
-The bundled drawings represent published descriptions, not current service health. Zoom, pan, filter, and inspect the chart without editing the source file.
+The bundled drawings represent published descriptions, not current service health. Zoom, pan, search, and click nodes for a short explanation and a verified public repository link wherever applicable. Local imports show their embedded notes and only use the same public link allowlist; they do not publish new node data.
 

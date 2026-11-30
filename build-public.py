@@ -4,6 +4,15 @@ import json,re
 root=Path(__file__).resolve().parent
 t=(root/'public-flow-source.md').read_text()
 out=[]
+repos=json.loads((root/'verified-public-repos.json').read_text())
+details={}
+for line in (root/'node-details.tsv').read_text().splitlines():
+ title,id,kind,description,context,repo=line.split('|')
+ assert (title,id) not in details and (not repo or repo in repos)
+ details[title,id]={'kind':kind,'description':description,'context':context,'repo':repos.get(repo)}
+anchors={'Ecosystem overview':'ecosystem-overview','Onboarding path':'onboarding-path','Card/media loop':'cardmedia-loop','Operations loop':'operations-loop'}
+upstream='https://github.com/calderwong/hapa/blob/main/docs/FLOWCHART.md#'
+covered=set()
 for title,block in re.findall(r'## ([^\n]+)\n\n\x60\x60\x60mermaid\n(.*?)\x60\x60\x60',t,re.S):
  nodes={}; edges=[]; alt={'data':{'wiki','canon','names','systems','cards','raw','search','registry'},'ops':{'overwatch','tasks','agents','agent','telemetry','keys','crypto','verify','commit','report'},'media':{'media','avatar','songs','comic','cymatica','assets'}}
  for line in block.splitlines()[1:]:
@@ -40,8 +49,11 @@ for title,block in re.findall(r'## ([^\n]+)\n\n\x60\x60\x60mermaid\n(.*?)\x60\x6
  for row,items in enumerate(bands):
   for col,n in enumerate(items):
    nodes[n].update({'x':(col-(len(items)-1)/2)*205,'y':row*130,'w':177,'h':60})
+ for n in nodes.values():
+  key=(title,n['id']); covered.add(key)
+  n['info']={**details[key],'source':upstream+anchors[title]}
  out.append({'title':title,'description':'From the published Hapa Flowcharts. Arrows show documented relationships, not verified live routes.',
  'nodes':list(nodes.values()),'edges':edges})
-assert len(out)==4
-(root/'public-maps.js').write_text('window.PUBLIC_MAPS = '+json.dumps(out,ensure_ascii=False,indent=2)+';\n')
+assert len(out)==4 and covered==set(details)
+(root/'public-maps.js').write_text('window.PUBLIC_MAPS = '+json.dumps(out,ensure_ascii=False,indent=2)+';\nwindow.PUBLIC_REPOS = '+json.dumps(repos,ensure_ascii=False,sort_keys=True)+';\n')
 

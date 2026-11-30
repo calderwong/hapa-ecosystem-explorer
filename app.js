@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const svg=$('graph'), ns='http://www.w3.org/2000/svg', maps=window.PUBLIC_MAPS;
+const svg=$('graph'), ns='http://www.w3.org/2000/svg', maps=window.PUBLIC_MAPS, repos=window.PUBLIC_REPOS;
 let current, index, selected, byId=new Map(), poses=new Map(), nodeEl=new Map(), edgeEl=[], bounds, camera, rendered;
 let contacts=new Map(), gesture=null, streak=0, clickBlock=0;
 const tag=(name,attrs={})=>{const e=document.createElementNS(ns,name);for(const [key,val] of Object.entries(attrs))e.setAttribute(key,val);return e;};
@@ -88,11 +88,34 @@ function filter(){
  $('status').textContent=q?hits.size+' matching nodes · Enter to jump to the first match':byId.size+' nodes · '+edgeEl.length+' links · drag to pan';
  return [...hits];
 }
+function section(title,body){
+ const box=el('section','','node-detail');
+ box.append(el('h4',title),el('p',body,'note'));
+ return box;
+}
+function link(title,href){
+ const a=el('a',title,'detail-link');
+ a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a;
+}
 function show(){
  const p=$('selection');p.replaceChildren();
  if(selected===null){p.append(el('h3','Pick a node'),el('p','Select any shape or use Tab and Enter to inspect it.'));return;}
- const n=byId.get(selected);p.append(el('h3',n.label));
- if(n.notes)p.append(el('p',n.notes,'note'));
+ const n=byId.get(selected);
+ const info=index===null?null:n.info;
+ p.append(el('p',info?.kind||'LOCAL CHART NODE','eyebrow'),el('h3',n.label));
+ if(info){
+  p.append(section('What it does',info.description),section('How it fits',info.context));
+ }else{
+  p.append(section('Chart notes',n.notes||'This chart does not supply a description for this node.'));
+ }
+ const sources=el('section','','node-detail references');
+ sources.append(el('h4','Links'));
+ // Imported charts contribute text only. Repo URLs are from a verified public allowlist.
+ const repo=info?.repo|| (index===null&&Object.hasOwn(repos,n.id)?repos[n.id]:null);
+ if(repo)sources.append(link('Open '+repo+' on GitHub ↗','https://github.com/calderwong/'+repo));
+ else sources.append(el('p','No verified public repository linked.'));
+ if(info?.source)sources.append(link('Read published flow ↗',info.source));
+ p.append(sources);
  for(const [label,matching,to] of [
   ['Outgoing',current.edges.filter(e=>e.from===selected),'to'],
   ['Incoming',current.edges.filter(e=>e.to===selected),'from']]){
