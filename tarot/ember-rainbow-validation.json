@@ -1,5 +1,5 @@
 {
-  "status": "STATIC checks passed only. Engine import, live game resolution, and balancing have NOT been run.",
+  "status": "Static checks and pinned native loadBundle import PASSED (156 definitions). Match resolution, playtesting, balancing and replay verification NOT run.",
   "engineCommit": "7af6147ab9a854134006d23875070c021bf1b6d6",
   "profile": "hapa_open_10x9_v3_07",
   "creator": {
@@ -35,7 +35,10 @@
     "lineageParentsVerified": 156,
     "allDefinitionHashesVerified": true,
     "allBundleHashesVerified": true,
-    "engineValidateContentPassed": true
+    "engineValidateContentPassed": true,
+    "nativeLoadBundlePassed": true,
+    "nativeLoadBundleReceived": 156,
+    "galleryJavaScriptSyntaxPassed": true
   },
   "bundleHashes": {
     "rainbow": "sha256:fcf3f8065a592ec974ac52b6eae5be69020421a082d8c178c5367be6ca7842d3",
@@ -43,8 +46,9 @@
     "both": "sha256:7b835e56c7daef4475657dbf40280ff6298fd25243863ae8e56d19274095ef26"
   },
   "limits": [
-    "Colors reflect Dao instruction, not intrinsic Mana payments.",
-    "Future mechanic proposals in the gallery are not part of native executable definitions.",
-    "No independent balance games, real runtime import, or replay checks were run here."
+    "The pinned Hapa Versus content adapter accepted the complete bundle without errors; this does not prove strategic fairness or ability availability during a live game.",
+    "Color names teach Daos; board-generated Mana and payment costs remain separate.",
+    "Future mechanic proposals are not in the native bundles.",
+    "No completed real-game replay or balance experiments were run in this session."
   ]
 }
