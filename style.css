@@ -3,3 +3,20 @@
 .node-detail{margin:12px 0}.node-detail h4{font-size:.76rem;color:#d5e4f3;letter-spacing:.035em;margin:0 0 4px}.node-detail p{margin:0}.detail-link{display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere;font-size:.82rem;text-underline-offset:.2em;margin:6px 0}.references{padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:#0c1b2a}
 
 #directory{padding:26px 0 10px;scroll-margin-top:12px}.directory-head{display:flex;justify-content:space-between;align-items:end;gap:12px}.directory-head h2{font-size:1.7rem;margin:0}.directory-head span,.directory-intro,.directory-card p{color:var(--soft);line-height:1.45}.directory-intro{margin:6px 0 14px}.directory-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:10px}.directory-card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:12px 14px;overflow-wrap:anywhere}.directory-card .eyebrow{color:var(--aqua)}.directory-card h3{margin:4px 0;font-size:1.05rem}.directory-name{padding:0;background:none;border:0;color:#eef7ff;text-align:left;font-weight:700;text-decoration:underline;text-underline-offset:3px}.directory-card p{margin:5px 0;font-size:.84rem}.directory-card .directory-context{color:#bbd4e4}.directory-card[hidden]{display:none}
+
+/* Neoblade Node Cards: blue is the node identity; violet and gold accent media and work. */
+.has-node-card{position:relative;border-top:2px solid #4facfe;background:linear-gradient(150deg,#12273a,#0b1826 72%)}
+.has-node-card:focus-within{border-color:#80c1ff}.deck-card-top{display:flex;align-items:flex-start;gap:12px}
+.gallery-art,.inspector-art{position:relative;display:block;padding:0;overflow:hidden;border:1px solid #6588a5;border-radius:8px;background:#080e19}
+.gallery-art{ flex:0 0 75px } .gallery-art img{width:100%;height:auto;display:block}
+.gallery-art:hover,.inspector-art:hover{border-color:#f6c96d}
+.inspector-art{width:min(100%,190px);margin:12px 0;background:#080e19}
+.inspector-art img{display:block;width:100%;height:auto}.inspector-art span{display:block;text-align:center;font-size:.78rem;padding:6px 8px;color:#cce6ff}
+.directory-card .image-cue{font-size:.78rem;color:#b5cce0;border-left:2px solid #4facfe;padding-left:8px}
+#card-dialog{background:#0a1221;color:#f8f3e7;border:1px solid #4facfe;border-radius:16px;padding:12px;width:min(850px,94vw);max-height:92dvh;overflow:auto;box-shadow:0 14px 80px #000a}
+#card-dialog::backdrop{background:#03060bd9}#card-dialog .card-dialog-controls{display:flex;justify-content:flex-end;margin-bottom:10px}
+#full-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+#full-card>img{width:100%;height:auto;max-height:72dvh;object-fit:contain;align-self:start;border:1px solid #46678a;border-radius:9px;background:#050914}.full-card-text{padding:10px 8px 10px 0}
+.full-card-text p,.full-card-text li{font-size:.91rem;color:#b8ccde}.full-card-text li+li{margin-top:6px}
+.full-card-text h2{margin:.15em 0}.full-card-text h3{font-size:1rem}.full-card-text ul{padding-left:1.25rem}
+@media(max-width:560px){#full-card{grid-template-columns:1fr;gap:7px}#full-card>img{max-height:60dvh;margin:auto;width:auto;max-width:100%}.full-card-text{padding:6px}}

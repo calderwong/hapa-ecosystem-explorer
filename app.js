@@ -1,8 +1,35 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const svg=$('graph'), ns='http://www.w3.org/2000/svg', maps=window.PUBLIC_MAPS, repos=window.PUBLIC_REPOS;
+const svg=$('graph'), ns='http://www.w3.org/2000/svg', maps=window.PUBLIC_MAPS, repos=window.PUBLIC_REPOS, deck=window.NODE_VISUALS||{};
 let current, index, selected, byId=new Map(), poses=new Map(), nodeEl=new Map(), edgeEl=[], bounds, camera, rendered;
 let contacts=new Map(), gesture=null, streak=0, clickBlock=0, cards=new Map();
+const coreArt={
+ master:'hapa',wiki:'hapa-worldbuilding-wiki',overwatch:'overwatch',app:'hapa-dev-proto',media:'hapa-mlx-station',
+ llm:'hapa-llada-node',search:'hapa-lance-node',tasks:'hapa-open-tasks-node',telemetry:'hapa-telemetry-node',
+ keys:'hapa-keys-node',agents:'hapa-agent-registry-node',agent:'hapa-agent-registry-node',crypto:'hapa-crypto-node',
+ world:'hapa-janus-world-node',avatar:'hapa-avatar-node',songs:'hapa-song-registry',comic:'hapa-living-comic',
+ cymatica:'cymatica',forge:'hapa-anvil-node',spaceship:'hapa-spaceship-desktop-hijack'
+};
+function nodeArt(n){
+ if(index===null)return null;
+ const k=index===0?n.id:coreArt[n.id];
+ return k&&Object.hasOwn(deck,k)?deck[k]:null;
+}
+function nodeTitle(n){
+ if(index!==0)return n.label;
+ if(n.id==='hapa')return 'Hapa Node Space';
+ if(n.label===n.id && /^hapa-[a-z0-9-]+$/.test(n.label)){
+  const abbreviations={mlx:'MLX',llada:'LLaDA',app:'App'};
+  return n.label.split('-').map(w=>abbreviations[w]||w[0].toUpperCase()+w.slice(1)).join(' ');
+ }
+ return n.label;
+}
+function artImg(art,kind,alt='',lazy=true){
+ const im=el('img');im.src=art[kind];im.alt=alt;im.decoding='async';
+ if(lazy)im.loading='lazy';
+ im.width=kind==='art'?640:144;im.height=kind==='art'?960:216;
+ return im;
+}
 const tag=(name,attrs={})=>{const e=document.createElementNS(ns,name);for(const [key,val] of Object.entries(attrs))e.setAttribute(key,val);return e;};
 const el=(name,text='',cls)=>{const n=document.createElement(name);n.textContent=text;if(cls)n.className=cls;return n;};
 function words(input,limit){
@@ -57,7 +84,7 @@ function draw(chart,id){
  $('mode').textContent=id===null?'LOCAL FILE · NOT UPLOADED':'PUBLIC SOURCE';
  const scope=$('scope');
  scope.replaceChildren(document.createTextNode(id===null?'Local file · nothing is uploaded. Switching maps clears it. ':'Public inventory includes Hapa atlas summaries. For the fuller connection map, choose Open Flowcraft JSON. '));
- const jump=el('a','Read all node descriptions ↓');jump.href='#directory';scope.append(jump);
+ const jump=el('a','Browse Node Cards ↓');jump.href='#directory';scope.append(jump);
  $('search').value='';
  for(const b of $('maps').children)b.setAttribute('aria-pressed',String(Number(b.dataset.map)===index));
  byId=new Map(chart.nodes.map(n=>[n.id,n]));
@@ -72,11 +99,13 @@ function draw(chart,id){
  $('links').replaceChildren(a);
  const b=document.createDocumentFragment();
  for(const n of poses.values()){
-  const g=tag('g',{class:'node '+(['data','ops','media'].includes(n.type)?n.type:''),'data-id':n.id,tabindex:'0',role:'button','aria-label':n.label});
+  const g=tag('g',{class:'node '+(['data','ops','media'].includes(n.type)?n.type:''),'data-id':n.id,tabindex:'0',role:'button','aria-label':nodeTitle(n)});
   const box=tag('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:11});g.append(box);
-  const lines=words(n.label,Math.max(10,Math.floor((n.w-22)/8)));
-  lines.forEach((r,i)=>{const t=tag('text',{x:n.x+n.w/2,y:n.y+n.h/2+(i-(lines.length-1)/2)*16+4,'text-anchor':'middle'});t.textContent=r;g.append(t)});
-  g.addEventListener('click',()=>{if(Date.now()>clickBlock)pick(n.id)});
+  const art=nodeArt(n),shift=art?19:0;
+  if(art)g.append(tag('image',{x:n.x+6,y:n.y+5,width:32,height:Math.min(54,n.h-10),href:art.thumb,'aria-hidden':'true'}));
+  const lines=words(nodeTitle(n),Math.max(10,Math.floor((n.w-22-shift*2)/8)));
+  lines.forEach((r,i)=>{const t=tag('text',{x:n.x+n.w/2+shift,y:n.y+n.h/2+(i-(lines.length-1)/2)*16+4,'text-anchor':'middle'});t.textContent=r;g.append(t)});
+  g.addEventListener('click',()=>{if(Date.now()>clickBlock){pick(n.id);if(matchMedia('(max-width:760px)').matches)$('diagramTitle').scrollIntoView({block:'nearest'});}});
   g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(n.id);}});
   b.append(g);nodeEl.set(n.id,g);
  }
@@ -86,7 +115,7 @@ function draw(chart,id){
 }
 function filter(){
  const q=$('search').value.trim().toLowerCase(), hits=new Set();
- for(const n of byId.values())if(!q||(n.label+' '+n.id).toLowerCase().includes(q))hits.add(n.id);
+ for(const n of byId.values())if(!q||[n.label,n.id,n.info?.description,n.info?.kind,n.info?.context,nodeArt(n)?.cue].join(' ').toLowerCase().includes(q))hits.add(n.id);
  for(const [id,g] of nodeEl){g.classList.toggle('dim',!hits.has(id));g.classList.toggle('hit',!!q&&hits.has(id));}
  for(const [e,p] of edgeEl){p.classList.toggle('hot',e.from===selected||e.to===selected);p.classList.toggle('dim',!!q&&!hits.has(e.from)&&!hits.has(e.to));}
  $('status').textContent=q?hits.size+' matching nodes · Enter to jump to the first match':byId.size+' nodes · '+edgeEl.length+' links · drag to pan';
@@ -103,11 +132,20 @@ function buildDirectory(){
  const list=document.createDocumentFragment();
  for(const n of current.nodes){
   const c=el('article','','directory-card'), info=index===null?null:n.info;
-  const heading=el('h3');const name=el('button',n.label,'directory-name');
+  const art=nodeArt(n); const heading=el('h3');const name=el('button',nodeTitle(n),'directory-name');
   name.addEventListener('click',()=>{pick(n.id);locate(n.id);$('diagramTitle').scrollIntoView({block:'nearest'});});
   heading.append(name);
-  c.append(el('p',info?.kind||'LOCAL CHART','eyebrow'),heading,el('p',info?.description||n.notes||'No description supplied.','note'));
+  const top=el('div','','deck-card-top'), titles=el('div');
+  titles.append(el('p',info?.kind||'LOCAL CHART','eyebrow'),heading,el('p',info?.description||n.notes||'No description supplied.','note'));
+  if(art){
+   c.classList.add('has-node-card');
+   const inspect=el('button','','gallery-art');inspect.type='button';
+   inspect.setAttribute('aria-label','View illustrated card: '+nodeTitle(n));inspect.append(artImg(art,'thumb'));
+   inspect.addEventListener('click',()=>openCard(n));top.append(inspect);
+  }
+  top.append(titles);c.append(top);
   if(info?.context)c.append(el('p',info.context,'directory-context'));
+  if(art)c.append(el('p',art.cue,'image-cue'));
   if(info?.origin==='atlas-summary')c.append(el('p','Hapa atlas summary · no public repo linked.','directory-context'));
   const repo=nodeRepo(n);
   if(repo)c.append(link('Open repository ↗','https://github.com/calderwong/'+repo));
@@ -125,14 +163,42 @@ function link(title,href){
  const a=el('a',title,'detail-link');
  a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a;
 }
+const dialog=$('card-dialog');
+$('close-card').addEventListener('click',()=>dialog.close());
+function openCard(n){
+ const art=nodeArt(n);if(!art)return;
+ const img=artImg(art,'art',art.cue,false);
+ const details=el('div','','full-card-text'),t=el('h2',nodeTitle(n));t.id='full-card-title';
+ details.append(el('p','HAPA · NODE CARD','eyebrow'),t,section('What it does',n.info?.description||n.notes),section('Read the image',art.cue));
+ if(n.info?.context)details.append(section('How it fits',n.info.context));
+ const connections=current.edges.filter(e=>e.from===n.id||e.to===n.id);
+ if(connections.length){
+  const l=el('ul');
+  for(const e of connections){const other=byId.get(e.from===n.id?e.to:e.from);l.append(el('li',(e.from===n.id?'To ':'From ')+other.label+': '+e.label));}
+  details.append(el('h3','Mapped connections'),l);
+ }
+ const repo=nodeRepo(n);
+ if(repo)details.append(link('Open repository ↗','https://github.com/calderwong/'+repo));
+ details.append(link('Open card artwork ↗',art.art));
+ $('full-card').replaceChildren(img,details);
+ dialog.showModal();
+}
 function show(){
  const p=$('selection');p.replaceChildren();
  if(selected===null){p.append(el('h3','Pick a node'),el('p','Select any shape or use Tab and Enter to inspect it.'));return;}
  const n=byId.get(selected);
  const info=index===null?null:n.info;
- p.append(el('p',info?.kind||'LOCAL CHART NODE','eyebrow'),el('h3',n.label));
+ p.append(el('p',info?.kind||'LOCAL CHART NODE','eyebrow'),el('h3',nodeTitle(n)));
+ if(info)p.append(section('What it does',info.description));
+ const art=nodeArt(n);
+ if(art){
+  const inspect=el('button','','inspector-art');inspect.type='button';
+  inspect.setAttribute('aria-label','View full Node Card: '+nodeTitle(n));
+  inspect.append(artImg(art,'art'),el('span','View full card ↗'));
+  inspect.addEventListener('click',()=>openCard(n));p.append(inspect,section('Read the image',art.cue));
+ }
  if(info){
-  p.append(section('What it does',info.description),section('How it fits',info.context));
+  p.append(section('How it fits',info.context));
  }else{
   p.append(section('Chart notes',n.notes||'This chart does not supply a description for this node.'));
  }

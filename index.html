@@ -6,14 +6,15 @@
 <meta name="color-scheme" content="dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Hapa Ecosystem Explorer</title>
-<link rel="stylesheet" href="style.css?v=atlas100">
-<script src="public-maps.js?v=atlas100" defer></script>
-<script src="app.js?v=atlas100" defer></script>
+<link rel="stylesheet" href="style.css?v=nodecards1">
+<script src="public-maps.js?v=nodecards1" defer></script>
+<script src="node-visuals.js?v=nodecards1" defer></script>
+<script src="app.js?v=nodecards1" defer></script>
 </head>
 <body>
 <header class="mast"><a class="brand" href="./"><span aria-hidden="true">⟁</span> HAPA <small>ECOSYSTEM EXPLORER</small></a><a class="source" href="https://github.com/calderwong/hapa/blob/main/docs/FLOWCHART.md" target="_blank" rel="noopener noreferrer">Published sources ↗</a></header>
 <main>
-<section class="intro"><p class="eyebrow">HAPA · SYSTEMS ATLAS</p><h1>See how Hapa fits together.</h1><p>Follow the routes that connect apps, knowledge, and work. Open a node to see its neighbors and what the arrows mean.</p></section>
+<section class="intro"><p class="eyebrow">HAPA · SYSTEMS ATLAS</p><h1>The Hapa Node Deck</h1><p>Explore the tools, places, and protocols that make up Hapa. Each Node Card gives you a visual cue for what it does. Follow the arrows to see where the work goes next.</p></section>
 <div class="strip">
 <nav id="maps" aria-label="Built-in public diagrams"></nav>
 <label class="open"><span>Open Flowcraft JSON</span><input id="file" type="file" accept=".json,application/json"><span aria-hidden="true">＋</span></label>
@@ -29,10 +30,11 @@
 <aside aria-label="Map and selected node details"><p class="eyebrow" id="mode">PUBLIC SOURCE</p><h2 id="diagramTitle">Ecosystem overview</h2><p id="description"></p><div id="selection" aria-live="polite"><h3>Pick a node</h3><p>Select any shape or use Tab and Enter to inspect it.</p></div></aside>
 </section>
 <section id="directory" aria-labelledby="directoryTitle">
-<div class="directory-head"><div><p class="eyebrow">BROWSE THIS MAP</p><h2 id="directoryTitle">Node directory</h2></div><span id="directoryCount"></span></div>
-<p class="directory-intro">Read what each node does without opening the diagram. Search filters the diagram and the directory together.</p>
+<div class="directory-head"><div><p class="eyebrow">BROWSE THIS MAP</p><h2 id="directoryTitle">Node Card gallery</h2></div><span id="directoryCount"></span></div>
+<p class="directory-intro">Browse the visual vocabulary or search by node, function, or image cue. Select a card to find it in the diagram.</p>
 <div id="directoryList" class="directory-list"></div>
 </section>
 </main>
+<dialog id="card-dialog" aria-labelledby="full-card-title"><div class="card-dialog-controls"><button id="close-card" type="button" aria-label="Close Node Card">Close ×</button></div><div id="full-card"></div></dialog>
 <footer>Illustrative links are not live health checks. Opening a local chart does not edit it or publish its contents.</footer>
 </body></html>

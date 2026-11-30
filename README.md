@@ -6,3 +6,21 @@ The browser can also open Flowcraft v6 JSON files you select. These files are pa
 
 The default public map displays 100 entries: 96 from the Hapa atlas and four public-only entries, and the directory shows one visible description per entry. The directory includes approved atlas summaries. Bundled arrows come from published references, not current service health. Private repo URLs, board records, and the full atlas connection graph are not published here. Zoom, pan, search, and click nodes for a short explanation and a verified public repository link wherever applicable. Local imports show their embedded notes and only use the same public link allowlist; they do not publish new node data.
 
+
+## Hapa Node Deck
+
+The default map uses one distinct GPT Image portrait for each inventory entry.
+Select a node to see a portrait, a description of what it does, the visual cue,
+and any existing source and relationship information. The gallery supports
+search by name, purpose, or image cue. Open a portrait for a larger card.
+
+The [card manifest](node-card-manifest.json) records the node ID, visual cue,
+exact prompt, source image digest and derivative paths. Card art is mnemonic
+illustration, not evidence of deployment, health, or new connectivity. Labels
+and explanations remain accessible as text, not baked into the artwork.
+
+The static site uses same-origin WebP artwork only. Local Flowcraft imports
+still do not upload graph contents and do not resolve artwork from imported data.
+`python3 build-node-visuals.py <reviewed-source-directory>` rebuilds the public
+derivatives with Pillow from the reviewed source PNGs and receipts; the normal
+build rejects incomplete coverage. Preview output is not a deployable deck.
