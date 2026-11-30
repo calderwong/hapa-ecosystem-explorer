@@ -65,22 +65,32 @@ alias={
  'crypto':'hapa-crypto-node','world':'hapa-janus-world-node','avatar':'hapa-avatar-node',
  'songs':'hapa-song-registry','comic':'hapa-living-comic','cymatica':'cymatica',
  'forge':'hapa-anvil-node','spaceship':'hapa-spaceship-desktop-hijack'}
-palette={'Orientation':'normal','Apps':'normal','Media':'media','Operations':'ops','Data & protocols':'data','Archives':'normal'}
+palette={'Orientation':'normal','Apps':'normal','Media':'media','Operations':'ops','Data & protocols':'data','Worlds & games':'normal','Archives':'normal'}
 by={k:[] for k in palette}
 for n in inventory:
- assert isinstance(n['source'],str) and n['source'].startswith('https://github.com/calderwong/') and n['category'] in by
+ assert n['category'] in by and n['description'].strip() and n['context'].strip()
+ assert (isinstance(n['source'],str) and n['source'].startswith('https://github.com/calderwong/')) or (n['source'] is None and n['origin']=='atlas-summary' and not n['repo'])
  if n['repo']: assert n['repo']==n['id']
  by[n['category']].append(n)
 directory=[]
+rows=[]
+for i in range(0,len(by),3):
+ rows.append(max((len(items)+1)//2 for items in list(by.values())[i:i+3])*110+160)
 for group,(cat,items) in enumerate(by.items()):
  for j,n in enumerate(items):
-  directory.append({'id':n['id'],'label':n['label'],'x':(group%3)*690+(j%2)*235,'y':(group//3)*960+(j//2)*110,
-   'w':207,'h':65,'type':palette[cat],'info':{'kind':cat,'description':n['description'],'context':n['context'],'repo':n['repo'],'source':n['source']}})
+  directory.append({'id':n['id'],'label':n['label'],'x':(group%3)*690+(j%2)*235,'y':sum(rows[:group//3])+(j//2)*110,
+   'w':207,'h':65,'type':palette[cat],'info':{'kind':cat,'description':n['description'],'context':n['context'],'repo':n['repo'],'source':n['source'],'origin':n.get('origin','public-reference')}})
 edges=[{**e,'from':alias[e['from']],'to':alias[e['to']]} for e in out[0]['edges'] if e['from'] in alias and e['to'] in alias]
 edges.extend([
  {'from':'hapa-overwatch-kanban','to':'hapa-quest-keeper','label':'Project board projection · documented in Quest Keeper README','dashed':True},
  {'from':'hapa-overwatch-kanban','to':'hapa-space','label':'Work coordination for the fleet · documented in its README','dashed':True}])
+edges.extend({'from':a,'to':b,'label':why,'dashed':True} for a,b,why in [
+ ('hapa-overwind-node','overwind-postgres','Durable acknowledged Card history · documented in Overwind'),
+ ('overwind-postgres','overwind-redis','Rebuildable hot projection · documented in Overwind'),
+ ('overwind-postgres','overwind-elasticsearch','Rebuildable search projection · documented in Overwind'),
+ ('hapa-verseUs-prototype','hypercore-dht','Hypercore-backed peer exchange · documented in VerseUs'),
+ ('hapa-verseUs-prototype','hapa-mesh-avatar','Optional 2D player rendering · documented in VerseUs')])
 assert all(e['from'] in ids and e['to'] in ids for e in edges)
-out.insert(0,{'title':'Public ecosystem map','description':'Public Node Map entries and selected documented public repositories. Nodes with no arrows are inventory entries, not missing services. Browse every entry and description below.', 'nodes':directory,'edges':edges})
+out.insert(0,{'title':'Public ecosystem map','description':'The full set of atlas entries plus four public-only entries. Arrows show published relationships, not a live check. Browse every description in the directory below.', 'nodes':directory,'edges':edges})
 (root/'public-maps.js').write_text('window.PUBLIC_MAPS = '+json.dumps(out,ensure_ascii=False,indent=2)+';\nwindow.PUBLIC_REPOS = '+json.dumps(repos,ensure_ascii=False,sort_keys=True)+';\n')
 

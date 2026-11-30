@@ -308,7 +308,7 @@
   {
     "id": "hapa-janus-world-node",
     "label": "hapa-janus-world-node",
-    "category": "Data & protocols",
+    "category": "Worlds & games",
     "description": "Append-only world events, derived state snapshots, command ingestion.",
     "context": "Listed in the public Hapa Node Map as world truth kernel. Published stage: Core/prototype.",
     "repo": "hapa-janus-world-node",
@@ -452,7 +452,7 @@
   {
     "id": "hapa-space",
     "label": "Black Horizon Fleet",
-    "category": "Apps",
+    "category": "Worlds & games",
     "description": "A Unity simulation that represents repositories and nodes as ships with telemetry.",
     "context": "This is an operator view of ecosystem evidence, not a replacement for source repositories or board truth.",
     "repo": "hapa-space",
@@ -461,10 +461,490 @@
   {
     "id": "hapa-verseUs-prototype",
     "label": "Hapa VerseUs",
-    "category": "Apps",
+    "category": "Worlds & games",
     "description": "A turn-based tactics prototype where positioning and territory affect play.",
     "context": "It explores Hapa Cards as game mechanics; prototype and release evidence should be checked in the owning repo.",
     "repo": "hapa-verseUs-prototype",
     "source": "https://github.com/calderwong/hapa-verseUs-prototype#readme"
+  },
+  {
+    "id": "hapa-maintenance-console",
+    "label": "Maintenance Console",
+    "category": "Orientation",
+    "description": "Organizes recurring upkeep across Hapa nodes.",
+    "context": "Gives operators a place to review what needs attention.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-harness",
+    "label": "Hapa Harness",
+    "category": "Apps",
+    "description": "Supervises agent tasks and conversations with durable records.",
+    "context": "Keeps task coordination separate from the model that runs each turn.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-platos-prawn-shop",
+    "label": "Plato’s Prawn Shop",
+    "category": "Worlds & games",
+    "description": "Explores a storefront for discovering and trading Hapa Cards.",
+    "context": "A world-facing commerce concept, not a live marketplace.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-harbor-storefront",
+    "label": "Harbor Storefront",
+    "category": "Apps",
+    "description": "Explores a reusable storefront with a 2D avatar host.",
+    "context": "A presentation layer for shops and guided encounters.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-dreamer",
+    "label": "Hapa Dreamer",
+    "category": "Apps",
+    "description": "Reviews source material and suggests candidate Cards or narrative threads.",
+    "context": "Suggestions stay distinct from accepted canon.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-raw-library-intelligence",
+    "label": "Raw Library Intelligence",
+    "category": "Apps",
+    "description": "Helps find and inspect original source material.",
+    "context": "Provides evidence for downstream research rather than rewriting the source.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-capability-explorer",
+    "label": "Capability Explorer",
+    "category": "Apps",
+    "description": "Catalogs what Hapa tools claim to do and what has been checked.",
+    "context": "Helps distinguish a documented capability from a demonstrated one.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-writers-room",
+    "label": "Hapa Writer’s Room",
+    "category": "Apps",
+    "description": "Helps writers track characters, causal story history, and creative references.",
+    "context": "Supports drafting and review while keeping canon decisions separate.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-palmier-pro-video",
+    "label": "Palmier Pro Video",
+    "category": "Apps",
+    "description": "Provides a workspace for collaborating on video work.",
+    "context": "Sits in the authoring workflow, separate from generation and publication.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-skills-app",
+    "label": "Hapa Skills App",
+    "category": "Apps",
+    "description": "Provides a workbench for authoring and refining Skill Cards.",
+    "context": "Packages methods as reusable material for people and agents.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "cardappprototype",
+    "label": "Hapa Avatar Bank",
+    "category": "Apps",
+    "description": "Explores a bank-style interface for working with Avatars.",
+    "context": "An interface concept for organizing and working with Avatar records.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "sailing-duel-proto",
+    "label": "Sailing Duel",
+    "category": "Worlds & games",
+    "description": "Prototypes a browser-based sailing duel.",
+    "context": "A game experiment, separate from VerseUs.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-music-node",
+    "label": "Hapa YuE2 Music",
+    "category": "Media",
+    "description": "Explores local song generation with YuE2.",
+    "context": "Generates music candidates; cataloging and publication are separate.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-krea2-identity-node",
+    "label": "Krea 2 Identity Node",
+    "category": "Media",
+    "description": "Explores image edits that preserve a character’s identity.",
+    "context": "A specialist image-editing node, not a general media catalog.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "mtplx",
+    "label": "MTPLX",
+    "category": "Media",
+    "description": "Runs native multi-token prediction and speculative decoding on Apple Silicon.",
+    "context": "The Hapa fork documents integration; the core runtime belongs to the upstream project.",
+    "repo": "mtplx",
+    "source": "https://github.com/calderwong/mtplx#ownership-and-hapa-fork-attribution",
+    "origin": "public-reference"
+  },
+  {
+    "id": "open-notebook-hapa-cut",
+    "label": "Open Notebook Hapa Edition",
+    "category": "Media",
+    "description": "Explores a notebook workspace that can work with multiple models.",
+    "context": "A research surface for working with sources.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hermes-desktop",
+    "label": "Hermes Desktop",
+    "category": "Media",
+    "description": "Provides a desktop interface for working with Hermes Agent.",
+    "context": "The interface is distinct from the underlying agent runtime.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-aholo-viewer",
+    "label": "Hapa Aholo Viewer",
+    "category": "Media",
+    "description": "Previews Gaussian splat assets in a dedicated viewer.",
+    "context": "A viewing component for 3D asset workflows, not a generator.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-sprite",
+    "label": "Hapa Sprite",
+    "category": "Media",
+    "description": "Wraps SpriteSage for sprite-production experiments.",
+    "context": "A specialist tool for generating candidate game art.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-game-generation-node",
+    "label": "Game Generation Node",
+    "category": "Worlds & games",
+    "description": "Explores turning prompts and images into game or scene prototypes.",
+    "context": "Creates starting points for play and iteration, not finished games.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-video-generation-node",
+    "label": "Video Generation Node",
+    "category": "Media",
+    "description": "Explores local video generation using MLX.",
+    "context": "Produces candidate clips for editing and review.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-code2video-studio",
+    "label": "Code2Video Studio",
+    "category": "Media",
+    "description": "Explores generating video from code and structured instructions.",
+    "context": "A specialized workbench for evaluating generated clips.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-campfire",
+    "label": "Hapa Campfire",
+    "category": "Media",
+    "description": "Stages Echo music in a WebGPU campfire scene.",
+    "context": "A presentation and listening experience, separate from the song catalog.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-mesh-avatar",
+    "label": "Hapa Mesh Avatar",
+    "category": "Media",
+    "description": "Renders and animates rigged 2D Avatars.",
+    "context": "VerseUs documents an optional integration with its player node.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa-verseUs-prototype",
+    "origin": "public-reference"
+  },
+  {
+    "id": "magenta-realtime",
+    "label": "Magenta RealTime",
+    "category": "Media",
+    "description": "Explores a Hapa wrapper for real-time music generation.",
+    "context": "A generative dependency, separate from composition approval or release.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "omnivoice",
+    "label": "OmniVoice",
+    "category": "Media",
+    "description": "Explores a Hapa wrapper for voice generation.",
+    "context": "A voice-generation dependency, not a voice catalog or consent authority.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-music-viz",
+    "label": "Hapa Music Viz",
+    "category": "Media",
+    "description": "Turns music and audio signals into visual show material.",
+    "context": "Separates the source recording from the visual performance built around it.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-agent-mind-parity",
+    "label": "Agent Mind Parity",
+    "category": "Operations",
+    "description": "Proposes a consistent way to compare agent state across tools.",
+    "context": "A proposal, not a claim that every agent interoperates today.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-arena-node",
+    "label": "Hapa Arena",
+    "category": "Worlds & games",
+    "description": "Explores deterministic match resolution.",
+    "context": "Separates authoritative game outcomes from the rendering client.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-memvid-node",
+    "label": "Hapa Memvid",
+    "category": "Archives",
+    "description": "Explores portable backups and staged restoration of Avatar material.",
+    "context": "A continuity experiment; listing it does not establish recovery readiness.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "tech-inbox",
+    "label": "Hapa Tech Inbox",
+    "category": "Operations",
+    "description": "Turns technical leads into research and prototype handoffs.",
+    "context": "A coordination surface for evaluating ideas and keeping track of decisions.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "gmail-self-sends",
+    "label": "Technology Intake",
+    "category": "Operations",
+    "description": "Captures technology leads submitted by the owner for review.",
+    "context": "Starts research; it does not automatically run linked software.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-flowcraft",
+    "label": "Hapa Flowcraft",
+    "category": "Apps",
+    "description": "Edits flow diagrams for systems, workflows, and proposed changes.",
+    "context": "A local-first authoring tool; the Explorer is a separate read-only view.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-ecosystem-atlas",
+    "label": "Hapa Ecosystem Flowcraft Atlas",
+    "category": "Orientation",
+    "description": "Catalogs Hapa components and records evidence for their connections.",
+    "context": "This architecture inventory is distinct from the public Node Atlas and is not a service monitor.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-fleet-compiler",
+    "label": "Hapa Fleet Compiler",
+    "category": "Operations",
+    "description": "Builds fleet views from existing node and project information.",
+    "context": "Produces a derived view without becoming the owner of source records.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-avatar-dashboard",
+    "label": "Avatar Dashboard",
+    "category": "Apps",
+    "description": "Shows Avatar-related activity and status.",
+    "context": "A dashboard, not the Avatar Builder authoring surface.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "pi-runtime",
+    "label": "Pi Agent Runtime",
+    "category": "Operations",
+    "description": "Runs an agent’s individual task loop.",
+    "context": "A runtime is separate from the tools and permissions an agent gets.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "overwind-postgres",
+    "label": "Overwind Postgres",
+    "category": "Data & protocols",
+    "description": "Keeps the acknowledged history of admitted Card events.",
+    "context": "Overwind treats this history as its durable subscriber record.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa-overwind-node",
+    "origin": "public-reference"
+  },
+  {
+    "id": "overwind-redis",
+    "label": "Overwind Redis",
+    "category": "Data & protocols",
+    "description": "Provides fast access to recent Card projections.",
+    "context": "A rebuildable serving layer, not the owner of Card history.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa-overwind-node",
+    "origin": "public-reference"
+  },
+  {
+    "id": "overwind-elasticsearch",
+    "label": "Overwind Elasticsearch",
+    "category": "Data & protocols",
+    "description": "Indexes Card material for search and retrieval.",
+    "context": "A rebuildable search layer, not the owner of Card history.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa-overwind-node",
+    "origin": "public-reference"
+  },
+  {
+    "id": "hypercore-dht",
+    "label": "Hypercore / HyperDHT",
+    "category": "Data & protocols",
+    "description": "Provides append-only log primitives and peer discovery for local-first experiments.",
+    "context": "Applications define their own rules; VerseUs publicly documents a Hypercore-backed peer path.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa-verseUs-prototype",
+    "origin": "public-reference"
+  },
+  {
+    "id": "hapa-audio-atlas",
+    "label": "Hapa Audio Atlas",
+    "category": "Media",
+    "description": "Analyzes recordings for timing and other audio evidence.",
+    "context": "Keeps written lyrics, the recording version, and inferred marks distinct.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-living-light",
+    "label": "Hapa Living Light",
+    "category": "Media",
+    "description": "Creates music-driven visual performances and recordings.",
+    "context": "An authoring and playback surface for shows, not a song registry.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-worldweaver",
+    "label": "Hapa Worldweaver",
+    "category": "Worlds & games",
+    "description": "Prototypes tools for creating and editing worlds.",
+    "context": "An authoring tool, separate from world state or a deployed experience.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-echo-island",
+    "label": "Hapa Echo Island",
+    "category": "Worlds & games",
+    "description": "Explores an island setting for Echo music and related experiences.",
+    "context": "A place-based prototype for presenting creative work.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "papas-island",
+    "label": "Papa’s Island",
+    "category": "Worlds & games",
+    "description": "Develops an island setting for stories, gathering, and play.",
+    "context": "A creative program, not a single application.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-assetfurnace",
+    "label": "Hapa AssetFurnace",
+    "category": "Media",
+    "description": "Prototypes asset and rig preparation for creative workflows.",
+    "context": "Preparing an asset is separate from proving it works in a game.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
+  },
+  {
+    "id": "hapa-vault",
+    "label": "Hapa Vault",
+    "category": "Data & protocols",
+    "description": "Represents the storage boundary for large assets and native data.",
+    "context": "Storage custody is separate from code repositories and public distribution.",
+    "repo": null,
+    "source": null,
+    "origin": "atlas-summary"
   }
 ]

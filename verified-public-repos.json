@@ -15,6 +15,7 @@
   "hapa-llada-node": "hapa-llada-node",
   "hapa-luminastem-station": "hapa-luminastem-station",
   "hapa-mlx-station": "hapa-mlx-station",
+  "hapa-node-space": "hapa",
   "hapa-open-tasks-node": "hapa-open-tasks-node",
   "hapa-overwatch-kanban": "hapa-overwatch-kanban",
   "hapa-overwind-node": "hapa-overwind-node",
@@ -24,12 +25,12 @@
   "hapa-spaceship-desktop-hijack": "hapa-spaceship-desktop-hijack",
   "hapa-telemetry-node": "hapa-telemetry-node",
   "hapa-verseUs-prototype": "hapa-verseUs-prototype",
+  "hapa-versus": "hapa-verseUs-prototype",
   "hapa-wiki-viewer": "hapa-wiki-viewer",
   "hapa-worldbuilding-wiki": "hapa-worldbuilding-wiki",
+  "mtplx": "mtplx",
   "overwatch": "overwatch",
-  "hapa-node-space": "hapa",
-  "worldbuilding-wiki": "hapa-worldbuilding-wiki",
   "overwatch-kanban": "hapa-overwatch-kanban",
   "quest-keeper": "hapa-quest-keeper",
-  "hapa-versus": "hapa-verseUs-prototype"
+  "worldbuilding-wiki": "hapa-worldbuilding-wiki"
 }

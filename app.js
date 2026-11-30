@@ -56,7 +56,7 @@ function draw(chart,id){
  $('description').textContent=chart.description;
  $('mode').textContent=id===null?'LOCAL FILE · NOT UPLOADED':'PUBLIC SOURCE';
  const scope=$('scope');
- scope.replaceChildren(document.createTextNode(id===null?'Local file · nothing is uploaded. Switching maps clears it. ':'Public map from public sources. For the private atlas, choose Open Flowcraft JSON. '));
+ scope.replaceChildren(document.createTextNode(id===null?'Local file · nothing is uploaded. Switching maps clears it. ':'Public inventory includes Hapa atlas summaries. For the fuller connection map, choose Open Flowcraft JSON. '));
  const jump=el('a','Read all node descriptions ↓');jump.href='#directory';scope.append(jump);
  $('search').value='';
  for(const b of $('maps').children)b.setAttribute('aria-pressed',String(Number(b.dataset.map)===index));
@@ -108,6 +108,7 @@ function buildDirectory(){
   heading.append(name);
   c.append(el('p',info?.kind||'LOCAL CHART','eyebrow'),heading,el('p',info?.description||n.notes||'No description supplied.','note'));
   if(info?.context)c.append(el('p',info.context,'directory-context'));
+  if(info?.origin==='atlas-summary')c.append(el('p','Hapa atlas summary · no public repo linked.','directory-context'));
   const repo=nodeRepo(n);
   if(repo)c.append(link('Open repository ↗','https://github.com/calderwong/'+repo));
   else if(info?.source)c.append(link('Read published source ↗',info.source));
@@ -141,7 +142,8 @@ function show(){
  const repo=nodeRepo(n);
  if(repo)sources.append(link('Open '+repo+' on GitHub ↗','https://github.com/calderwong/'+repo));
  else sources.append(el('p','No verified public repository linked.'));
- if(info?.source)sources.append(link('Read published flow ↗',info.source));
+ if(info?.source)sources.append(link('Read published source ↗',info.source));
+ if(info?.origin==='atlas-summary')sources.append(el('p','Hapa atlas summary.'));
  p.append(sources);
  for(const [label,matching,to] of [
   ['Outgoing',current.edges.filter(e=>e.from===selected),'to'],
