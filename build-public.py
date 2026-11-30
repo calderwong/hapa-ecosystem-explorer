@@ -55,5 +55,32 @@ for title,block in re.findall(r'## ([^\n]+)\n\n\x60\x60\x60mermaid\n(.*?)\x60\x6
  out.append({'title':title,'description':'From the published Hapa Flowcharts. Arrows show documented relationships, not verified live routes.',
  'nodes':list(nodes.values()),'edges':edges})
 assert len(out)==4 and covered==set(details)
+inventory=json.loads((root/'public-inventory.json').read_text())
+ids={n['id'] for n in inventory}
+assert len(inventory)==len(ids)
+alias={
+ 'master':'hapa','wiki':'hapa-worldbuilding-wiki','overwatch':'overwatch','app':'hapa-dev-proto',
+ 'media':'hapa-mlx-station','llm':'hapa-llada-node','search':'hapa-lance-node','tasks':'hapa-open-tasks-node',
+ 'telemetry':'hapa-telemetry-node','keys':'hapa-keys-node','agents':'hapa-agent-registry-node',
+ 'crypto':'hapa-crypto-node','world':'hapa-janus-world-node','avatar':'hapa-avatar-node',
+ 'songs':'hapa-song-registry','comic':'hapa-living-comic','cymatica':'cymatica',
+ 'forge':'hapa-anvil-node','spaceship':'hapa-spaceship-desktop-hijack'}
+palette={'Orientation':'normal','Apps':'normal','Media':'media','Operations':'ops','Data & protocols':'data','Archives':'normal'}
+by={k:[] for k in palette}
+for n in inventory:
+ assert isinstance(n['source'],str) and n['source'].startswith('https://github.com/calderwong/') and n['category'] in by
+ if n['repo']: assert n['repo']==n['id']
+ by[n['category']].append(n)
+directory=[]
+for group,(cat,items) in enumerate(by.items()):
+ for j,n in enumerate(items):
+  directory.append({'id':n['id'],'label':n['label'],'x':(group%3)*690+(j%2)*235,'y':(group//3)*960+(j//2)*110,
+   'w':207,'h':65,'type':palette[cat],'info':{'kind':cat,'description':n['description'],'context':n['context'],'repo':n['repo'],'source':n['source']}})
+edges=[{**e,'from':alias[e['from']],'to':alias[e['to']]} for e in out[0]['edges'] if e['from'] in alias and e['to'] in alias]
+edges.extend([
+ {'from':'hapa-overwatch-kanban','to':'hapa-quest-keeper','label':'Project board projection · documented in Quest Keeper README','dashed':True},
+ {'from':'hapa-overwatch-kanban','to':'hapa-space','label':'Work coordination for the fleet · documented in its README','dashed':True}])
+assert all(e['from'] in ids and e['to'] in ids for e in edges)
+out.insert(0,{'title':'Public ecosystem map','description':'Public Node Map entries and selected documented public repositories. Nodes with no arrows are inventory entries, not missing services. Browse every entry and description below.', 'nodes':directory,'edges':edges})
 (root/'public-maps.js').write_text('window.PUBLIC_MAPS = '+json.dumps(out,ensure_ascii=False,indent=2)+';\nwindow.PUBLIC_REPOS = '+json.dumps(repos,ensure_ascii=False,sort_keys=True)+';\n')
 

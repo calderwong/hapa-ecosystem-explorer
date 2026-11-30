@@ -6,9 +6,9 @@
 <meta name="color-scheme" content="dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Hapa Ecosystem Explorer</title>
-<link rel="stylesheet" href="style.css">
-<script src="public-maps.js" defer></script>
-<script src="app.js" defer></script>
+<link rel="stylesheet" href="style.css?v=directory1">
+<script src="public-maps.js?v=directory1" defer></script>
+<script src="app.js?v=directory1" defer></script>
 </head>
 <body>
 <header class="mast"><a class="brand" href="./"><span aria-hidden="true">⟁</span> HAPA <small>ECOSYSTEM EXPLORER</small></a><a class="source" href="https://github.com/calderwong/hapa/blob/main/docs/FLOWCHART.md" target="_blank" rel="noopener noreferrer">Published sources ↗</a></header>
@@ -18,7 +18,7 @@
 <nav id="maps" aria-label="Built-in public diagrams"></nav>
 <label class="open"><span>Open Flowcraft JSON</span><input id="file" type="file" accept=".json,application/json"><span aria-hidden="true">＋</span></label>
 </div>
-<p class="scope" id="scope">Public preview · built from Hapa's published diagrams. Files you open are read on this device, not uploaded.</p>
+<p class="scope" id="scope">Public maps use published sources. For the private atlas, use Open Flowcraft JSON. Files you open are read only on this device. <a href="#directory">Read all node descriptions ↓</a></p>
 <section class="atlas" aria-label="Interactive map">
 <div class="diagram">
 <div class="tools"><label><span class="sr">Search nodes</span><input id="search" type="search" placeholder="Find a node…" autocomplete="off"></label>
@@ -26,7 +26,12 @@
 <div class="canvas"><svg id="graph" role="group" aria-label="Directed ecosystem graph"><defs><pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#254156"/></pattern><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#77a3ba"/></marker></defs><rect id="grid-bg" x="-20000" y="-20000" width="40000" height="40000" fill="url(#grid)"/><g id="links"></g><g id="nodes"></g></svg></div>
 <div id="status" role="status" aria-live="polite"></div>
 </div>
-<aside aria-label="Map and selected node details"><p class="eyebrow" id="mode">PUBLIC SOURCE</p><h2 id="diagramTitle">Ecosystem overview</h2><p id="description"></p><div id="selection"><h3>Pick a node</h3><p>Select any shape or use Tab and Enter to inspect it.</p></div></aside>
+<aside aria-label="Map and selected node details"><p class="eyebrow" id="mode">PUBLIC SOURCE</p><h2 id="diagramTitle">Ecosystem overview</h2><p id="description"></p><div id="selection" aria-live="polite"><h3>Pick a node</h3><p>Select any shape or use Tab and Enter to inspect it.</p></div></aside>
+</section>
+<section id="directory" aria-labelledby="directoryTitle">
+<div class="directory-head"><div><p class="eyebrow">BROWSE THIS MAP</p><h2 id="directoryTitle">Node directory</h2></div><span id="directoryCount"></span></div>
+<p class="directory-intro">Read what each node does without opening the diagram. Search filters the diagram and the directory together.</p>
+<div id="directoryList" class="directory-list"></div>
 </section>
 </main>
 <footer>Illustrative links are not live health checks. Opening a local chart does not edit it or publish its contents.</footer>

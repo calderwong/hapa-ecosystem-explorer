@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const svg=$('graph'), ns='http://www.w3.org/2000/svg', maps=window.PUBLIC_MAPS, repos=window.PUBLIC_REPOS;
 let current, index, selected, byId=new Map(), poses=new Map(), nodeEl=new Map(), edgeEl=[], bounds, camera, rendered;
-let contacts=new Map(), gesture=null, streak=0, clickBlock=0;
+let contacts=new Map(), gesture=null, streak=0, clickBlock=0, cards=new Map();
 const tag=(name,attrs={})=>{const e=document.createElementNS(ns,name);for(const [key,val] of Object.entries(attrs))e.setAttribute(key,val);return e;};
 const el=(name,text='',cls)=>{const n=document.createElement(name);n.textContent=text;if(cls)n.className=cls;return n;};
 function words(input,limit){
@@ -55,7 +55,9 @@ function draw(chart,id){
  $('diagramTitle').textContent=chart.title;
  $('description').textContent=chart.description;
  $('mode').textContent=id===null?'LOCAL FILE · NOT UPLOADED':'PUBLIC SOURCE';
- $('scope').textContent=id===null?'Local preview · the chart is in this browser tab only. Reload or select a public map to clear it.':'Public preview · built from Hapa’s published diagrams. Files you open are read on this device, not uploaded.';
+ const scope=$('scope');
+ scope.replaceChildren(document.createTextNode(id===null?'Local file · nothing is uploaded. Switching maps clears it. ':'Public map from public sources. For the private atlas, choose Open Flowcraft JSON. '));
+ const jump=el('a','Read all node descriptions ↓');jump.href='#directory';scope.append(jump);
  $('search').value='';
  for(const b of $('maps').children)b.setAttribute('aria-pressed',String(Number(b.dataset.map)===index));
  byId=new Map(chart.nodes.map(n=>[n.id,n]));
@@ -78,7 +80,9 @@ function draw(chart,id){
   g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(n.id);}});
   b.append(g);nodeEl.set(n.id,g);
  }
- $('nodes').replaceChildren(b); bounds=measure(); fit(); filter(); show();
+ $('nodes').replaceChildren(b); bounds=measure(); fit(); buildDirectory();
+ if(index!==null)pick(chart.nodes[0].id);else{filter();show();}
+ if(index===0){const s=chart.nodes[0];camera.scale=Math.max(.48,camera.scale);camera.x=s.x+315;camera.y=s.y+Math.min(520,viewport().height/(2*camera.scale)-30);view();}
 }
 function filter(){
  const q=$('search').value.trim().toLowerCase(), hits=new Set();
@@ -86,7 +90,30 @@ function filter(){
  for(const [id,g] of nodeEl){g.classList.toggle('dim',!hits.has(id));g.classList.toggle('hit',!!q&&hits.has(id));}
  for(const [e,p] of edgeEl){p.classList.toggle('hot',e.from===selected||e.to===selected);p.classList.toggle('dim',!!q&&!hits.has(e.from)&&!hits.has(e.to));}
  $('status').textContent=q?hits.size+' matching nodes · Enter to jump to the first match':byId.size+' nodes · '+edgeEl.length+' links · drag to pan';
+ for(const [id,c] of cards)c.hidden=!hits.has(id);
+ $('directoryCount').textContent=(q?hits.size+' of ':'')+byId.size+' nodes';
  return [...hits];
+}
+function nodeRepo(n){
+ const repo=index===null?(Object.hasOwn(repos,n.id)?repos[n.id]:null):n.info?.repo;
+ return typeof repo==='string'&&/^[A-Za-z0-9_.-]+$/.test(repo)?repo:null;
+}
+function buildDirectory(){
+ cards=new Map();
+ const list=document.createDocumentFragment();
+ for(const n of current.nodes){
+  const c=el('article','','directory-card'), info=index===null?null:n.info;
+  const heading=el('h3');const name=el('button',n.label,'directory-name');
+  name.addEventListener('click',()=>{pick(n.id);locate(n.id);$('diagramTitle').scrollIntoView({block:'nearest'});});
+  heading.append(name);
+  c.append(el('p',info?.kind||'LOCAL CHART','eyebrow'),heading,el('p',info?.description||n.notes||'No description supplied.','note'));
+  if(info?.context)c.append(el('p',info.context,'directory-context'));
+  const repo=nodeRepo(n);
+  if(repo)c.append(link('Open repository ↗','https://github.com/calderwong/'+repo));
+  else if(info?.source)c.append(link('Read published source ↗',info.source));
+  cards.set(n.id,c);list.append(c);
+ }
+ $('directoryList').replaceChildren(list);
 }
 function section(title,body){
  const box=el('section','','node-detail');
@@ -111,7 +138,7 @@ function show(){
  const sources=el('section','','node-detail references');
  sources.append(el('h4','Links'));
  // Imported charts contribute text only. Repo URLs are from a verified public allowlist.
- const repo=info?.repo|| (index===null&&Object.hasOwn(repos,n.id)?repos[n.id]:null);
+ const repo=nodeRepo(n);
  if(repo)sources.append(link('Open '+repo+' on GitHub ↗','https://github.com/calderwong/'+repo));
  else sources.append(el('p','No verified public repository linked.'));
  if(info?.source)sources.append(link('Read published flow ↗',info.source));
@@ -155,7 +182,7 @@ $('file').addEventListener('change',async e=>{
   draw(normalized(JSON.parse(await f.text())),null);
  }catch(error){$('status').textContent='Could not open chart. '+error.message;}
 });
-maps.forEach((m,i)=>{const b=el('button',m.title);b.dataset.map=i;b.addEventListener('click',()=>draw(m,i));$('maps').append(b);});
+maps.forEach((m,i)=>{const b=el('button',m.title+' ('+m.nodes.length+')');b.dataset.map=i;b.addEventListener('click',()=>draw(m,i));$('maps').append(b);});
 $('fit').addEventListener('click',fit);$('in').addEventListener('click',()=>zoom(1.25));$('out').addEventListener('click',()=>zoom(.8));
 $('search').addEventListener('input',filter);
 $('search').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const h=filter()[0];if(h){pick(h);locate(h);nodeEl.get(h).focus();}}});

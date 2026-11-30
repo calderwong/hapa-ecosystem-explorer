@@ -1,0 +1,470 @@
+[
+  {
+    "id": "hapa",
+    "label": "hapa",
+    "category": "Orientation",
+    "description": "Introduces Hapa, links the node graph, and points readers into the wiki.",
+    "context": "Listed in the public Hapa Node Map as master onboarding repo. Published stage: Core.",
+    "repo": "hapa",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations"
+  },
+  {
+    "id": "overwatch",
+    "label": ".Overwatch",
+    "category": "Orientation",
+    "description": "Inventory, task inbox, reports, status board, source index, and cross-agent standards.",
+    "context": "Listed in the public Hapa Node Map as operations knowledgebase. Published stage: Core.",
+    "repo": "overwatch",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations"
+  },
+  {
+    "id": "hapa-worldbuilding-wiki",
+    "label": "Hapa Worldbuilding Wiki",
+    "category": "Orientation",
+    "description": "Markdown graph for canon, systems, cards, names, raw sources, and development synthesis.",
+    "context": "Listed in the public Hapa Node Map as canon/wiki vault. Published stage: Core.",
+    "repo": "hapa-worldbuilding-wiki",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations"
+  },
+  {
+    "id": "hapa-wiki-viewer",
+    "label": "hapa-wiki-viewer",
+    "category": "Orientation",
+    "description": "Local browser/desktop navigation for the wiki.",
+    "context": "Listed in the public Hapa Node Map as wiki UI. Published stage: Core.",
+    "repo": "hapa-wiki-viewer",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations"
+  },
+  {
+    "id": "hapa-wiki-growth-agent",
+    "label": "hapa-wiki-growth-agent",
+    "category": "Orientation",
+    "description": "Bounded passes that draft wiki articles, card drafts, media hooks, and ledger entries.",
+    "context": "Listed in the public Hapa Node Map as wiki expansion agent. Published stage: Core.",
+    "repo": "hapa-wiki-growth-agent",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations"
+  },
+  {
+    "id": "hapa-dev-proto",
+    "label": "hapa-dev-proto",
+    "category": "Apps",
+    "description": "Operator UI, card library, chat/workspace flows, SQLite projections, Hypercore/P2P experiments.",
+    "context": "Listed in the public Hapa Node Map as main Hapa AG app. Published stage: Core.",
+    "repo": "hapa-dev-proto",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-wisdom-studio",
+    "label": "hapa-wisdom-studio",
+    "category": "Apps",
+    "description": "Source-labeled story objects, bounded Avatar Council evaluation, reversible revisions, and append-only Card Experience. Overwind publication remains planned.",
+    "context": "Listed in the public Hapa Node Map as card-guided writer's workbench. Published stage: Working MVP.",
+    "repo": "hapa-wisdom-studio",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-avatar-builder",
+    "label": "hapa-avatar-builder",
+    "category": "Apps",
+    "description": "Owns Avatar Card authoring, Tarot Library/Draw, and related media assembly. Canonical means the owning checkout, not a stable release.",
+    "context": "Listed in the public Hapa Node Map as avatar Card and Tarot workbench. Published stage: Canonical local checkout / prototype.",
+    "repo": "hapa-avatar-builder",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-roomlet",
+    "label": "hapa-roomlet",
+    "category": "Apps",
+    "description": "Opens Avatar Builder room invites and supports bounded local participation. Local/private-DHT proof does not establish distinct-network operation or notarized distribution.",
+    "context": "Listed in the public Hapa Node Map as lightweight Tarot-room participant client. Published stage: Working local prototype.",
+    "repo": "hapa-roomlet",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-subscriber-app",
+    "label": "hapa-subscriber-app",
+    "category": "Apps",
+    "description": "Static HTML/CSS/JS only; no service, persistence, authentication, Card acknowledgement, subscription contract, payment, or commerce authority.",
+    "context": "Listed in the public Hapa Node Map as subscriber-experience UI sketch. Published stage: First-pass static prototype.",
+    "repo": "hapa-subscriber-app",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-language",
+    "label": "hapa-language",
+    "category": "Apps",
+    "description": "Local-first UI/API/CLI with provenance and private learner custody. Its ten bundled Cards remain candidate/inference and are not accepted for teaching.",
+    "context": "Listed in the public Hapa Node Map as multilingual Meaning Cards learning world. Published stage: Verified Prototype 0.1.",
+    "repo": "hapa-language",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-character-sheet",
+    "label": "hapa-character-sheet",
+    "category": "Apps",
+    "description": "Local-first resume, RPG stat sheet, skill codex, timeline, profile dossier, and desktop/API projection over Hapa Second Brain.",
+    "context": "Listed in the public Hapa Node Map as character sheet / portfolio app. Published stage: Core/private.",
+    "repo": "hapa-character-sheet",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-chat-app",
+    "label": "hapa-chat-app",
+    "category": "Apps",
+    "description": "Rooms, participants, assets, agent visits, worker jobs, and conversation inspection.",
+    "context": "Listed in the public Hapa Node Map as chat/workroom. Published stage: Core/prototype.",
+    "repo": "hapa-chat-app",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-spaceship-desktop-hijack",
+    "label": "hapa-spaceship-desktop-hijack",
+    "category": "Apps",
+    "description": "Experiments with spaceship/native desktop metaphors and shared-memory interaction.",
+    "context": "Listed in the public Hapa Node Map as janus desktop surface. Published stage: Prototype.",
+    "repo": "hapa-spaceship-desktop-hijack",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-living-comic",
+    "label": "hapa-living-comic",
+    "category": "Apps",
+    "description": "Narrative panels and media-backed story presentation.",
+    "context": "Listed in the public Hapa Node Map as living comic app. Published stage: Prototype.",
+    "repo": "hapa-living-comic",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+  },
+  {
+    "id": "hapa-mlx-station",
+    "label": "hapa-mlx-station",
+    "category": "Media",
+    "description": "Apple Silicon media node and authenticated hub for local generation jobs.",
+    "context": "Listed in the public Hapa Node Map as media generation station. Published stage: Core.",
+    "repo": "hapa-mlx-station",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#ai-generation-music-and-media"
+  },
+  {
+    "id": "hapa-llada-node",
+    "label": "hapa-llada-node",
+    "category": "Media",
+    "description": "Sovereign completions endpoint and UI for LLaDA/MLX experiments.",
+    "context": "Listed in the public Hapa Node Map as local LLM node. Published stage: Core.",
+    "repo": "hapa-llada-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#ai-generation-music-and-media"
+  },
+  {
+    "id": "hapa-avatar-node",
+    "label": "hapa-avatar-node",
+    "category": "Media",
+    "description": "Character/avatar variants, poses, metadata, and forge/export bridge.",
+    "context": "Listed in the public Hapa Node Map as avatar/phamiliar generator. Published stage: Prototype.",
+    "repo": "hapa-avatar-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#ai-generation-music-and-media"
+  },
+  {
+    "id": "hapa-trellis",
+    "label": "hapa-trellis",
+    "category": "Media",
+    "description": "Hapa-owned provenance, queue, Card, API/CLI/UI, and adapter layer around separately owned Trellis Mac and Microsoft TRELLIS. Stub parity is not model-quality proof.",
+    "context": "Listed in the public Hapa Node Map as image-to-3D queue and adapter. Published stage: Phase 0/1 prototype.",
+    "repo": "hapa-trellis",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#ai-generation-music-and-media"
+  },
+  {
+    "id": "hapa-song-registry",
+    "label": "hapa-song-registry",
+    "category": "Media",
+    "description": "Suno/imported audio, lyrics, prompts, timing analysis, and music metadata.",
+    "context": "Listed in the public Hapa Node Map as song registry. Published stage: Core.",
+    "repo": "hapa-song-registry",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#ai-generation-music-and-media"
+  },
+  {
+    "id": "hapa-luminastem-station",
+    "label": "hapa-luminastem-station",
+    "category": "Media",
+    "description": "3D/audio stem visualization experiments and Gemini/Three-style media surfaces.",
+    "context": "Listed in the public Hapa Node Map as luminaStem media station. Published stage: Prototype.",
+    "repo": "hapa-luminastem-station",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#ai-generation-music-and-media"
+  },
+  {
+    "id": "cymatica",
+    "label": "Cymatica",
+    "category": "Media",
+    "description": "Stems-to-3D and native macOS spatial media experimentation.",
+    "context": "Listed in the public Hapa Node Map as spatial audio/RealityKit. Published stage: Prototype.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#ai-generation-music-and-media"
+  },
+  {
+    "id": "hapa-telemetry-node",
+    "label": "hapa-telemetry-node",
+    "category": "Operations",
+    "description": "Health, metrics, launcher system, node registry, and service discovery.",
+    "context": "Listed in the public Hapa Node Map as telemetry/discovery. Published stage: Core.",
+    "repo": "hapa-telemetry-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#reliability-coordination-identity-and-trust"
+  },
+  {
+    "id": "hapa-open-tasks-node",
+    "label": "hapa-open-tasks-node",
+    "category": "Operations",
+    "description": "Cross-agent and human operational task tracking.",
+    "context": "Listed in the public Hapa Node Map as task/Kanban node. Published stage: Core.",
+    "repo": "hapa-open-tasks-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#reliability-coordination-identity-and-trust"
+  },
+  {
+    "id": "hapa-lore-node",
+    "label": "hapa-lore-node",
+    "category": "Operations",
+    "description": "Daily progress, wisdom, and lore/operator history with searchable storage.",
+    "context": "Listed in the public Hapa Node Map as chronicle/search. Published stage: Core.",
+    "repo": "hapa-lore-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#reliability-coordination-identity-and-trust"
+  },
+  {
+    "id": "hapa-keys-node",
+    "label": "hapa-keys-node",
+    "category": "Operations",
+    "description": "Local secrets and provider/node keys in one loopback-first service.",
+    "context": "Listed in the public Hapa Node Map as key vault. Published stage: Core.",
+    "repo": "hapa-keys-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#reliability-coordination-identity-and-trust"
+  },
+  {
+    "id": "hapa-agent-registry-node",
+    "label": "hapa-agent-registry-node",
+    "category": "Operations",
+    "description": "Agent profiles, avatar jobs, identity, onboarding metadata.",
+    "context": "Listed in the public Hapa Node Map as agent registry. Published stage: Core.",
+    "repo": "hapa-agent-registry-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#reliability-coordination-identity-and-trust"
+  },
+  {
+    "id": "hapa-crypto-node",
+    "label": "hapa-crypto-node",
+    "category": "Operations",
+    "description": "Encryption, signatures, identity proofs, and trust primitives.",
+    "context": "Listed in the public Hapa Node Map as crypto/trust. Published stage: Core.",
+    "repo": "hapa-crypto-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#reliability-coordination-identity-and-trust"
+  },
+  {
+    "id": "hapa-red-team",
+    "label": "hapa-red-team",
+    "category": "Operations",
+    "description": "Authorized local observation, Findings, and repair memory. It does not provide arbitrary remote attack execution.",
+    "context": "Listed in the public Hapa Node Map as defensive observation and evidence workbench. Published stage: Lovable local MVP.",
+    "repo": "hapa-red-team",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#reliability-coordination-identity-and-trust"
+  },
+  {
+    "id": "hapa-anvil-node",
+    "label": "hapa-anvil-node",
+    "category": "Data & protocols",
+    "description": "Standardizes, evaluates, and forges Hapa cards and artifact vault outputs.",
+    "context": "Listed in the public Hapa Node Map as card forge/evaluator. Published stage: Core.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "hapa-overcard",
+    "label": "hapa-overcard",
+    "category": "Data & protocols",
+    "description": "Owns shared schemas, reducers, placement/formation, attachment, responsibility, adapters, and conformance; source records and permissions stay with consumers.",
+    "context": "Listed in the public Hapa Node Map as shared Hand/Deck capability. Published stage: 0.1.1 private pre-release.",
+    "repo": "hapa-overcard",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "hapa-overwind-node",
+    "label": "hapa-overwind-node",
+    "category": "Data & protocols",
+    "description": "Preserves acknowledged append-only Card history and lineage, with rebuildable Redis/Elasticsearch projections. Non-Card surfaces remain bounded.",
+    "context": "Listed in the public Hapa Node Map as card subscriber history and projections. Published stage: Bounded Card Plane release.",
+    "repo": "hapa-overwind-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "hapa-second-brain-node",
+    "label": "hapa-second-brain-node",
+    "category": "Data & protocols",
+    "description": "Retrieval, turn mining, provenance, and capability discovery over private operator data; the private corpus is excluded from the public repository.",
+    "context": "Listed in the public Hapa Node Map as memory and capability discovery. Published stage: Active local/private.",
+    "repo": "hapa-second-brain-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "hapa-lance-node",
+    "label": "hapa-lance-node",
+    "category": "Data & protocols",
+    "description": "Cards, wiki chunks, embeddings, multimodal records, and retrieval datasets.",
+    "context": "Listed in the public Hapa Node Map as index/projection. Published stage: Core.",
+    "repo": "hapa-lance-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "hapa-janus-world-node",
+    "label": "hapa-janus-world-node",
+    "category": "Data & protocols",
+    "description": "Append-only world events, derived state snapshots, command ingestion.",
+    "context": "Listed in the public Hapa Node Map as world truth kernel. Published stage: Core/prototype.",
+    "repo": "hapa-janus-world-node",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "consul-node-proto",
+    "label": "Consul Node Proto",
+    "category": "Data & protocols",
+    "description": "Warden/Heap/River proof experiments and environment-up validation.",
+    "context": "Listed in the public Hapa Node Map as proof harness. Published stage: Prototype.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "hapa-cultivation-suite",
+    "label": "hapa-cultivation-suite",
+    "category": "Data & protocols",
+    "description": "Pulse/cultivation monorepo for capsule apps, workers, and growth mechanics.",
+    "context": "Listed in the public Hapa Node Map as protocol tooling. Published stage: Prototype.",
+    "repo": "hapa-cultivation-suite",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "hapa-spec-scaffold",
+    "label": "hapa-spec-scaffold",
+    "category": "Data & protocols",
+    "description": "Append-only specs and deterministic tests for protocol concepts.",
+    "context": "Listed in the public Hapa Node Map as spec/test scaffold. Published stage: Prototype.",
+    "repo": "hapa-spec-scaffold",
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+  },
+  {
+    "id": "hapa-og",
+    "label": "hapa-og",
+    "category": "Archives",
+    "description": "Older integrated implementation used for archaeology and comparison.",
+    "context": "Listed in the public Hapa Node Map as historical Hapa snapshot. Published stage: Archive/reference.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#archives-and-capsules"
+  },
+  {
+    "id": "help-fund-hapa-capsule",
+    "label": "Help Fund Hapa Capsule",
+    "category": "Archives",
+    "description": "Funding/simulator UI artifact and TypeScript capsule source.",
+    "context": "Listed in the public Hapa Node Map as funding/simulator capsule. Published stage: Prototype.",
+    "repo": null,
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#archives-and-capsules"
+  },
+  {
+    "id": "hapa-awesome",
+    "label": "Hapa Awesome",
+    "category": "Orientation",
+    "description": "Public landing page and index for Hapa projects and source repositories.",
+    "context": "Use it to find the public starting point and documentation for a particular branch of the ecosystem.",
+    "repo": "hapa-awesome",
+    "source": "https://github.com/calderwong/hapa-awesome#readme"
+  },
+  {
+    "id": "hapa-node-atlas",
+    "label": "Hapa Node Atlas",
+    "category": "Orientation",
+    "description": "Static discovery atlas for public nodes, including 2D and 3D views.",
+    "context": "The atlas is a discovery surface, not a live runtime or release guarantee.",
+    "repo": "hapa-node-atlas",
+    "source": "https://github.com/calderwong/hapa-node-atlas#readme"
+  },
+  {
+    "id": "hapa-scroll-site",
+    "label": "Hapa Scroll Site",
+    "category": "Orientation",
+    "description": "A publicly browsable video world with looped scenes and scroll-driven transitions.",
+    "context": "It gives people a visual entry point into Hapa and deals illustrated Cards in context.",
+    "repo": "hapa-scroll-site",
+    "source": "https://github.com/calderwong/hapa-scroll-site#readme"
+  },
+  {
+    "id": "hapa-living-resume",
+    "label": "Hapa Living Resume",
+    "category": "Orientation",
+    "description": "A public portfolio, Skill Codex, and evidence map.",
+    "context": "It demonstrates how skills and evidence can be browsed by people and agents.",
+    "repo": "hapa-living-resume",
+    "source": "https://github.com/calderwong/hapa-living-resume#readme"
+  },
+  {
+    "id": "hapa-overwatch-kanban",
+    "label": "Overwatch Kanban",
+    "category": "Operations",
+    "description": "Append-only task coordination for Hapa projects.",
+    "context": "A task board is a projection of events and review decisions, not the owner of application code.",
+    "repo": "hapa-overwatch-kanban",
+    "source": "https://github.com/calderwong/hapa-overwatch-kanban#readme"
+  },
+  {
+    "id": "hapa-quest-keeper",
+    "label": "Quest Keeper",
+    "category": "Operations",
+    "description": "A dashboard that consolidates project queues and reports coverage.",
+    "context": "It reads Overwatch project boards and links back to the underlying owner rather than creating a second task ledger.",
+    "repo": "hapa-quest-keeper",
+    "source": "https://github.com/calderwong/hapa-quest-keeper#readme"
+  },
+  {
+    "id": "hapa-graphify",
+    "label": "Hapa Graphify",
+    "category": "Operations",
+    "description": "A local-first graph compiler and explorer for Hapa technical records.",
+    "context": "It builds a navigable structure from inventory and source evidence; inferred relationships are not automatically canonical.",
+    "repo": "hapa-graphify",
+    "source": "https://github.com/calderwong/hapa-graphify#readme"
+  },
+  {
+    "id": "hapa-catalog-node",
+    "label": "Hapa Catalog",
+    "category": "Apps",
+    "description": "A local catalog, item, and inventory workbench with governance and forecasting prototypes.",
+    "context": "It connects product data, operational evidence, and card-style projections while reserving authority for governed workflows.",
+    "repo": "hapa-catalog-node",
+    "source": "https://github.com/calderwong/hapa-catalog-node#readme"
+  },
+  {
+    "id": "hapa-drama",
+    "label": "Hapa Drama",
+    "category": "Media",
+    "description": "A Mac-first voice synthesis node for narration and voice layers.",
+    "context": "Its speech can feed creative production; it is separate from the finished story, song, or published work.",
+    "repo": "hapa-drama",
+    "source": "https://github.com/calderwong/hapa-drama#readme"
+  },
+  {
+    "id": "hapa-lito",
+    "label": "Hapa LiTo",
+    "category": "Media",
+    "description": "An image-to-3D scaffold that tracks jobs and provenance-rich asset manifests.",
+    "context": "The upstream Apple engine remains gated by the environment and model license; a scaffold is not proof of generation.",
+    "repo": "hapa-lito",
+    "source": "https://github.com/calderwong/hapa-lito#readme"
+  },
+  {
+    "id": "hapa-space",
+    "label": "Black Horizon Fleet",
+    "category": "Apps",
+    "description": "A Unity simulation that represents repositories and nodes as ships with telemetry.",
+    "context": "This is an operator view of ecosystem evidence, not a replacement for source repositories or board truth.",
+    "repo": "hapa-space",
+    "source": "https://github.com/calderwong/hapa-space#readme"
+  },
+  {
+    "id": "hapa-verseUs-prototype",
+    "label": "Hapa VerseUs",
+    "category": "Apps",
+    "description": "A turn-based tactics prototype where positioning and territory affect play.",
+    "context": "It explores Hapa Cards as game mechanics; prototype and release evidence should be checked in the owning repo.",
+    "repo": "hapa-verseUs-prototype",
+    "source": "https://github.com/calderwong/hapa-verseUs-prototype#readme"
+  }
+]
