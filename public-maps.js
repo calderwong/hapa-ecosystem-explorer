@@ -13,11 +13,21 @@ window.PUBLIC_MAPS = [
         "type": "normal",
         "info": {
           "kind": "Orientation",
-          "description": "Introduces Hapa, links the node graph, and points readers into the wiki.",
-          "context": "Listed in the public Hapa Node Map as master onboarding repo. Published stage: Core.",
+          "description": "The public starting point for Hapa’s nodes, protocols, and project documentation.",
+          "context": "The Base Hapa Node Standard is a draft target, not a certification of every project. The Explorer is a curated snapshot, not full fleet inventory or a health monitor.",
           "repo": "hapa",
           "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Public prototype gallery",
+              "url": "https://calderwong.github.io/hapa-prototype-demos/"
+            },
+            {
+              "label": "Public Hapa repositories",
+              "url": "https://github.com/calderwong?tab=repositories&q=hapa"
+            }
+          ]
         }
       },
       {
@@ -119,7 +129,13 @@ window.PUBLIC_MAPS = [
           "context": "The atlas is a discovery surface, not a live runtime or release guarantee.",
           "repo": "hapa-node-atlas",
           "source": "https://github.com/calderwong/hapa-node-atlas#readme",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Open Node Atlas",
+              "url": "https://calderwong.github.io/hapa-node-atlas/"
+            }
+          ]
         }
       },
       {
@@ -150,10 +166,20 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Orientation",
           "description": "A public portfolio, Skill Codex, and evidence map.",
-          "context": "It demonstrates how skills and evidence can be browsed by people and agents.",
+          "context": "The December refresh adds recent Hapa work, a public repository inventory, and a VerseUs retrospective. Evidence distinguishes project prototypes from career experience.",
           "repo": "hapa-living-resume",
           "source": "https://github.com/calderwong/hapa-living-resume#readme",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Open Living Resume · Recent work",
+              "url": "https://calderwong.github.io/hapa-living-resume/#recent-work"
+            },
+            {
+              "label": "December refresh source",
+              "url": "https://github.com/calderwong/hapa-living-resume/commit/20442cdbbea75b60899f150bb838e17ffc9912ee"
+            }
+          ]
         }
       },
       {
@@ -184,10 +210,20 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Orientation",
           "description": "Catalogs Hapa components and records evidence for their connections.",
-          "context": "This architecture inventory is distinct from the public Node Atlas and is not a service monitor.",
+          "context": "This architecture inventory is distinct from the public Node Atlas. The public Ecosystem Explorer projects selected summaries and published links, and can read an exported Flowcraft file locally.",
           "repo": null,
           "source": null,
-          "origin": "atlas-summary"
+          "origin": "atlas-summary",
+          "links": [
+            {
+              "label": "Ecosystem Explorer source",
+              "url": "https://github.com/calderwong/hapa-ecosystem-explorer"
+            },
+            {
+              "label": "Public prototype gallery",
+              "url": "https://calderwong.github.io/hapa-prototype-demos/"
+            }
+          ]
         }
       },
       {
@@ -217,11 +253,17 @@ window.PUBLIC_MAPS = [
         "type": "normal",
         "info": {
           "kind": "Apps",
-          "description": "Source-labeled story objects, bounded Avatar Council evaluation, reversible revisions, and append-only Card Experience. Overwind publication remains planned.",
-          "context": "Listed in the public Hapa Node Map as card-guided writer's workbench. Published stage: Working MVP.",
+          "description": "A Card-guided writing workbench with source-labeled story objects, reversible revisions, and bounded Avatar Council evaluation.",
+          "context": "Public source and original offline UI prototype. The demo uses sample data and does not run the local writing backend or publish Cards to Overwind.",
           "repo": "hapa-wisdom-studio",
           "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Open original UI · Offline demo",
+              "url": "https://calderwong.github.io/hapa-prototype-demos/wisdom/"
+            }
+          ]
         }
       },
       {
@@ -285,11 +327,17 @@ window.PUBLIC_MAPS = [
         "type": "normal",
         "info": {
           "kind": "Apps",
-          "description": "Local-first UI/API/CLI with provenance and private learner custody. Its ten bundled Cards remain candidate/inference and are not accepted for teaching.",
-          "context": "Listed in the public Hapa Node Map as multilingual Meaning Cards learning world. Published stage: Verified Prototype 0.1.",
+          "description": "A local-first learning world for comparing how languages and communities express meaning with Cards.",
+          "context": "Public source and original offline UI prototype. Bundled Meaning Cards are candidates, not accepted teaching material; private learner records stay local.",
           "repo": "hapa-language",
           "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Open original UI · Offline demo",
+              "url": "https://calderwong.github.io/hapa-prototype-demos/language/"
+            }
+          ]
         }
       },
       {
@@ -388,10 +436,16 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Apps",
           "description": "Supervises agent tasks and conversations with durable records.",
-          "context": "Keeps task coordination separate from the model that runs each turn.",
+          "context": "Public prototype: the original interface runs offline with sample data. The demo does not execute agents or show real runs.",
           "repo": null,
           "source": null,
-          "origin": "atlas-summary"
+          "origin": "atlas-summary",
+          "links": [
+            {
+              "label": "Open original UI · Offline demo",
+              "url": "https://calderwong.github.io/hapa-prototype-demos/harness/"
+            }
+          ]
         }
       },
       {
@@ -422,10 +476,16 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Apps",
           "description": "Reviews source material and suggests candidate Cards or narrative threads.",
-          "context": "Suggestions stay distinct from accepted canon.",
+          "context": "Public prototype: the original interface runs offline with sample data. This is not evidence of a public backend, source checkout, or access to a private library.",
           "repo": null,
           "source": null,
-          "origin": "atlas-summary"
+          "origin": "atlas-summary",
+          "links": [
+            {
+              "label": "Open original UI · Offline demo",
+              "url": "https://calderwong.github.io/hapa-prototype-demos/dreamer/"
+            }
+          ]
         }
       },
       {
@@ -473,10 +533,16 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Apps",
           "description": "Helps writers track characters, causal story history, and creative references.",
-          "context": "Supports drafting and review while keeping canon decisions separate.",
+          "context": "Public prototype: the original interface runs offline with sample writing data. Canon decisions and private manuscripts are not part of the demo.",
           "repo": null,
           "source": null,
-          "origin": "atlas-summary"
+          "origin": "atlas-summary",
+          "links": [
+            {
+              "label": "Open original UI · Offline demo",
+              "url": "https://calderwong.github.io/hapa-prototype-demos/writers-room/"
+            }
+          ]
         }
       },
       {
@@ -1152,11 +1218,17 @@ window.PUBLIC_MAPS = [
         "type": "ops",
         "info": {
           "kind": "Operations",
-          "description": "A dashboard that consolidates project queues and reports coverage.",
-          "context": "It reads Overwatch project boards and links back to the underlying owner rather than creating a second task ledger.",
+          "description": "Consolidates Hapa project queues and reports board coverage.",
+          "context": "Quest Keeper projects existing Overwatch Kanban boards. The public README describes the dashboard and board audit; it does not establish live board parity.",
           "repo": "hapa-quest-keeper",
           "source": "https://github.com/calderwong/hapa-quest-keeper#readme",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Public scope and configuration",
+              "url": "https://github.com/calderwong/hapa-quest-keeper#role"
+            }
+          ]
         }
       },
       {
@@ -1170,10 +1242,16 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Operations",
           "description": "A local-first graph compiler and explorer for Hapa technical records.",
-          "context": "It builds a navigable structure from inventory and source evidence; inferred relationships are not automatically canonical.",
+          "context": "The public explorer uses sanitized atlas exports. Full reports remain local-private, and inferred relationships do not by themselves become canonical.",
           "repo": "hapa-graphify",
           "source": "https://github.com/calderwong/hapa-graphify#readme",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Open Graphify public demo",
+              "url": "https://calderwong.github.io/hapa-graphify/"
+            }
+          ]
         }
       },
       {
@@ -1322,11 +1400,21 @@ window.PUBLIC_MAPS = [
         "type": "data",
         "info": {
           "kind": "Data & protocols",
-          "description": "Retrieval, turn mining, provenance, and capability discovery over private operator data; the private corpus is excluded from the public repository.",
-          "context": "Listed in the public Hapa Node Map as memory and capability discovery. Published stage: Active local/private.",
+          "description": "Keeps private source evidence, turn records, retrieval indexes, and native derived records under the operator’s custody.",
+          "context": "In the bounded Universal Hapa Card Plane v1, Overwind Postgres owns acknowledged subscriber Card history. Public source does not expose the operator’s private corpus.",
           "repo": "hapa-second-brain-node",
           "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Second Brain checkout and boundaries",
+              "url": "https://github.com/calderwong/hapa-second-brain#readme"
+            },
+            {
+              "label": "Card Plane release evidence",
+              "url": "https://github.com/calderwong/hapa-overwind-node/blob/main/docs/UNIVERSAL_HAPA_CARD_PLANE_V1_RELEASE.md"
+            }
+          ]
         }
       },
       {
@@ -1526,11 +1614,25 @@ window.PUBLIC_MAPS = [
         "type": "normal",
         "info": {
           "kind": "Worlds & games",
-          "description": "A turn-based tactics prototype where positioning and territory affect play.",
-          "context": "It explores Hapa Cards as game mechanics; prototype and release evidence should be checked in the owning repo.",
+          "description": "Turn-based tactics with position-based supply, Cards, and replay verification.",
+          "context": "The public browser prototype can play with bundled opponents. Silicon Nexus opponents depend on host availability. Browser guest replay events stay local; the separate Harness competition path sends bounded Second Brain summaries.",
           "repo": "hapa-verseUs-prototype",
           "source": "https://github.com/calderwong/hapa-verseUs-prototype#readme",
-          "origin": "public-reference"
+          "origin": "public-reference",
+          "links": [
+            {
+              "label": "Play the public browser prototype",
+              "url": "https://calderwong.github.io/hapa-verseUs-prototype/"
+            },
+            {
+              "label": "Guest replay retention decision",
+              "url": "https://github.com/calderwong/hapa-verseUs-prototype/commit/55cd41f6eb7102c942d8f4c4e323dd9d53ff9bd5"
+            },
+            {
+              "label": "EMBER Original Tarot · Playable V2",
+              "url": "https://calderwong.github.io/hapa-ecosystem-explorer/tarot/ember-original/"
+            }
+          ]
         }
       },
       {
@@ -1859,6 +1961,24 @@ window.PUBLIC_MAPS = [
         "from": "hapa-verseUs-prototype",
         "to": "hapa-mesh-avatar",
         "label": "Optional 2D player rendering · documented in VerseUs",
+        "dashed": true
+      },
+      {
+        "from": "hapa-second-brain-node",
+        "to": "hapa-overwind-node",
+        "label": "Bounded Card records; private source evidence stays in Second Brain",
+        "dashed": true
+      },
+      {
+        "from": "hapa-verseUs-prototype",
+        "to": "hapa-harness",
+        "label": "Competition agent runs; not the public browser guest route",
+        "dashed": true
+      },
+      {
+        "from": "hapa-harness",
+        "to": "hapa-second-brain-node",
+        "label": "Bounded competition summaries only; browser guest events stay local",
         "dashed": true
       }
     ]
@@ -3090,4 +3210,4 @@ window.PUBLIC_MAPS = [
     ]
   }
 ];
-window.PUBLIC_REPOS = {"hapa": "hapa", "hapa-agent-registry-node": "hapa-agent-registry-node", "hapa-avatar-builder": "hapa-avatar-builder", "hapa-avatar-node": "hapa-avatar-node", "hapa-awesome": "hapa-awesome", "hapa-catalog-node": "hapa-catalog-node", "hapa-crypto-node": "hapa-crypto-node", "hapa-dev-proto": "hapa-dev-proto", "hapa-janus-world-node": "hapa-janus-world-node", "hapa-keys-node": "hapa-keys-node", "hapa-lance-node": "hapa-lance-node", "hapa-language": "hapa-language", "hapa-living-comic": "hapa-living-comic", "hapa-llada-node": "hapa-llada-node", "hapa-luminastem-station": "hapa-luminastem-station", "hapa-mlx-station": "hapa-mlx-station", "hapa-node-space": "hapa", "hapa-open-tasks-node": "hapa-open-tasks-node", "hapa-overwatch-kanban": "hapa-overwatch-kanban", "hapa-overwind-node": "hapa-overwind-node", "hapa-quest-keeper": "hapa-quest-keeper", "hapa-second-brain": "hapa-second-brain", "hapa-song-registry": "hapa-song-registry", "hapa-spaceship-desktop-hijack": "hapa-spaceship-desktop-hijack", "hapa-telemetry-node": "hapa-telemetry-node", "hapa-verseUs-prototype": "hapa-verseUs-prototype", "hapa-versus": "hapa-verseUs-prototype", "hapa-wiki-viewer": "hapa-wiki-viewer", "hapa-worldbuilding-wiki": "hapa-worldbuilding-wiki", "mtplx": "mtplx", "overwatch": "overwatch", "overwatch-kanban": "hapa-overwatch-kanban", "quest-keeper": "hapa-quest-keeper", "worldbuilding-wiki": "hapa-worldbuilding-wiki"};
+window.PUBLIC_REPOS = {"hapa": "hapa", "hapa-agent-registry-node": "hapa-agent-registry-node", "hapa-avatar-builder": "hapa-avatar-builder", "hapa-avatar-node": "hapa-avatar-node", "hapa-awesome": "hapa-awesome", "hapa-catalog-node": "hapa-catalog-node", "hapa-character-sheet": "hapa-character-sheet", "hapa-chat-app": "hapa-chat-app", "hapa-crypto-node": "hapa-crypto-node", "hapa-cultivation-suite": "hapa-cultivation-suite", "hapa-dev-proto": "hapa-dev-proto", "hapa-drama": "hapa-drama", "hapa-graphify": "hapa-graphify", "hapa-janus-world-node": "hapa-janus-world-node", "hapa-keys-node": "hapa-keys-node", "hapa-lance-node": "hapa-lance-node", "hapa-language": "hapa-language", "hapa-lito": "hapa-lito", "hapa-living-comic": "hapa-living-comic", "hapa-living-resume": "hapa-living-resume", "hapa-llada-node": "hapa-llada-node", "hapa-lore-node": "hapa-lore-node", "hapa-luminastem-station": "hapa-luminastem-station", "hapa-mlx-station": "hapa-mlx-station", "hapa-node-atlas": "hapa-node-atlas", "hapa-node-space": "hapa", "hapa-open-tasks-node": "hapa-open-tasks-node", "hapa-overcard": "hapa-overcard", "hapa-overwatch-kanban": "hapa-overwatch-kanban", "hapa-overwind-node": "hapa-overwind-node", "hapa-quest-keeper": "hapa-quest-keeper", "hapa-red-team": "hapa-red-team", "hapa-roomlet": "hapa-roomlet", "hapa-scroll-site": "hapa-scroll-site", "hapa-second-brain": "hapa-second-brain", "hapa-second-brain-node": "hapa-second-brain-node", "hapa-song-registry": "hapa-song-registry", "hapa-space": "hapa-space", "hapa-spaceship-desktop-hijack": "hapa-spaceship-desktop-hijack", "hapa-spec-scaffold": "hapa-spec-scaffold", "hapa-subscriber-app": "hapa-subscriber-app", "hapa-telemetry-node": "hapa-telemetry-node", "hapa-trellis": "hapa-trellis", "hapa-verseUs-prototype": "hapa-verseUs-prototype", "hapa-versus": "hapa-verseUs-prototype", "hapa-wiki-growth-agent": "hapa-wiki-growth-agent", "hapa-wiki-viewer": "hapa-wiki-viewer", "hapa-wisdom-studio": "hapa-wisdom-studio", "hapa-worldbuilding-wiki": "hapa-worldbuilding-wiki", "mtplx": "mtplx", "overwatch": "overwatch", "overwatch-kanban": "hapa-overwatch-kanban", "quest-keeper": "hapa-quest-keeper", "worldbuilding-wiki": "hapa-worldbuilding-wiki"};

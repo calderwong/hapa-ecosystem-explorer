@@ -7,6 +7,12 @@ The browser can also open Flowcraft v6 JSON files you select. These files are pa
 The default public map displays 100 entries: 96 from the Hapa atlas and four public-only entries, and the directory shows one visible description per entry. The directory includes approved atlas summaries. Bundled arrows come from published references, not current service health. Private repo URLs, board records, and the full atlas connection graph are not published here. Zoom, pan, search, and click nodes for a short explanation and a verified public repository link wherever applicable. Local imports show their embedded notes and only use the same public link allowlist; they do not publish new node data.
 
 
+## Public source refresh · December 7, 2026
+
+The directory links the [five original offline prototype UIs](https://calderwong.github.io/hapa-prototype-demos/) from their own nodes. Wisdom Studio and Language also link their public source; a demo link does not establish public source or live backend access. The default map keeps all 100 entries and portraits. Its repository allowlist is reconciled to the public GitHub owner inventory, rather than treating this curated map as a complete registry.
+
+New documented links distinguish Second Brain’s private source custody from Overwind’s bounded Card history and from VerseUs Harness competition summaries. Browser guest events stay local. See the [public prototype badge deployment](https://github.com/calderwong/hapa-prototype-demos/commit/4851f825564b289151a2b3a87f4c580ac46d4317), [Living Resume refresh](https://github.com/calderwong/hapa-living-resume/commit/20442cdbbea75b60899f150bb838e17ffc9912ee), and [VerseUs guest-data decision](https://github.com/calderwong/hapa-verseUs-prototype/commit/55cd41f6eb7102c942d8f4c4e323dd9d53ff9bd5).
+
 ## Hapa Node Deck
 
 The default map uses one distinct GPT Image portrait for each inventory entry.
@@ -38,4 +44,4 @@ column bindings, native bundle import, and the optional local VerseUs launcher.
 
 The [independent EMBER collection](tarot/ember-original/index.html) has two complete 78-card Tarot art/design decks, each with traditional Major/Minor alignments and eight Hapa color Daos (no Pink). Their card IDs, mechanic proposals, and art are **not** derived from Loom's cards or node portraits. [Download 156 illustrated card faces](tarot/ember-original/EMBER_Original_Art_Web320.zip), review the [source cardbook](tarot/ember-original/cardbook.json), and read [mechanics and implementation boundaries](tarot/ember-original/ORIGINAL_MECHANICS.md).
 
-The earlier `tarot/ember-rainbow*` Loom-derived bundles are preserved as superseded historical experiments, **not** the new EMBER Original edition; the original mechanics are **not yet executable** in Hapa Versus.
+The earlier `tarot/ember-rainbow*` Loom-derived bundles are preserved as superseded historical experiments, **not** the new EMBER Original edition. The independent decks now have separate opt-in playable V1 and V2 bundles. The gallery links the V2 replay evidence; replay verification is not a claim of competitive balance.

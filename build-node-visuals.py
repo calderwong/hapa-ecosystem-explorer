@@ -51,6 +51,7 @@ for key,(src,receipt,sha,n) in staged.items():
     manifest.append({'id':key,'name':n['label'],'description':n['description'],'cue':receipt['motif'],
       'art':urls['art'],'thumbnail':urls['thumb'],'source_sha256':sha,
       'category':n['category'],'context':n['context'],'public_repo':n['repo'],'published_source':n['source'],
+      **({'public_links':n['links']} if n.get('links') else {}),
       'relationships':[e for e in overview['edges'] if key in (e['from'],e['to'])],
       'attribution':'GPT Image illustration generated for the Hapa Node Deck.',
       'prompt':receipt['prompt']})

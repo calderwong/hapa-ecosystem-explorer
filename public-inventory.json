@@ -3,10 +3,20 @@
     "id": "hapa",
     "label": "hapa",
     "category": "Orientation",
-    "description": "Introduces Hapa, links the node graph, and points readers into the wiki.",
-    "context": "Listed in the public Hapa Node Map as master onboarding repo. Published stage: Core.",
+    "description": "The public starting point for Hapa’s nodes, protocols, and project documentation.",
+    "context": "The Base Hapa Node Standard is a draft target, not a certification of every project. The Explorer is a curated snapshot, not full fleet inventory or a health monitor.",
     "repo": "hapa",
-    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations"
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations",
+    "links": [
+      {
+        "label": "Public prototype gallery",
+        "url": "https://calderwong.github.io/hapa-prototype-demos/"
+      },
+      {
+        "label": "Public Hapa repositories",
+        "url": "https://github.com/calderwong?tab=repositories&q=hapa"
+      }
+    ]
   },
   {
     "id": "overwatch",
@@ -57,10 +67,16 @@
     "id": "hapa-wisdom-studio",
     "label": "hapa-wisdom-studio",
     "category": "Apps",
-    "description": "Source-labeled story objects, bounded Avatar Council evaluation, reversible revisions, and append-only Card Experience. Overwind publication remains planned.",
-    "context": "Listed in the public Hapa Node Map as card-guided writer's workbench. Published stage: Working MVP.",
+    "description": "A Card-guided writing workbench with source-labeled story objects, reversible revisions, and bounded Avatar Council evaluation.",
+    "context": "Public source and original offline UI prototype. The demo uses sample data and does not run the local writing backend or publish Cards to Overwind.",
     "repo": "hapa-wisdom-studio",
-    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces",
+    "links": [
+      {
+        "label": "Open original UI · Offline demo",
+        "url": "https://calderwong.github.io/hapa-prototype-demos/wisdom/"
+      }
+    ]
   },
   {
     "id": "hapa-avatar-builder",
@@ -93,10 +109,16 @@
     "id": "hapa-language",
     "label": "hapa-language",
     "category": "Apps",
-    "description": "Local-first UI/API/CLI with provenance and private learner custody. Its ten bundled Cards remain candidate/inference and are not accepted for teaching.",
-    "context": "Listed in the public Hapa Node Map as multilingual Meaning Cards learning world. Published stage: Verified Prototype 0.1.",
+    "description": "A local-first learning world for comparing how languages and communities express meaning with Cards.",
+    "context": "Public source and original offline UI prototype. Bundled Meaning Cards are candidates, not accepted teaching material; private learner records stay local.",
     "repo": "hapa-language",
-    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces"
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces",
+    "links": [
+      {
+        "label": "Open original UI · Offline demo",
+        "url": "https://calderwong.github.io/hapa-prototype-demos/language/"
+      }
+    ]
   },
   {
     "id": "hapa-character-sheet",
@@ -291,10 +313,20 @@
     "id": "hapa-second-brain-node",
     "label": "hapa-second-brain-node",
     "category": "Data & protocols",
-    "description": "Retrieval, turn mining, provenance, and capability discovery over private operator data; the private corpus is excluded from the public repository.",
-    "context": "Listed in the public Hapa Node Map as memory and capability discovery. Published stage: Active local/private.",
+    "description": "Keeps private source evidence, turn records, retrieval indexes, and native derived records under the operator’s custody.",
+    "context": "In the bounded Universal Hapa Card Plane v1, Overwind Postgres owns acknowledged subscriber Card history. Public source does not expose the operator’s private corpus.",
     "repo": "hapa-second-brain-node",
-    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state"
+    "source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state",
+    "links": [
+      {
+        "label": "Second Brain checkout and boundaries",
+        "url": "https://github.com/calderwong/hapa-second-brain#readme"
+      },
+      {
+        "label": "Card Plane release evidence",
+        "url": "https://github.com/calderwong/hapa-overwind-node/blob/main/docs/UNIVERSAL_HAPA_CARD_PLANE_V1_RELEASE.md"
+      }
+    ]
   },
   {
     "id": "hapa-lance-node",
@@ -375,7 +407,13 @@
     "description": "Static discovery atlas for public nodes, including 2D and 3D views.",
     "context": "The atlas is a discovery surface, not a live runtime or release guarantee.",
     "repo": "hapa-node-atlas",
-    "source": "https://github.com/calderwong/hapa-node-atlas#readme"
+    "source": "https://github.com/calderwong/hapa-node-atlas#readme",
+    "links": [
+      {
+        "label": "Open Node Atlas",
+        "url": "https://calderwong.github.io/hapa-node-atlas/"
+      }
+    ]
   },
   {
     "id": "hapa-scroll-site",
@@ -391,9 +429,19 @@
     "label": "Hapa Living Resume",
     "category": "Orientation",
     "description": "A public portfolio, Skill Codex, and evidence map.",
-    "context": "It demonstrates how skills and evidence can be browsed by people and agents.",
+    "context": "The December refresh adds recent Hapa work, a public repository inventory, and a VerseUs retrospective. Evidence distinguishes project prototypes from career experience.",
     "repo": "hapa-living-resume",
-    "source": "https://github.com/calderwong/hapa-living-resume#readme"
+    "source": "https://github.com/calderwong/hapa-living-resume#readme",
+    "links": [
+      {
+        "label": "Open Living Resume · Recent work",
+        "url": "https://calderwong.github.io/hapa-living-resume/#recent-work"
+      },
+      {
+        "label": "December refresh source",
+        "url": "https://github.com/calderwong/hapa-living-resume/commit/20442cdbbea75b60899f150bb838e17ffc9912ee"
+      }
+    ]
   },
   {
     "id": "hapa-overwatch-kanban",
@@ -408,19 +456,31 @@
     "id": "hapa-quest-keeper",
     "label": "Quest Keeper",
     "category": "Operations",
-    "description": "A dashboard that consolidates project queues and reports coverage.",
-    "context": "It reads Overwatch project boards and links back to the underlying owner rather than creating a second task ledger.",
+    "description": "Consolidates Hapa project queues and reports board coverage.",
+    "context": "Quest Keeper projects existing Overwatch Kanban boards. The public README describes the dashboard and board audit; it does not establish live board parity.",
     "repo": "hapa-quest-keeper",
-    "source": "https://github.com/calderwong/hapa-quest-keeper#readme"
+    "source": "https://github.com/calderwong/hapa-quest-keeper#readme",
+    "links": [
+      {
+        "label": "Public scope and configuration",
+        "url": "https://github.com/calderwong/hapa-quest-keeper#role"
+      }
+    ]
   },
   {
     "id": "hapa-graphify",
     "label": "Hapa Graphify",
     "category": "Operations",
     "description": "A local-first graph compiler and explorer for Hapa technical records.",
-    "context": "It builds a navigable structure from inventory and source evidence; inferred relationships are not automatically canonical.",
+    "context": "The public explorer uses sanitized atlas exports. Full reports remain local-private, and inferred relationships do not by themselves become canonical.",
     "repo": "hapa-graphify",
-    "source": "https://github.com/calderwong/hapa-graphify#readme"
+    "source": "https://github.com/calderwong/hapa-graphify#readme",
+    "links": [
+      {
+        "label": "Open Graphify public demo",
+        "url": "https://calderwong.github.io/hapa-graphify/"
+      }
+    ]
   },
   {
     "id": "hapa-catalog-node",
@@ -462,10 +522,24 @@
     "id": "hapa-verseUs-prototype",
     "label": "Hapa VerseUs",
     "category": "Worlds & games",
-    "description": "A turn-based tactics prototype where positioning and territory affect play.",
-    "context": "It explores Hapa Cards as game mechanics; prototype and release evidence should be checked in the owning repo.",
+    "description": "Turn-based tactics with position-based supply, Cards, and replay verification.",
+    "context": "The public browser prototype can play with bundled opponents. Silicon Nexus opponents depend on host availability. Browser guest replay events stay local; the separate Harness competition path sends bounded Second Brain summaries.",
     "repo": "hapa-verseUs-prototype",
-    "source": "https://github.com/calderwong/hapa-verseUs-prototype#readme"
+    "source": "https://github.com/calderwong/hapa-verseUs-prototype#readme",
+    "links": [
+      {
+        "label": "Play the public browser prototype",
+        "url": "https://calderwong.github.io/hapa-verseUs-prototype/"
+      },
+      {
+        "label": "Guest replay retention decision",
+        "url": "https://github.com/calderwong/hapa-verseUs-prototype/commit/55cd41f6eb7102c942d8f4c4e323dd9d53ff9bd5"
+      },
+      {
+        "label": "EMBER Original Tarot · Playable V2",
+        "url": "https://calderwong.github.io/hapa-ecosystem-explorer/tarot/ember-original/"
+      }
+    ]
   },
   {
     "id": "hapa-maintenance-console",
@@ -482,10 +556,16 @@
     "label": "Hapa Harness",
     "category": "Apps",
     "description": "Supervises agent tasks and conversations with durable records.",
-    "context": "Keeps task coordination separate from the model that runs each turn.",
+    "context": "Public prototype: the original interface runs offline with sample data. The demo does not execute agents or show real runs.",
     "repo": null,
     "source": null,
-    "origin": "atlas-summary"
+    "origin": "atlas-summary",
+    "links": [
+      {
+        "label": "Open original UI · Offline demo",
+        "url": "https://calderwong.github.io/hapa-prototype-demos/harness/"
+      }
+    ]
   },
   {
     "id": "hapa-platos-prawn-shop",
@@ -512,10 +592,16 @@
     "label": "Hapa Dreamer",
     "category": "Apps",
     "description": "Reviews source material and suggests candidate Cards or narrative threads.",
-    "context": "Suggestions stay distinct from accepted canon.",
+    "context": "Public prototype: the original interface runs offline with sample data. This is not evidence of a public backend, source checkout, or access to a private library.",
     "repo": null,
     "source": null,
-    "origin": "atlas-summary"
+    "origin": "atlas-summary",
+    "links": [
+      {
+        "label": "Open original UI · Offline demo",
+        "url": "https://calderwong.github.io/hapa-prototype-demos/dreamer/"
+      }
+    ]
   },
   {
     "id": "hapa-raw-library-intelligence",
@@ -542,10 +628,16 @@
     "label": "Hapa Writer’s Room",
     "category": "Apps",
     "description": "Helps writers track characters, causal story history, and creative references.",
-    "context": "Supports drafting and review while keeping canon decisions separate.",
+    "context": "Public prototype: the original interface runs offline with sample writing data. Canon decisions and private manuscripts are not part of the demo.",
     "repo": null,
     "source": null,
-    "origin": "atlas-summary"
+    "origin": "atlas-summary",
+    "links": [
+      {
+        "label": "Open original UI · Offline demo",
+        "url": "https://calderwong.github.io/hapa-prototype-demos/writers-room/"
+      }
+    ]
   },
   {
     "id": "hapa-palmier-pro-video",
@@ -802,10 +894,20 @@
     "label": "Hapa Ecosystem Flowcraft Atlas",
     "category": "Orientation",
     "description": "Catalogs Hapa components and records evidence for their connections.",
-    "context": "This architecture inventory is distinct from the public Node Atlas and is not a service monitor.",
+    "context": "This architecture inventory is distinct from the public Node Atlas. The public Ecosystem Explorer projects selected summaries and published links, and can read an exported Flowcraft file locally.",
     "repo": null,
     "source": null,
-    "origin": "atlas-summary"
+    "origin": "atlas-summary",
+    "links": [
+      {
+        "label": "Ecosystem Explorer source",
+        "url": "https://github.com/calderwong/hapa-ecosystem-explorer"
+      },
+      {
+        "label": "Public prototype gallery",
+        "url": "https://calderwong.github.io/hapa-prototype-demos/"
+      }
+    ]
   },
   {
     "id": "hapa-fleet-compiler",

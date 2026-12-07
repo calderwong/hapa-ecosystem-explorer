@@ -115,7 +115,7 @@ function draw(chart,id){
 }
 function filter(){
  const q=$('search').value.trim().toLowerCase(), hits=new Set();
- for(const n of byId.values())if(!q||[n.label,n.id,n.info?.description,n.info?.kind,n.info?.context,nodeArt(n)?.cue].join(' ').toLowerCase().includes(q))hits.add(n.id);
+ for(const n of byId.values())if(!q||[n.label,n.id,n.info?.description,n.info?.kind,n.info?.context,nodeArt(n)?.cue,...(index===null?[]:(n.info?.links??[]).map(x=>x.label))].join(' ').toLowerCase().includes(q))hits.add(n.id);
  for(const [id,g] of nodeEl){g.classList.toggle('dim',!hits.has(id));g.classList.toggle('hit',!!q&&hits.has(id));}
  for(const [e,p] of edgeEl){p.classList.toggle('hot',e.from===selected||e.to===selected);p.classList.toggle('dim',!!q&&!hits.has(e.from)&&!hits.has(e.to));}
  $('status').textContent=q?hits.size+' matching nodes · Enter to jump to the first match':byId.size+' nodes · '+edgeEl.length+' links · drag to pan';
@@ -146,10 +146,11 @@ function buildDirectory(){
   top.append(titles);c.append(top);
   if(info?.context)c.append(el('p',info.context,'directory-context'));
   if(art)c.append(el('p',art.cue,'image-cue'));
-  if(info?.origin==='atlas-summary')c.append(el('p','Hapa atlas summary · no public repo linked.','directory-context'));
+  if(info?.origin==='atlas-summary'&&!info?.links?.length)c.append(el('p','Hapa atlas summary · no public repo linked.','directory-context'));
   const repo=nodeRepo(n);
   if(repo)c.append(link('Open repository ↗','https://github.com/calderwong/'+repo));
   else if(info?.source)c.append(link('Read published source ↗',info.source));
+  appendNodeLinks(c,info);
   cards.set(n.id,c);list.append(c);
  }
  $('directoryList').replaceChildren(list);
@@ -162,6 +163,9 @@ function section(title,body){
 function link(title,href){
  const a=el('a',title,'detail-link');
  a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a;
+}
+function appendNodeLinks(container,info){
+ for(const entry of info?.links??[])container.append(link(entry.label+' ↗',entry.url));
 }
 const dialog=$('card-dialog');
 $('close-card').addEventListener('click',()=>dialog.close());
@@ -180,6 +184,7 @@ function openCard(n){
  }
  const repo=nodeRepo(n);
  if(repo)details.append(link('Open repository ↗','https://github.com/calderwong/'+repo));
+ appendNodeLinks(details,n.info);
  details.append(link('Open card artwork ↗',art.art));
  $('full-card').replaceChildren(img,details);
  dialog.showModal();
@@ -228,7 +233,8 @@ function show(){
  if(repo)sources.append(link('Open '+repo+' on GitHub ↗','https://github.com/calderwong/'+repo));
  else sources.append(el('p','No verified public repository linked.'));
  if(info?.source)sources.append(link('Read published source ↗',info.source));
- if(info?.origin==='atlas-summary')sources.append(el('p','Hapa atlas summary.'));
+ appendNodeLinks(sources,info);
+ if(info?.origin==='atlas-summary'&&!info?.links?.length)sources.append(el('p','Hapa atlas summary.'));
  p.append(sources);
  const arcana=index===0?tarotLinks(n.id):null;if(arcana)p.append(arcana);
  for(const [label,matching,to] of [

@@ -1,5 +1,6 @@
 from pathlib import Path
 from collections import defaultdict,deque
+from urllib.parse import urlsplit
 import json,re
 root=Path(__file__).resolve().parent
 t=(root/'public-flow-source.md').read_text()
@@ -70,7 +71,12 @@ by={k:[] for k in palette}
 for n in inventory:
  assert n['category'] in by and n['description'].strip() and n['context'].strip()
  assert (isinstance(n['source'],str) and n['source'].startswith('https://github.com/calderwong/')) or (n['source'] is None and n['origin']=='atlas-summary' and not n['repo'])
- if n['repo']: assert n['repo']==n['id']
+ if n['repo']: assert n['repo']==n['id'] and repos.get(n['id'])==n['repo']
+ for link in n.get('links', []):
+  u=urlsplit(link['url'])
+  assert link['label'].strip() and u.scheme=='https' and (
+   (u.netloc=='calderwong.github.io' and u.path.startswith('/hapa-')) or
+   (u.netloc=='github.com' and (u.path.startswith('/calderwong/') or u.path=='/calderwong')))
  by[n['category']].append(n)
 directory=[]
 rows=[]
@@ -79,7 +85,7 @@ for i in range(0,len(by),3):
 for group,(cat,items) in enumerate(by.items()):
  for j,n in enumerate(items):
   directory.append({'id':n['id'],'label':n['label'],'x':(group%3)*690+(j%2)*235,'y':sum(rows[:group//3])+(j//2)*110,
-   'w':207,'h':65,'type':palette[cat],'info':{'kind':cat,'description':n['description'],'context':n['context'],'repo':n['repo'],'source':n['source'],'origin':n.get('origin','public-reference')}})
+   'w':207,'h':65,'type':palette[cat],'info':{'kind':cat,'description':n['description'],'context':n['context'],'repo':n['repo'],'source':n['source'],'origin':n.get('origin','public-reference'),**({'links':n['links']} if n.get('links') else {})}})
 edges=[{**e,'from':alias[e['from']],'to':alias[e['to']]} for e in out[0]['edges'] if e['from'] in alias and e['to'] in alias]
 edges.extend([
  {'from':'hapa-overwatch-kanban','to':'hapa-quest-keeper','label':'Project board projection · documented in Quest Keeper README','dashed':True},
@@ -89,8 +95,12 @@ edges.extend({'from':a,'to':b,'label':why,'dashed':True} for a,b,why in [
  ('overwind-postgres','overwind-redis','Rebuildable hot projection · documented in Overwind'),
  ('overwind-postgres','overwind-elasticsearch','Rebuildable search projection · documented in Overwind'),
  ('hapa-verseUs-prototype','hypercore-dht','Hypercore-backed peer exchange · documented in VerseUs'),
- ('hapa-verseUs-prototype','hapa-mesh-avatar','Optional 2D player rendering · documented in VerseUs')])
+ ('hapa-verseUs-prototype','hapa-mesh-avatar','Optional 2D player rendering · documented in VerseUs'),
+ ('hapa-second-brain-node','hapa-overwind-node','Bounded Card records; private source evidence stays in Second Brain'),
+ ('hapa-verseUs-prototype','hapa-harness','Competition agent runs; not the public browser guest route'),
+ ('hapa-harness','hapa-second-brain-node','Bounded competition summaries only; browser guest events stay local')])
 assert all(e['from'] in ids and e['to'] in ids for e in edges)
+assert len({(e['from'],e['to']) for e in edges})==len(edges)
 out.insert(0,{'title':'Public ecosystem map','description':'The full set of atlas entries plus four public-only entries. Arrows show published relationships, not a live check. Browse every description in the directory below.', 'nodes':directory,'edges':edges})
 (root/'public-maps.js').write_text('window.PUBLIC_MAPS = '+json.dumps(out,ensure_ascii=False,indent=2)+';\nwindow.PUBLIC_REPOS = '+json.dumps(repos,ensure_ascii=False,sort_keys=True)+';\n')
 

@@ -7,13 +7,13 @@
     {
       "id": "hapa",
       "name": "hapa",
-      "description": "Introduces Hapa, links the node graph, and points readers into the wiki.",
+      "description": "The public starting point for Hapa’s nodes, protocols, and project documentation.",
       "cue": "An etched brass harbor gate whose keystone is a compass, branching into exactly three illuminated routes as a traveler enters.",
       "art": "art/nodes/hapa-302569d301-art.webp",
       "thumbnail": "art/nodes/hapa-302569d301-thumb.webp",
       "source_sha256": "302569d3018e259d3e9bdce837b97b57ab7e0babdf33babe0e47aa7669a00939",
       "category": "Orientation",
-      "context": "Listed in the public Hapa Node Map as master onboarding repo. Published stage: Core.",
+      "context": "The Base Hapa Node Standard is a draft target, not a certification of every project. The Explorer is a curated snapshot, not full fleet inventory or a health monitor.",
       "public_repo": "hapa",
       "published_source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#front-door-and-operations",
       "relationships": [
@@ -37,7 +37,17 @@
         }
       ],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "Portrait 2:3 collectible Hapa Node Card illustration, art only, no writing or typography. Node Space is the front door for discovering the Hapa ecosystem. Show an elegant basalt and antique-brass harbor arrival gate at dusk; a traveler steps through it and sees precisely three lit physical paths branching toward different towers, with a large brass compass built into the gate's keystone. The gate is the distinctive silhouette. Soft teal and sapphire light in the routes, gold on the gate, slate navy air. Rich painterly brush-pixel rendering evoking a 2000s isometric CRPG remastered for modern fantasy sci-fi; tangible engraved surfaces, hand-painted miniature vignette, soft grain, subtle pixel clusters on edges, tasteful glow, cinematic depth. Not a cartoon or flat icon, no anime outlines, no lettering, no modern UI. Place the whole readable composition centrally with safe margins."
+      "prompt": "Portrait 2:3 collectible Hapa Node Card illustration, art only, no writing or typography. Node Space is the front door for discovering the Hapa ecosystem. Show an elegant basalt and antique-brass harbor arrival gate at dusk; a traveler steps through it and sees precisely three lit physical paths branching toward different towers, with a large brass compass built into the gate's keystone. The gate is the distinctive silhouette. Soft teal and sapphire light in the routes, gold on the gate, slate navy air. Rich painterly brush-pixel rendering evoking a 2000s isometric CRPG remastered for modern fantasy sci-fi; tangible engraved surfaces, hand-painted miniature vignette, soft grain, subtle pixel clusters on edges, tasteful glow, cinematic depth. Not a cartoon or flat icon, no anime outlines, no lettering, no modern UI. Place the whole readable composition centrally with safe margins.",
+      "public_links": [
+        {
+          "label": "Public prototype gallery",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/"
+        },
+        {
+          "label": "Public Hapa repositories",
+          "url": "https://github.com/calderwong?tab=repositories&q=hapa"
+        }
+      ]
     },
     {
       "id": "overwatch",
@@ -209,18 +219,24 @@
     {
       "id": "hapa-wisdom-studio",
       "name": "hapa-wisdom-studio",
-      "description": "Source-labeled story objects, bounded Avatar Council evaluation, reversible revisions, and append-only Card Experience. Overwind publication remains planned.",
+      "description": "A Card-guided writing workbench with source-labeled story objects, reversible revisions, and bounded Avatar Council evaluation.",
       "cue": "A jade workbench with three small council lenses examining a story Card, an undo trail of translucent prior versions, and one green revision leaf.",
       "art": "art/nodes/hapa-wisdom-studio-f754b11f60-art.webp",
       "thumbnail": "art/nodes/hapa-wisdom-studio-f754b11f60-thumb.webp",
       "source_sha256": "f754b11f60983e2be0e80a6b493af48b8865db34b3f81cad14f50bd4f74114b9",
       "category": "Apps",
-      "context": "Listed in the public Hapa Node Map as card-guided writer's workbench. Published stage: Working MVP.",
+      "context": "Public source and original offline UI prototype. The demo uses sample data and does not run the local writing backend or publish Cards to Overwind.",
       "public_repo": "hapa-wisdom-studio",
       "published_source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces",
       "relationships": [],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 7 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: hapa-wisdom-studio. What the viewer should infer: Source-labeled story objects, bounded Avatar Council evaluation, reversible revisions, and append-only Card Experience. Overwind publication remains planned. Visual metaphor: A jade workbench with three small council lenses examining a story Card, an undo trail of translucent prior versions, and one green revision leaf. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 7 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: hapa-wisdom-studio. What the viewer should infer: Source-labeled story objects, bounded Avatar Council evaluation, reversible revisions, and append-only Card Experience. Overwind publication remains planned. Visual metaphor: A jade workbench with three small council lenses examining a story Card, an undo trail of translucent prior versions, and one green revision leaf. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Open original UI · Offline demo",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/wisdom/"
+        }
+      ]
     },
     {
       "id": "hapa-avatar-builder",
@@ -273,18 +289,24 @@
     {
       "id": "hapa-language",
       "name": "hapa-language",
-      "description": "Local-first UI/API/CLI with provenance and private learner custody. Its ten bundled Cards remain candidate/inference and are not accepted for teaching.",
+      "description": "A local-first learning world for comparing how languages and communities express meaning with Cards.",
       "cue": "A Rosetta-style prism translating the same seed symbol into different scripts represented only as abstract shapes, each on a distinct small Meaning Card.",
       "art": "art/nodes/hapa-language-1050552681-art.webp",
       "thumbnail": "art/nodes/hapa-language-1050552681-thumb.webp",
       "source_sha256": "1050552681fc3d269a93a325508b83fe0cd68ab9f7d2cd9f4e7afad876b17bc5",
       "category": "Apps",
-      "context": "Listed in the public Hapa Node Map as multilingual Meaning Cards learning world. Published stage: Verified Prototype 0.1.",
+      "context": "Public source and original offline UI prototype. Bundled Meaning Cards are candidates, not accepted teaching material; private learner records stay local.",
       "public_repo": "hapa-language",
       "published_source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#primary-app-and-work-surfaces",
       "relationships": [],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 11 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: hapa-language. What the viewer should infer: Local-first UI/API/CLI with provenance and private learner custody. Its ten bundled Cards remain candidate/inference and are not accepted for teaching. Visual metaphor: A Rosetta-style prism translating the same seed symbol into different scripts represented only as abstract shapes, each on a distinct small Meaning Card. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 11 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: hapa-language. What the viewer should infer: Local-first UI/API/CLI with provenance and private learner custody. Its ten bundled Cards remain candidate/inference and are not accepted for teaching. Visual metaphor: A Rosetta-style prism translating the same seed symbol into different scripts represented only as abstract shapes, each on a distinct small Meaning Card. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Open original UI · Offline demo",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/language/"
+        }
+      ]
     },
     {
       "id": "hapa-character-sheet",
@@ -739,6 +761,12 @@
           "to": "overwind-postgres",
           "label": "Durable acknowledged Card history · documented in Overwind",
           "dashed": true
+        },
+        {
+          "from": "hapa-second-brain-node",
+          "to": "hapa-overwind-node",
+          "label": "Bounded Card records; private source evidence stays in Second Brain",
+          "dashed": true
         }
       ],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
@@ -747,18 +775,41 @@
     {
       "id": "hapa-second-brain-node",
       "name": "hapa-second-brain-node",
-      "description": "Retrieval, turn mining, provenance, and capability discovery over private operator data; the private corpus is excluded from the public repository.",
+      "description": "Keeps private source evidence, turn records, retrieval indexes, and native derived records under the operator’s custody.",
       "cue": "A sovereign second-brain memory mountain of stratified notebooks, with a small prism lifting a tagged echo from protected original source evidence.",
       "art": "art/nodes/hapa-second-brain-node-3d5ff743ca-art.webp",
       "thumbnail": "art/nodes/hapa-second-brain-node-3d5ff743ca-thumb.webp",
       "source_sha256": "3d5ff743ca5f50fc93700d6fb649fc262757cb4d77a3140c55e653c17349aa8b",
       "category": "Data & protocols",
-      "context": "Listed in the public Hapa Node Map as memory and capability discovery. Published stage: Active local/private.",
+      "context": "In the bounded Universal Hapa Card Plane v1, Overwind Postgres owns acknowledged subscriber Card history. Public source does not expose the operator’s private corpus.",
       "public_repo": "hapa-second-brain-node",
       "published_source": "https://github.com/calderwong/hapa/blob/main/docs/NODE_MAP.md#cards-indexes-protocol-and-world-state",
-      "relationships": [],
+      "relationships": [
+        {
+          "from": "hapa-second-brain-node",
+          "to": "hapa-overwind-node",
+          "label": "Bounded Card records; private source evidence stays in Second Brain",
+          "dashed": true
+        },
+        {
+          "from": "hapa-harness",
+          "to": "hapa-second-brain-node",
+          "label": "Bounded competition summaries only; browser guest events stay local",
+          "dashed": true
+        }
+      ],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 33 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: hapa-second-brain-node. What the viewer should infer: Retrieval, turn mining, provenance, and capability discovery over private operator data; the private corpus is excluded from the public repository. Visual metaphor: A sovereign second-brain memory mountain of stratified notebooks, with a small prism lifting a tagged echo from protected original source evidence. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 33 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: hapa-second-brain-node. What the viewer should infer: Retrieval, turn mining, provenance, and capability discovery over private operator data; the private corpus is excluded from the public repository. Visual metaphor: A sovereign second-brain memory mountain of stratified notebooks, with a small prism lifting a tagged echo from protected original source evidence. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Second Brain checkout and boundaries",
+          "url": "https://github.com/calderwong/hapa-second-brain#readme"
+        },
+        {
+          "label": "Card Plane release evidence",
+          "url": "https://github.com/calderwong/hapa-overwind-node/blob/main/docs/UNIVERSAL_HAPA_CARD_PLANE_V1_RELEASE.md"
+        }
+      ]
     },
     {
       "id": "hapa-lance-node",
@@ -928,7 +979,13 @@
       "published_source": "https://github.com/calderwong/hapa-node-atlas#readme",
       "relationships": [],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 42 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Node Atlas. What the viewer should infer: Static discovery atlas for public nodes, including 2D and 3D views. Visual metaphor: A star atlas on an astronomical gimbal flipping between a flat chart and rising three-dimensional star nodes in the same image. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 42 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Node Atlas. What the viewer should infer: Static discovery atlas for public nodes, including 2D and 3D views. Visual metaphor: A star atlas on an astronomical gimbal flipping between a flat chart and rising three-dimensional star nodes in the same image. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Open Node Atlas",
+          "url": "https://calderwong.github.io/hapa-node-atlas/"
+        }
+      ]
     },
     {
       "id": "hapa-scroll-site",
@@ -955,12 +1012,22 @@
       "thumbnail": "art/nodes/hapa-living-resume-24564b19d1-thumb.webp",
       "source_sha256": "24564b19d16a3e0b4d9fcfde76c0291a21d83de70af1f025d8237a77b0447752",
       "category": "Orientation",
-      "context": "It demonstrates how skills and evidence can be browsed by people and agents.",
+      "context": "The December refresh adds recent Hapa work, a public repository inventory, and a VerseUs retrospective. Evidence distinguishes project prototypes from career experience.",
       "public_repo": "hapa-living-resume",
       "published_source": "https://github.com/calderwong/hapa-living-resume#readme",
       "relationships": [],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 44 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Living Resume. What the viewer should infer: A public portfolio, Skill Codex, and evidence map. Visual metaphor: A standing portfolio cabinet of skill seals, evidence receipts and milestones tied by provenance threads; a person is not the focal point. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 44 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Living Resume. What the viewer should infer: A public portfolio, Skill Codex, and evidence map. Visual metaphor: A standing portfolio cabinet of skill seals, evidence receipts and milestones tied by provenance threads; a person is not the focal point. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Open Living Resume · Recent work",
+          "url": "https://calderwong.github.io/hapa-living-resume/#recent-work"
+        },
+        {
+          "label": "December refresh source",
+          "url": "https://github.com/calderwong/hapa-living-resume/commit/20442cdbbea75b60899f150bb838e17ffc9912ee"
+        }
+      ]
     },
     {
       "id": "hapa-overwatch-kanban",
@@ -994,13 +1061,13 @@
     {
       "id": "hapa-quest-keeper",
       "name": "Quest Keeper",
-      "description": "A dashboard that consolidates project queues and reports coverage.",
+      "description": "Consolidates Hapa project queues and reports board coverage.",
       "cue": "Several smaller quest boards feeding a large clean read-only overview glass, with no return arrow or editing mechanism.",
       "art": "art/nodes/hapa-quest-keeper-5a502a700c-art.webp",
       "thumbnail": "art/nodes/hapa-quest-keeper-5a502a700c-thumb.webp",
       "source_sha256": "5a502a700cc612c7af8a69ed776dc02ec3b29d12e706b610c868c1c25e3bcd7a",
       "category": "Operations",
-      "context": "It reads Overwatch project boards and links back to the underlying owner rather than creating a second task ledger.",
+      "context": "Quest Keeper projects existing Overwatch Kanban boards. The public README describes the dashboard and board audit; it does not establish live board parity.",
       "public_repo": "hapa-quest-keeper",
       "published_source": "https://github.com/calderwong/hapa-quest-keeper#readme",
       "relationships": [
@@ -1012,7 +1079,13 @@
         }
       ],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 46 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Quest Keeper. What the viewer should infer: A dashboard that consolidates project queues and reports coverage. Visual metaphor: Several smaller quest boards feeding a large clean read-only overview glass, with no return arrow or editing mechanism. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 46 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Quest Keeper. What the viewer should infer: A dashboard that consolidates project queues and reports coverage. Visual metaphor: Several smaller quest boards feeding a large clean read-only overview glass, with no return arrow or editing mechanism. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Public scope and configuration",
+          "url": "https://github.com/calderwong/hapa-quest-keeper#role"
+        }
+      ]
     },
     {
       "id": "hapa-graphify",
@@ -1023,12 +1096,18 @@
       "thumbnail": "art/nodes/hapa-graphify-645cf2c2cc-thumb.webp",
       "source_sha256": "645cf2c2cc2ebec937cfa51f7137892f2bb122bbef1b279dd541c72172679ad6",
       "category": "Operations",
-      "context": "It builds a navigable structure from inventory and source evidence; inferred relationships are not automatically canonical.",
+      "context": "The public explorer uses sanitized atlas exports. Full reports remain local-private, and inferred relationships do not by themselves become canonical.",
       "public_repo": "hapa-graphify",
       "published_source": "https://github.com/calderwong/hapa-graphify#readme",
       "relationships": [],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 47 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Graphify. What the viewer should infer: A local-first graph compiler and explorer for Hapa technical records. Visual metaphor: A graph compiler sorting a pile of source documents into a labeled-by-symbol network of pins stretched across an embossed board. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 47 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Graphify. What the viewer should infer: A local-first graph compiler and explorer for Hapa technical records. Visual metaphor: A graph compiler sorting a pile of source documents into a labeled-by-symbol network of pins stretched across an embossed board. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Open Graphify public demo",
+          "url": "https://calderwong.github.io/hapa-graphify/"
+        }
+      ]
     },
     {
       "id": "hapa-catalog-node",
@@ -1104,13 +1183,13 @@
     {
       "id": "hapa-verseUs-prototype",
       "name": "Hapa VerseUs",
-      "description": "A turn-based tactics prototype where positioning and territory affect play.",
+      "description": "Turn-based tactics with position-based supply, Cards, and replay verification.",
       "cue": "A vertical battle cube of stacked grid tiers with two visibly opposed tactics figurines contesting a shared central space, no violence.",
       "art": "art/nodes/hapa-verseUs-prototype-64ffd8d423-art.webp",
       "thumbnail": "art/nodes/hapa-verseUs-prototype-64ffd8d423-thumb.webp",
       "source_sha256": "64ffd8d42397ed8a4d113ce2f392388179ad145d1a212bdbca14762d89d4bc4b",
       "category": "Worlds & games",
-      "context": "It explores Hapa Cards as game mechanics; prototype and release evidence should be checked in the owning repo.",
+      "context": "The public browser prototype can play with bundled opponents. Silicon Nexus opponents depend on host availability. Browser guest replay events stay local; the separate Harness competition path sends bounded Second Brain summaries.",
       "public_repo": "hapa-verseUs-prototype",
       "published_source": "https://github.com/calderwong/hapa-verseUs-prototype#readme",
       "relationships": [
@@ -1125,10 +1204,30 @@
           "to": "hapa-mesh-avatar",
           "label": "Optional 2D player rendering · documented in VerseUs",
           "dashed": true
+        },
+        {
+          "from": "hapa-verseUs-prototype",
+          "to": "hapa-harness",
+          "label": "Competition agent runs; not the public browser guest route",
+          "dashed": true
         }
       ],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 52 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa VerseUs. What the viewer should infer: A turn-based tactics prototype where positioning and territory affect play. Visual metaphor: A vertical battle cube of stacked grid tiers with two visibly opposed tactics figurines contesting a shared central space, no violence. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 52 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa VerseUs. What the viewer should infer: A turn-based tactics prototype where positioning and territory affect play. Visual metaphor: A vertical battle cube of stacked grid tiers with two visibly opposed tactics figurines contesting a shared central space, no violence. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Play the public browser prototype",
+          "url": "https://calderwong.github.io/hapa-verseUs-prototype/"
+        },
+        {
+          "label": "Guest replay retention decision",
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/commit/55cd41f6eb7102c942d8f4c4e323dd9d53ff9bd5"
+        },
+        {
+          "label": "EMBER Original Tarot · Playable V2",
+          "url": "https://calderwong.github.io/hapa-ecosystem-explorer/tarot/ember-original/"
+        }
+      ]
     },
     {
       "id": "hapa-maintenance-console",
@@ -1155,12 +1254,31 @@
       "thumbnail": "art/nodes/hapa-harness-cdf8cc0560-thumb.webp",
       "source_sha256": "cdf8cc056042576937aa61b61b698d89cf0866d90d424a01d678ac68eb58267e",
       "category": "Apps",
-      "context": "Keeps task coordination separate from the model that runs each turn.",
+      "context": "Public prototype: the original interface runs offline with sample data. The demo does not execute agents or show real runs.",
       "public_repo": null,
       "published_source": null,
-      "relationships": [],
+      "relationships": [
+        {
+          "from": "hapa-verseUs-prototype",
+          "to": "hapa-harness",
+          "label": "Competition agent runs; not the public browser guest route",
+          "dashed": true
+        },
+        {
+          "from": "hapa-harness",
+          "to": "hapa-second-brain-node",
+          "label": "Bounded competition summaries only; browser guest events stay local",
+          "dashed": true
+        }
+      ],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 54 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Harness. What the viewer should infer: Supervises agent tasks and conversations with durable records. Visual metaphor: A violet loom-like supervisor directing three agent task threads from durable spools, where the spools outlast any removable shuttle. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 54 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Harness. What the viewer should infer: Supervises agent tasks and conversations with durable records. Visual metaphor: A violet loom-like supervisor directing three agent task threads from durable spools, where the spools outlast any removable shuttle. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Open original UI · Offline demo",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/harness/"
+        }
+      ]
     },
     {
       "id": "hapa-platos-prawn-shop",
@@ -1203,12 +1321,18 @@
       "thumbnail": "art/nodes/hapa-dreamer-47de4fb296-thumb.webp",
       "source_sha256": "47de4fb2963d6be0401668b5695347919f117b09ea106d22702393b8f627adf4",
       "category": "Apps",
-      "context": "Suggestions stay distinct from accepted canon.",
+      "context": "Public prototype: the original interface runs offline with sample data. This is not evidence of a public backend, source checkout, or access to a private library.",
       "public_repo": null,
       "published_source": null,
       "relationships": [],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 57 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Dreamer. What the viewer should infer: Reviews source material and suggests candidate Cards or narrative threads. Visual metaphor: An observatory dream lens filtering a stack of sourced notes into three translucent, visibly unfinished candidate Cards hanging in moonlight. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 57 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Dreamer. What the viewer should infer: Reviews source material and suggests candidate Cards or narrative threads. Visual metaphor: An observatory dream lens filtering a stack of sourced notes into three translucent, visibly unfinished candidate Cards hanging in moonlight. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Open original UI · Offline demo",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/dreamer/"
+        }
+      ]
     },
     {
       "id": "hapa-raw-library-intelligence",
@@ -1251,12 +1375,18 @@
       "thumbnail": "art/nodes/hapa-writers-room-a9a725e630-thumb.webp",
       "source_sha256": "a9a725e6306087a0c7cffcc3c3ae27aa5e061b6d90dc5b9a80aa040e02d0fe1c",
       "category": "Apps",
-      "context": "Supports drafting and review while keeping canon decisions separate.",
+      "context": "Public prototype: the original interface runs offline with sample writing data. Canon decisions and private manuscripts are not part of the demo.",
       "public_repo": null,
       "published_source": null,
       "relationships": [],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 60 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Writer’s Room. What the viewer should infer: Helps writers track characters, causal story history, and creative references. Visual metaphor: A writer's drafting desk where a red thread joins three causal story beats, an earlier branch remains pinned aside, and two characters appear only as cameos. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 60 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Writer’s Room. What the viewer should infer: Helps writers track characters, causal story history, and creative references. Visual metaphor: A writer's drafting desk where a red thread joins three causal story beats, an earlier branch remains pinned aside, and two characters appear only as cameos. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Open original UI · Offline demo",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/writers-room/"
+        }
+      ]
     },
     {
       "id": "hapa-palmier-pro-video",
@@ -1674,12 +1804,22 @@
       "thumbnail": "art/nodes/hapa-ecosystem-atlas-9a4f30bd10-thumb.webp",
       "source_sha256": "9a4f30bd10608736232e82f46b02daf4c2311b2ab37061f17f911b3ded3b6a2c",
       "category": "Orientation",
-      "context": "This architecture inventory is distinct from the public Node Atlas and is not a service monitor.",
+      "context": "This architecture inventory is distinct from the public Node Atlas. The public Ecosystem Explorer projects selected summaries and published links, and can read an exported Flowcraft file locally.",
       "public_repo": null,
       "published_source": null,
       "relationships": [],
       "attribution": "GPT Image illustration generated for the Hapa Node Deck.",
-      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 86 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Ecosystem Flowcraft Atlas. What the viewer should infer: Catalogs Hapa components and records evidence for their connections. Visual metaphor: An ornate tabletop ecosystem cartographer's atlas with evidence tags pinning connections between distinct districts; not the actual live districts. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot."
+      "prompt": "A single portrait 2:3 art-only Hapa Node Card illustration, number 86 of a cohesive collectible visual lexicon (DO NOT render the number or any text). Internal subject: Hapa Ecosystem Flowcraft Atlas. What the viewer should infer: Catalogs Hapa components and records evidence for their connections. Visual metaphor: An ornate tabletop ecosystem cartographer's atlas with evidence tags pinning connections between distinct districts; not the actual live districts. Style: early 2000s hand-painted isometric CRPG with rich modern painterly brush-pixel detail, clear silhouettes with clusters of small brush marks rather than coarse pixel art; dark ink-blue/black field, bronze and slate materials, restrained sapphire protocol light, accent colors only where meaningful, highlights in warm engraved gold, elegant Hapa Neoblade techno-fantasy. Readable at a small trading-card thumbnail and exceptionally detailed up close. Centered coherent vignette, intentional negative space near outer edges; no letters, logos, card frames, generic icons, oversaturated gradients, cartoon line art, or corporate UI. This is mnemonic art, not telemetry or a screenshot.",
+      "public_links": [
+        {
+          "label": "Ecosystem Explorer source",
+          "url": "https://github.com/calderwong/hapa-ecosystem-explorer"
+        },
+        {
+          "label": "Public prototype gallery",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/"
+        }
+      ]
     },
     {
       "id": "hapa-fleet-compiler",
