@@ -261,7 +261,7 @@ window.PUBLIC_MAPS = [
           "links": [
             {
               "label": "Open original UI · Offline demo",
-              "url": "https://calderwong.github.io/hapa-prototype-demos/wisdom/"
+              "url": "https://calderwong.github.io/hapa-wisdom-studio/"
             }
           ]
         }
@@ -335,7 +335,7 @@ window.PUBLIC_MAPS = [
           "links": [
             {
               "label": "Open original UI · Offline demo",
-              "url": "https://calderwong.github.io/hapa-prototype-demos/language/"
+              "url": "https://calderwong.github.io/hapa-language/"
             }
           ]
         }
@@ -436,14 +436,14 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Apps",
           "description": "Supervises agent tasks and conversations with durable records.",
-          "context": "Public prototype: the original interface runs offline with sample data. The demo does not execute agents or show real runs.",
-          "repo": null,
-          "source": null,
+          "context": "Public prototype source. The original offline UI uses sample data and does not run agents or show real runs.",
+          "repo": "hapa-harness",
+          "source": "https://github.com/calderwong/hapa-harness#readme",
           "origin": "atlas-summary",
           "links": [
             {
               "label": "Open original UI · Offline demo",
-              "url": "https://calderwong.github.io/hapa-prototype-demos/harness/"
+              "url": "https://calderwong.github.io/hapa-harness/"
             }
           ]
         }
@@ -476,14 +476,14 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Apps",
           "description": "Reviews source material and suggests candidate Cards or narrative threads.",
-          "context": "Public prototype: the original interface runs offline with sample data. This is not evidence of a public backend, source checkout, or access to a private library.",
-          "repo": null,
-          "source": null,
+          "context": "Public prototype source. The original offline UI does not connect to a live Dreamer backend or private library.",
+          "repo": "hapa-dreamer",
+          "source": "https://github.com/calderwong/hapa-dreamer#readme",
           "origin": "atlas-summary",
           "links": [
             {
               "label": "Open original UI · Offline demo",
-              "url": "https://calderwong.github.io/hapa-prototype-demos/dreamer/"
+              "url": "https://calderwong.github.io/hapa-dreamer/"
             }
           ]
         }
@@ -533,14 +533,14 @@ window.PUBLIC_MAPS = [
         "info": {
           "kind": "Apps",
           "description": "Helps writers track characters, causal story history, and creative references.",
-          "context": "Public prototype: the original interface runs offline with sample writing data. Canon decisions and private manuscripts are not part of the demo.",
-          "repo": null,
-          "source": null,
+          "context": "Public prototype source handoff, not the full desktop application. The original offline UI uses sample writing data; private manuscripts are excluded.",
+          "repo": "hapa-writers-room",
+          "source": "https://github.com/calderwong/hapa-writers-room#readme",
           "origin": "atlas-summary",
           "links": [
             {
               "label": "Open original UI · Offline demo",
-              "url": "https://calderwong.github.io/hapa-prototype-demos/writers-room/"
+              "url": "https://calderwong.github.io/hapa-writers-room/"
             }
           ]
         }
@@ -3210,4 +3210,4 @@ window.PUBLIC_MAPS = [
     ]
   }
 ];
-window.PUBLIC_REPOS = {"hapa": "hapa", "hapa-agent-registry-node": "hapa-agent-registry-node", "hapa-avatar-builder": "hapa-avatar-builder", "hapa-avatar-node": "hapa-avatar-node", "hapa-awesome": "hapa-awesome", "hapa-catalog-node": "hapa-catalog-node", "hapa-character-sheet": "hapa-character-sheet", "hapa-chat-app": "hapa-chat-app", "hapa-crypto-node": "hapa-crypto-node", "hapa-cultivation-suite": "hapa-cultivation-suite", "hapa-dev-proto": "hapa-dev-proto", "hapa-drama": "hapa-drama", "hapa-graphify": "hapa-graphify", "hapa-janus-world-node": "hapa-janus-world-node", "hapa-keys-node": "hapa-keys-node", "hapa-lance-node": "hapa-lance-node", "hapa-language": "hapa-language", "hapa-lito": "hapa-lito", "hapa-living-comic": "hapa-living-comic", "hapa-living-resume": "hapa-living-resume", "hapa-llada-node": "hapa-llada-node", "hapa-lore-node": "hapa-lore-node", "hapa-luminastem-station": "hapa-luminastem-station", "hapa-mlx-station": "hapa-mlx-station", "hapa-node-atlas": "hapa-node-atlas", "hapa-node-space": "hapa", "hapa-open-tasks-node": "hapa-open-tasks-node", "hapa-overcard": "hapa-overcard", "hapa-overwatch-kanban": "hapa-overwatch-kanban", "hapa-overwind-node": "hapa-overwind-node", "hapa-quest-keeper": "hapa-quest-keeper", "hapa-red-team": "hapa-red-team", "hapa-roomlet": "hapa-roomlet", "hapa-scroll-site": "hapa-scroll-site", "hapa-second-brain": "hapa-second-brain", "hapa-second-brain-node": "hapa-second-brain-node", "hapa-song-registry": "hapa-song-registry", "hapa-space": "hapa-space", "hapa-spaceship-desktop-hijack": "hapa-spaceship-desktop-hijack", "hapa-spec-scaffold": "hapa-spec-scaffold", "hapa-subscriber-app": "hapa-subscriber-app", "hapa-telemetry-node": "hapa-telemetry-node", "hapa-trellis": "hapa-trellis", "hapa-verseUs-prototype": "hapa-verseUs-prototype", "hapa-versus": "hapa-verseUs-prototype", "hapa-wiki-growth-agent": "hapa-wiki-growth-agent", "hapa-wiki-viewer": "hapa-wiki-viewer", "hapa-wisdom-studio": "hapa-wisdom-studio", "hapa-worldbuilding-wiki": "hapa-worldbuilding-wiki", "mtplx": "mtplx", "overwatch": "overwatch", "overwatch-kanban": "hapa-overwatch-kanban", "quest-keeper": "hapa-quest-keeper", "worldbuilding-wiki": "hapa-worldbuilding-wiki"};
+window.PUBLIC_REPOS = {"hapa": "hapa", "hapa-agent-registry-node": "hapa-agent-registry-node", "hapa-avatar-builder": "hapa-avatar-builder", "hapa-avatar-node": "hapa-avatar-node", "hapa-awesome": "hapa-awesome", "hapa-catalog-node": "hapa-catalog-node", "hapa-character-sheet": "hapa-character-sheet", "hapa-chat-app": "hapa-chat-app", "hapa-crypto-node": "hapa-crypto-node", "hapa-cultivation-suite": "hapa-cultivation-suite", "hapa-dev-proto": "hapa-dev-proto", "hapa-drama": "hapa-drama", "hapa-dreamer": "hapa-dreamer", "hapa-graphify": "hapa-graphify", "hapa-harness": "hapa-harness", "hapa-janus-world-node": "hapa-janus-world-node", "hapa-keys-node": "hapa-keys-node", "hapa-lance-node": "hapa-lance-node", "hapa-language": "hapa-language", "hapa-lito": "hapa-lito", "hapa-living-comic": "hapa-living-comic", "hapa-living-resume": "hapa-living-resume", "hapa-llada-node": "hapa-llada-node", "hapa-lore-node": "hapa-lore-node", "hapa-luminastem-station": "hapa-luminastem-station", "hapa-mlx-station": "hapa-mlx-station", "hapa-node-atlas": "hapa-node-atlas", "hapa-node-space": "hapa", "hapa-open-tasks-node": "hapa-open-tasks-node", "hapa-overcard": "hapa-overcard", "hapa-overwatch-kanban": "hapa-overwatch-kanban", "hapa-overwind-node": "hapa-overwind-node", "hapa-quest-keeper": "hapa-quest-keeper", "hapa-red-team": "hapa-red-team", "hapa-roomlet": "hapa-roomlet", "hapa-scroll-site": "hapa-scroll-site", "hapa-second-brain": "hapa-second-brain", "hapa-second-brain-node": "hapa-second-brain-node", "hapa-song-registry": "hapa-song-registry", "hapa-space": "hapa-space", "hapa-spaceship-desktop-hijack": "hapa-spaceship-desktop-hijack", "hapa-spec-scaffold": "hapa-spec-scaffold", "hapa-subscriber-app": "hapa-subscriber-app", "hapa-telemetry-node": "hapa-telemetry-node", "hapa-trellis": "hapa-trellis", "hapa-verseUs-prototype": "hapa-verseUs-prototype", "hapa-versus": "hapa-verseUs-prototype", "hapa-wiki-growth-agent": "hapa-wiki-growth-agent", "hapa-wiki-viewer": "hapa-wiki-viewer", "hapa-wisdom-studio": "hapa-wisdom-studio", "hapa-worldbuilding-wiki": "hapa-worldbuilding-wiki", "hapa-writers-room": "hapa-writers-room", "mtplx": "mtplx", "overwatch": "overwatch", "overwatch-kanban": "hapa-overwatch-kanban", "quest-keeper": "hapa-quest-keeper", "worldbuilding-wiki": "hapa-worldbuilding-wiki"};

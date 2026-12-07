@@ -9,7 +9,7 @@ The default public map displays 100 entries: 96 from the Hapa atlas and four pub
 
 ## Public source refresh · December 7, 2026
 
-The directory links the [five original offline prototype UIs](https://calderwong.github.io/hapa-prototype-demos/) from their own nodes. Wisdom Studio and Language also link their public source; a demo link does not establish public source or live backend access. The default map keeps all 100 entries and portraits. Its repository allowlist is reconciled to the public GitHub owner inventory, rather than treating this curated map as a complete registry.
+The directory links the five original offline prototype UIs from their own nodes. Dreamer, Harness, Writers’ Room, Wisdom Studio and Language each link to their public source repository and to the Pages deployment hosted by that repository. Writers’ Room provides a source handoff, not its entire desktop application. None of these demos has a live backend. The default map keeps all 100 entries and portraits. Its repository allowlist is reconciled to the public GitHub owner inventory, rather than treating this curated map as a complete registry.
 
 New documented links distinguish Second Brain’s private source custody from Overwind’s bounded Card history and from VerseUs Harness competition summaries. Browser guest events stay local. See the [public prototype badge deployment](https://github.com/calderwong/hapa-prototype-demos/commit/4851f825564b289151a2b3a87f4c580ac46d4317), [Living Resume refresh](https://github.com/calderwong/hapa-living-resume/commit/20442cdbbea75b60899f150bb838e17ffc9912ee), and [VerseUs guest-data decision](https://github.com/calderwong/hapa-verseUs-prototype/commit/55cd41f6eb7102c942d8f4c4e323dd9d53ff9bd5).
 

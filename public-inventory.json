@@ -74,7 +74,7 @@
     "links": [
       {
         "label": "Open original UI · Offline demo",
-        "url": "https://calderwong.github.io/hapa-prototype-demos/wisdom/"
+        "url": "https://calderwong.github.io/hapa-wisdom-studio/"
       }
     ]
   },
@@ -116,7 +116,7 @@
     "links": [
       {
         "label": "Open original UI · Offline demo",
-        "url": "https://calderwong.github.io/hapa-prototype-demos/language/"
+        "url": "https://calderwong.github.io/hapa-language/"
       }
     ]
   },
@@ -556,14 +556,14 @@
     "label": "Hapa Harness",
     "category": "Apps",
     "description": "Supervises agent tasks and conversations with durable records.",
-    "context": "Public prototype: the original interface runs offline with sample data. The demo does not execute agents or show real runs.",
-    "repo": null,
-    "source": null,
+    "context": "Public prototype source. The original offline UI uses sample data and does not run agents or show real runs.",
+    "repo": "hapa-harness",
+    "source": "https://github.com/calderwong/hapa-harness#readme",
     "origin": "atlas-summary",
     "links": [
       {
         "label": "Open original UI · Offline demo",
-        "url": "https://calderwong.github.io/hapa-prototype-demos/harness/"
+        "url": "https://calderwong.github.io/hapa-harness/"
       }
     ]
   },
@@ -592,14 +592,14 @@
     "label": "Hapa Dreamer",
     "category": "Apps",
     "description": "Reviews source material and suggests candidate Cards or narrative threads.",
-    "context": "Public prototype: the original interface runs offline with sample data. This is not evidence of a public backend, source checkout, or access to a private library.",
-    "repo": null,
-    "source": null,
+    "context": "Public prototype source. The original offline UI does not connect to a live Dreamer backend or private library.",
+    "repo": "hapa-dreamer",
+    "source": "https://github.com/calderwong/hapa-dreamer#readme",
     "origin": "atlas-summary",
     "links": [
       {
         "label": "Open original UI · Offline demo",
-        "url": "https://calderwong.github.io/hapa-prototype-demos/dreamer/"
+        "url": "https://calderwong.github.io/hapa-dreamer/"
       }
     ]
   },
@@ -628,14 +628,14 @@
     "label": "Hapa Writer’s Room",
     "category": "Apps",
     "description": "Helps writers track characters, causal story history, and creative references.",
-    "context": "Public prototype: the original interface runs offline with sample writing data. Canon decisions and private manuscripts are not part of the demo.",
-    "repo": null,
-    "source": null,
+    "context": "Public prototype source handoff, not the full desktop application. The original offline UI uses sample writing data; private manuscripts are excluded.",
+    "repo": "hapa-writers-room",
+    "source": "https://github.com/calderwong/hapa-writers-room#readme",
     "origin": "atlas-summary",
     "links": [
       {
         "label": "Open original UI · Offline demo",
-        "url": "https://calderwong.github.io/hapa-prototype-demos/writers-room/"
+        "url": "https://calderwong.github.io/hapa-writers-room/"
       }
     ]
   },
