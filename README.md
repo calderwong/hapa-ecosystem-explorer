@@ -45,3 +45,14 @@ column bindings, native bundle import, and the optional local VerseUs launcher.
 The [independent EMBER collection](tarot/ember-original/index.html) has two complete 78-card Tarot art/design decks, each with traditional Major/Minor alignments and eight Hapa color Daos (no Pink). Their card IDs, mechanic proposals, and art are **not** derived from Loom's cards or node portraits. [Download 156 illustrated card faces](tarot/ember-original/EMBER_Original_Art_Web320.zip), review the [source cardbook](tarot/ember-original/cardbook.json), and read [mechanics and implementation boundaries](tarot/ember-original/ORIGINAL_MECHANICS.md).
 
 The earlier `tarot/ember-rainbow*` Loom-derived bundles are preserved as superseded historical experiments, **not** the new EMBER Original edition. The independent decks now have separate opt-in playable V1 and V2 bundles. The gallery links the V2 replay evidence; replay verification is not a claim of competitive balance.
+
+
+## Maintainer checks
+
+See the [agent guide](AGENTS.md) for verification steps and data boundaries. The [manifest](hapa-node.json) identifies this project. A checkout alone does not start a service.
+
+## Interface coverage
+
+| Capability | UI | API | CLI | Data source | Authorization | Verification | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Review the public node directory and local Flowcraft import | Browser map | Static resources | Local preview server | Reviewed directory files | Public examples only | [Scoped check](AGENTS.md#verification) | Public viewer |
