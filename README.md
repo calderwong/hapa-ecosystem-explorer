@@ -56,3 +56,7 @@ See the [agent guide](AGENTS.md) for verification steps and data boundaries. The
 | Capability | UI | API | CLI | Data source | Authorization | Verification | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Review the public node directory and local Flowcraft import | Browser map | Static resources | Local preview server | Reviewed directory files | Public examples only | [Scoped check](AGENTS.md#verification) | Public viewer |
+
+## License
+
+[MIT](LICENSE): free to use, change and sell. The notice stays with it. Who made it, what is in it from others and what is not given: [NOTICE.md](NOTICE.md). Why this license: [Licenses and credit](https://github.com/calderwong/hapa/blob/main/docs/LICENSING.md).
